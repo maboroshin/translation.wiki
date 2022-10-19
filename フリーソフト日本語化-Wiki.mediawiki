@@ -1,0 +1,24 @@
+= フリーソフト日本語化 Wiki =
+
+'''フリーソフト日本語化 Wiki''' (Japanese localization wiki of free software)です！
+
+フリーソフトの日本語化の状態の情報をまとめたいです。
+
+*'''ルール''': 記法はWikipediaと同じMediaWiki形式を採用。長いメモは脚注化します。
+**GitHubにあるソフト名はGitHubの <code>Name/Software</code> 形式にする。
+**バージョン 最終更新は、2年以上前に止まっている場合に記入する。空欄にするには <code>&nbsp;</code>
+**日本語化の状態は、翻訳待ち、GitHub、SourceForge、各種翻訳サイト、掲示板、メール（を開発者に送付）、未対応、その他、とし、ソフト名でリンクできなければそれぞれの分かりやすい翻訳情報のページにリンクする。
+**確認日はあまり細かく書くと手間なので月まででもいい。
+
+PortableApps.com が本家に比べてバージョン更新遅れしてる場合、[https://portableapps.com/development/outdated outdated]に停止したという情報がなければ、[https://portableapps.com/forums/general/general_discussion 掲示板の general discussion]に報告。
+
+{|
++状態
+! 分類 !! ソフト名 !! バージョン<br>最終更新 !! 日本語化の状態 !! 確認日 !! メモ
+|-
+| 掃除|| [https://github.com/builtbybel/CleanmgrPlus builtbybel/CleanmgrPlus] 
+| &nbsp; || 未対応 文字化け || 2020-10 || 注記<ref>CleanmgrPlus: [https://github.com/builtbybel/CleanmgrPlus/issues/12 issue#12] (2020)で似たソフトが対応しているとのこと。</ref>
+|}
+
+==脚注==
+<references/>
