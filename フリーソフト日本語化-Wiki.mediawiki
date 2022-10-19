@@ -16,12 +16,17 @@
 | 掃除|| [https://github.com/builtbybel/CleanmgrPlus builtbybel/CleanmgrPlus] 
 | &nbsp; || 未対応 文字化け || 2022-10 || 他ソフト<ref>CleanmgrPlus: [https://github.com/builtbybel/CleanmgrPlus/issues/12 issue#12] (2020)で似たソフトが対応しているとのこと。</ref>
 |-
-|外観||Explorer Patcher
+|外観|| [https://github.com/valinet/ExplorerPatcher valinet/ExplorerPatcher]
 | &nbsp; ||対応はしている || 2022-10 || <code>.ini</code>を用意できる<ref>[https://github.com/valinet/ExplorerPatcher/discussions/363 GitHubの掲示板]で韓国語があるようなので日本語も行けそう。Forkした日本語版が流通している。</ref>
+|-
+|外観|| [https://github.com/torchgm/RoundedTB torchgm/RoundedTB]
+| &nbsp; ||未対応 || 2022-10 || タスクバー丸化
 |-
 |ツール||PowerToys
 |-
 |}
+
+RoundedTB 
 
 ===PortableApps===
 
