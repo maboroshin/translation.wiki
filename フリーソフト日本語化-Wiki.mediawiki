@@ -39,7 +39,7 @@ PortableApps.com が本家のバージョンに比べて更新遅れしてる場
 | &nbsp; || 翻訳済み || 2022-10 || 翻訳別途DL<ref>Stickies: [https://www.zhornsoftware.co.uk/stickies/download.html Download] からダウンロード</ref>
 |-
 | クリップボード || CopyQ
-| &nbsp; ||翻訳済み || 2022-10 || &nbsp;
+| &nbsp; ||翻訳済み Weblate || 2022-10 || &nbsp;
 |}
 
 ===ほか===
