@@ -44,7 +44,7 @@
 | 外観|| [https://github.com/torchgm/RoundedTB torchgm/RoundedTB]
 | &nbsp; ||未対応 || 2022-10 || タスクバー丸化
 |-
-| ツール ||PowerToys
+| ツール ||PowerToys || &nbsp; || 対応 日本語化されている || 2020-10 || 対象の翻訳ファイル不明<ref>PowerToys: 方法が分からないhttps://github.com/microsoft/PowerToys/issues/18544</ref>
 |-
 |}
 
