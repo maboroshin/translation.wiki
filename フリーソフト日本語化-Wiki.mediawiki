@@ -1,6 +1,6 @@
 '''フリーソフト日本語化 Wiki''' (Japanese localization wiki of free software)です！各種フリーソフトの日本語への翻訳状況をまとめていきましょう。未翻訳のソフトをどなたかが翻訳してくれるように、見やすいようにまとめたいということです。
 
-[https://portableapps.com/apps PortableApps.com] は自動更新ががかなり便利なので、できるだけこの中のソフトウェアを翻訳したい。クロスプラットフォームのソフトが結構ある点もいいです。ただし、PortableApps以外でも、機能がよかったり何か注目点があれば日本語版があると良いです。分類ごとに、そうした基準を満たす使いやすいソフトが何個かあればいいので、あまりかぶりすぎるよりは、別の分類のソフトの日本語版を増やしていった方がいいかも。
+[https://portableapps.com/apps PortableApps.com] は自動更新がかなり便利なので、できるだけこの中のソフトウェアを翻訳したい。クロスプラットフォームのソフトが結構ある点もいいです。ただし、PortableApps以外でも、機能がよかったり何か注目点があれば日本語版があると良いです。分類ごとに、そうした基準を満たす使いやすいソフトが何個かあればいいので、同種でかぶりすぎるよりは、別の分類のソフトの日本語版を増やしていった方がいい。
 
 '''記法ルール''': 記法はWikipediaと同じMediaWiki形式を採用。長いメモは脚注化します。
 *GitHubにあるソフト名はGitHubの <code>Name/Software</code> 形式にする。
@@ -11,9 +11,11 @@
 {|
 ! 分類 !! ソフト名 !! バージョン<br>最終更新 !! 日本語化の状態 !! 確認日 !! メモ
 |- 
-| エディタ || colspan="5" | 大量 Notepad++ Notepad2 Notepad3, ATOM, VSCode ...
+| テキストエディタ || colspan="5" | 大量 Notepad++ Notepad2 Notepad3, ATOM, VSCode ...
 |-
-| リソースエディタ || colspan="5" | いくつも  Resource Hacker(パッチ), RisohEditor ...
+| リソースエディタ || colspan="5" | 何個か Resource Hacker, RisohEditor ...
+|-
+| バイナリエディタ || colspan="5" | 何個か [https://github.com/WinMerge/frhed WinMerge/Frhed], [https://gitlab.com/devill.tamachan/binaryeditorbz/ Binary Editor BZ]...
 |-
 | 画像ビューア || colspan="5" | 大量 JPEGView(ロスレスカット付き), XnView, IrfanView, Honeyview ...
 |-
@@ -39,12 +41,12 @@
 | &nbsp; || 未対応 文字化け || 2022-10 || 他ソフト<ref>CleanmgrPlus: [https://github.com/builtbybel/CleanmgrPlus/issues/12 issue#12] (2020)で似たソフトが対応しているとのこと。</ref>
 |-
 | 外観|| [https://github.com/valinet/ExplorerPatcher valinet/ExplorerPatcher]
-| &nbsp; ||対応はしている || 2022-10 || <code>.ini</code>を用意できる<ref>[https://github.com/valinet/ExplorerPatcher/discussions/363 GitHubの掲示板]で韓国語があるようなので日本語も行けそう。Forkした日本語版が流通している。</ref>
+| &nbsp; ||対応はしている || 2022-10 || <code>.ini</code>を用意できる？<ref>[https://github.com/valinet/ExplorerPatcher/discussions/363 GitHubの掲示板]で韓国語があるようなので日本語も行けそう。Forkした日本語版が流通している。</ref>
 |-
 | 外観|| [https://github.com/torchgm/RoundedTB torchgm/RoundedTB]
-| &nbsp; ||未対応 || 2022-10 || タスクバー丸化
+| &nbsp; ||未対応 || 2022-10 || タスクバーの角丸化
 |-
-| ツール ||PowerToys || &nbsp; || 対応 日本語化されている || 2020-10 || 対象の翻訳ファイル不明<ref>PowerToys: 方法が分からないhttps://github.com/microsoft/PowerToys/issues/18544</ref>
+| ツール ||PowerToys || &nbsp; || 対応 日本語化されている || 2020-10 || 翻訳すべきファイル不明<ref>PowerToys: 方法が分からないhttps://github.com/microsoft/PowerToys/issues/18544</ref>
 |-
 |}
 
