@@ -15,7 +15,7 @@
 |-
 | リソースエディタ || colspan="5" | 何個か Resource Hacker, RisohEditor ...
 |-
-| バイナリエディタ || colspan="5" | 何個か [https://github.com/WinMerge/frhed WinMerge/Frhed], [https://gitlab.com/devill.tamachan/binaryeditorbz/ Binary Editor BZ]...
+| バイナリエディタ || colspan="5" | 何個か Frhed, [https://gitlab.com/devill.tamachan/binaryeditorbz/ Binary Editor BZ]...
 |-
 | 画像ビューア || colspan="5" | 大量 JPEGView(ロスレスカット付き), XnView, IrfanView, Honeyview ...
 |-
@@ -37,6 +37,8 @@
 |-
 | 掃除 || colspan="5" | CCleaner ...
 |-
+| colspan="6" | 以上、PortableApps.comにあったり日本語で利用できる。
+|-
 | 掃除|| [https://github.com/builtbybel/CleanmgrPlus builtbybel/CleanmgrPlus] 
 | &nbsp; || 未対応 文字化け || 2022-10 || 他ソフト<ref>CleanmgrPlus: [https://github.com/builtbybel/CleanmgrPlus/issues/12 issue#12] (2020)で似たソフトが対応しているとのこと。</ref>
 |-
@@ -46,7 +48,7 @@
 | 外観|| [https://github.com/torchgm/RoundedTB torchgm/RoundedTB]
 | &nbsp; ||未対応 || 2022-10 || タスクバーの角丸化
 |-
-| ツール ||PowerToys || &nbsp; || 対応 日本語化されている || 2020-10 || 翻訳すべきファイル不明<ref>PowerToys: 方法が分からないhttps://github.com/microsoft/PowerToys/issues/18544</ref>
+| 複合ツール ||PowerToys || &nbsp; || 対応 日本語化されている || 2020-10 || 翻訳すべきファイル不明<ref>PowerToys: 方法が分からないhttps://github.com/microsoft/PowerToys/issues/18544</ref>
 |-
 |}
 
