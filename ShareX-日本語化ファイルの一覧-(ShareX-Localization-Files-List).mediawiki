@@ -1,4 +1,4 @@
-'''ShareX の日本語化'''はかなり大変です。リソースファイルが50以上のファイルに分かれているためです。（最終更新: 2022年11月）
+'''ShareX の日本語化'''はかなり大変です。リソースファイルが70以上のファイルに分かれているためです。（最終更新: 2022年11月）
 
 各 <code>ShareX.xxx</code> フォルダの下位のフォルダ <code>Forms</code> と <code>Properties</code> 内にリソースの <code>.resx</code> ファイルがあります。<code>ja-JP</code> のついていないものが英語用で、対応する <code>ja-JP</code>付きのファイルを先行する翻訳者の方が作成済みなのでだいぶ手間が省けます。
 *ShareX.HelpersLib/'''Forms'''/ColorPickerForm.ja-JP.resx
@@ -108,13 +108,13 @@
 
 |colspan="6" | [https://github.com/ShareX/ShareX/tree/develop/ShareX.UploadersLib ShareX.UploadersLib]
 |-
-|rowspan="10"|Forms || [https://github.com/ShareX/ShareX/blob/develop/ShareX.UploadersLib/Forms/CustomUploaderSettingsForm.resx CustomUploaderSettingsForm.resx] ||日本語なし|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.UploadersLib/Forms/CustomUploaderSettingsForm.resx &#x1F4D6;] ||2022||
+|rowspan="10"|Forms || [https://github.com/ShareX/ShareX/blob/develop/ShareX.UploadersLib/Forms/CustomUploaderSettingsForm.resx CustomUploaderSettingsForm.resx] ||日本語ファイルなし|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.UploadersLib/Forms/CustomUploaderSettingsForm.resx &#x1F4D6;] ||2022||
 |-
 | [https://github.com/ShareX/ShareX/blob/develop/ShareX.UploadersLib/Forms/EmailForm.resx EmailForm.resx] ||メールの送信|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.UploadersLib/Forms/EmailForm.resx &#x1F4D6;] ||2016||
 |-
 | [https://github.com/ShareX/ShareX/blob/develop/ShareX.UploadersLib/Forms/JiraUpload.resx JiraUpload.resx] ||Jira ファイル アップロード|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.UploadersLib/Forms/JiraUpload.resx &#x1F4D6;] ||2019||
 |-
-| [https://github.com/ShareX/ShareX/blob/develop/ShareX.UploadersLib/Forms/PuushLoginForm.resx PuushLoginForm.resx] ||日本語なし|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.UploadersLib/Forms/PuushLoginForm.resx &#x1F4D6;] ||2021||
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.UploadersLib/Forms/PuushLoginForm.resx PuushLoginForm.resx] ||日本語ファイルなし|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.UploadersLib/Forms/PuushLoginForm.resx &#x1F4D6;] ||2021||
 |-
 | [https://github.com/ShareX/ShareX/blob/develop/ShareX.UploadersLib/Forms/ResponseForm.resx ResponseForm.resx] ||応答|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.UploadersLib/Forms/ResponseForm.resx &#x1F4D6;] ||2021||
 |-
@@ -126,10 +126,54 @@
 |-
 | [https://github.com/ShareX/ShareX/blob/develop/ShareX.UploadersLib/Forms/UserPassBox.resx UserPassBox.resx] ||アカウント情報|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.UploadersLib/Forms/UserPassBox.resx &#x1F4D6;] ||2016||
 |-
-| [https://github.com/ShareX/ShareX/blob/develop/ShareX.UploadersLib/Forms/YouTubeVideoOptionsForm.resx YouTubeVideoOptionsForm.resx] ||日本語なし|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.UploadersLib/Forms/YouTubeVideoOptionsForm.resx &#x1F4D6;] ||2021||
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.UploadersLib/Forms/YouTubeVideoOptionsForm.resx YouTubeVideoOptionsForm.resx] ||日本語ファイルなし|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.UploadersLib/Forms/YouTubeVideoOptionsForm.resx &#x1F4D6;] ||2021||
 |-
 |Properties|| [https://github.com/ShareX/ShareX/blob/develop/ShareX.UploadersLib/Properties/Resources.resx Resources.resx] ||&nbsp;|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.UploadersLib/Properties/Resources.resx &#x1F4D6;] ||2022||
 |-
 
+|colspan="6" | [https://github.com/ShareX/ShareX/tree/develop/ShareX ShareX]
+|-
+|rowspan="20"|Forms || [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/AboutForm.resx AboutForm.resx] ||ShareXについて|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/AboutForm.resx &#x1F4D6;] ||2022||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/ActionsForm.resx ActionsForm.resx] ||アクション|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/ActionsForm.resx &#x1F4D6;] ||2021||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/ActionsToolbarEditForm.resx ActionsToolbarEditForm.resx] ||アクション ツールバーの編集|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/ActionsToolbarEditForm.resx &#x1F4D6;] ||2017||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/AfterCaptureForm.resx AfterCaptureForm.resx] ||キャプチャー後のタスク|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/AfterCaptureForm.resx &#x1F4D6;] ||2020||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/AfterUploadForm.resx AfterUploadForm.resx] ||アップロード後|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/AfterUploadForm.resx &#x1F4D6;] ||2022||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/ApplicationSettingsForm.resx ApplicationSettingsForm.resx] ||アプリの設定|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/ApplicationSettingsForm.resx &#x1F4D6;] ||2022||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/AutoCaptureForm.resx AutoCaptureForm.resx] ||自動キャプチャー|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/AutoCaptureForm.resx &#x1F4D6;] ||2022||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/BeforeUploadForm.resx BeforeUploadForm.resx] ||アップロード前|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/BeforeUploadForm.resx &#x1F4D6;] ||2016||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/ClipboardFormatForm.resx ClipboardFormatForm.resx] ||クリップボード内容の書式|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/ClipboardFormatForm.resx &#x1F4D6;] ||2016||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/ClipboardUploadForm.resx ClipboardUploadForm.resx] ||クリップボードからアップロード|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/ClipboardUploadForm.resx &#x1F4D6;] ||2020||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/FileExistForm.resx FileExistForm.resx] ||保存方法の確認|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/FileExistForm.resx &#x1F4D6;] ||2016||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/FirstTimeConfigForm.resx FirstTimeConfigForm.resx] ||初回起動時設定|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/FirstTimeConfigForm.resx &#x1F4D6;] ||2022||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/HotkeySettingsForm.resx HotkeySettingsForm.resx] ||ホットキーの設定|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/HotkeySettingsForm.resx &#x1F4D6;] ||2022||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/InspectWindowForm.resx InspectWindowForm.resx] ||ウィンドウの調査|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/InspectWindowForm.resx &#x1F4D6;] ||2022||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/MainForm.resx MainForm.resx] ||(メインウィンドウ)|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/MainForm.resx &#x1F4D6;] ||2022||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/QRCodeForm.resx QRCodeForm.resx] ||QR コード|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/QRCodeForm.resx &#x1F4D6;] ||2020||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/QuickTaskInfoEditForm.resx QuickTaskInfoEditForm.resx] ||クイック タスク メニュー項目の編集|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/QuickTaskInfoEditForm.resx &#x1F4D6;] ||2016||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/QuickTaskMenuEditorForm.resx QuickTaskMenuEditorForm.resx] ||クイック タスク メニューの編集|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/QuickTaskMenuEditorForm.resx &#x1F4D6;] ||2016||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/TaskSettingsForm.resx TaskSettingsForm.resx] ||タスクの設定|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/TaskSettingsForm.resx &#x1F4D6;] ||2022||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/WatchFolderForm.resx WatchFolderForm.resx] ||フォルダーの監視|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/WatchFolderForm.resx &#x1F4D6;] ||2021||
+|-
+|Properties|| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Properties/Resources.resx Resources.resx] ||&nbsp;|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Properties/Resources.resx &#x1F4D6;] ||2022||
+|-
 
 |}
