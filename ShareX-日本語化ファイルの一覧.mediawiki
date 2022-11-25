@@ -1,0 +1,58 @@
+'''ShareX の日本語化'''はかなり大変です。リソースファイルが50以上のファイルに分かれているためです。（最終更新: 2022年11月）
+
+各 <code>ShareX.xxx</code> フォルダの下位のフォルダ <code>Forms</code> と <code>Properties</code> 内にリソースの <code>.resx</code> ファイルがあります。<code>ja-JP</code> のついていないものが英語用で、対応する <code>ja-JP</code>付きのファイルを先行する翻訳者の方が作成済みなのでだいぶ手間が省けます。
+*ShareX.HelpersLib/'''Forms'''/ColorPickerForm.ja-JP.resx
+*ShareX.HelpersLib/'''Properties'''/Resources.ja-JP.resx
+
+2021年の日本語の更新が、[https://github.com/ShareX/ShareX/pull/6006 Update Japanese translations for 13.7] (2021-12-31)でそれ以降の日付が認識しやすい。
+
+{|
+|+ ShareX リソースファイルの一覧
+!フォルダ!!ファイル名!!タイトルバー!!履歴!!最終更新!!メモ
+|-
+|colspan="6" | [https://github.com/ShareX/ShareX/tree/develop/ShareX.HelpersLib ShareX.HelpersLib]
+|-
+|rowspan="10"|Forms || [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Forms/ClipboardViewerForm.resx ClipboardViewerForm.resx] ||クリップボード|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Forms/ClipboardViewerForm.resx &#x1F4D6;] ||2020||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Forms/ColorPickerForm.resx ColorPickerForm.resx] ||カラーピッカー|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Forms/ColorPickerForm.resx &#x1F4D6;] ||2021||訳不明 Key 
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Forms/DNSChangerForm.resx DNSChangerForm.resx] ||DNS変更|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Forms/DNSChangerForm.resx &#x1F4D6;] ||2019||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Forms/DebugForm.resx DebugForm.resx] ||デバッグ ログ|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Forms/DebugForm.resx &#x1F4D6;] ||2020||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Forms/ErrorForm.resx ErrorForm.resx] ||エラー|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Forms/ErrorForm.resx &#x1F4D6;] ||2016||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Forms/GradientPickerForm.resx GradientPickerForm.resx] ||グラデーション|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Forms/GradientPickerForm.resx &#x1F4D6;] ||2020||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Forms/HashCheckForm.resx HashCheckForm.resx] ||ハッシュ値の照合|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Forms/HashCheckForm.resx &#x1F4D6;] ||2022||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Forms/InputBox.resx InputBox.resx] ||入力ボックス|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Forms/InputBox.resx &#x1F4D6;] ||2018||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Forms/MonitorTestForm.resx MonitorTestForm.resx] ||モニター テスト|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Forms/MonitorTestForm.resx &#x1F4D6;] ||2021||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Forms/PrintForm.resx PrintForm.resx] ||印刷オプション|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Forms/PrintForm.resx &#x1F4D6;] ||2021||
+|-
+|Properties|| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Properties/Resources.resx Resources.resx] ||&nbsp;|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Properties/Resources.resx &#x1F4D6;] ||2022||
+|-
+
+|colspan="6" | [https://github.com/ShareX/ShareX/tree/develop/ShareX.HistoryLib ShareX.HistoryLib]
+|-
+|rowspan="5"|Forms || [https://github.com/ShareX/ShareX/blob/develop/ShareX.HistoryLib/Forms/HistoryForm.resx HistoryForm.resx] ||履歴|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HistoryLib/Forms/HistoryForm.resx &#x1F4D6;] ||2022||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HistoryLib/Forms/HistoryItemInfoForm.resx HistoryItemInfoForm.resx] ||画像履歴|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HistoryLib/Forms/HistoryItemInfoForm.resx &#x1F4D6;] ||2021||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HistoryLib/Forms/HistorySettingsForm.resx HistorySettingsForm.resx] ||履歴ウィンドウの設定|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HistoryLib/Forms/HistorySettingsForm.resx &#x1F4D6;] ||2022||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HistoryLib/Forms/DebugForm.resx ImageHistoryForm.resx] ||画像履歴|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HistoryLib/Forms/ImageHistoryForm.resx &#x1F4D6;] ||2020||
+|-
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HistoryLib/Forms/ImageHistorySettingsForm.resx ImageHistorySettingsForm.resx] ||画像履歴ウィンドウの設定|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HistoryLib/Forms/ImageHistorySettingsForm.resx &#x1F4D6;] ||2021||
+|-
+|Properties|| [https://github.com/ShareX/ShareX/tree/develop/ShareX.HistoryLib/Resources Resources.resx] ||&nbsp;|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HistoryLib/Properties/Resources.resx &#x1F4D6;] ||2021||
+|-
+
+
+
+
+
+
+|}
