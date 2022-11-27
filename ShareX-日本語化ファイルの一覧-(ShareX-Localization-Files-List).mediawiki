@@ -151,7 +151,7 @@
 |-
 |rowspan="2"|Controls|| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Controls/HotkeySelectionControl.resx HotkeySelectionControl.resx] ||(ホットキー)|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Controls/HotkeySelectionControl.resx &#x1F4D6;] ||2022||
 |-
-| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Controls/TaskThumbnailPanel.resx TaskThumbnailPanel.resx] ||(エラー)|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Controls/TaskThumbnailPanel.resx &#x1F4D6;] ||2021||
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Controls/TaskThumbnailPanel.resx TaskThumbnailPanel.resx] ||(エラー)|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Controls/TaskThumbnailPanel.resx &#x1F4D6;] ||2022||
 |-
 |rowspan="20"|Forms|| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/AboutForm.resx AboutForm.resx] ||ShareXについて|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/AboutForm.resx &#x1F4D6;] ||2022||
 |-
