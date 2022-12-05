@@ -153,7 +153,7 @@
 |-
 | [https://github.com/ShareX/ShareX/blob/develop/ShareX/Controls/TaskThumbnailPanel.resx TaskThumbnailPanel.resx] ||(エラー)|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Controls/TaskThumbnailPanel.resx &#x1F4D6;] ||2022||
 |-
-|rowspan="20"|Forms|| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/AboutForm.resx AboutForm.resx] ||ShareXについて|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/AboutForm.resx &#x1F4D6;] ||2022||
+|rowspan="21"|Forms|| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/AboutForm.resx AboutForm.resx] ||ShareXについて|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/AboutForm.resx &#x1F4D6;] ||2022||
 |-
 | [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/ActionsForm.resx ActionsForm.resx] ||アクション|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/ActionsForm.resx &#x1F4D6;] ||2021||
 |-
@@ -163,7 +163,7 @@
 |-
 | [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/AfterUploadForm.resx AfterUploadForm.resx] ||アップロード後|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/AfterUploadForm.resx &#x1F4D6;] ||2022||
 |-
-| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/ApplicationSettingsForm.resx ApplicationSettingsForm.resx] ||アプリの設定|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/ApplicationSettingsForm.resx &#x1F4D6;] ||2022||
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/ApplicationSettingsForm.resx ApplicationSettingsForm.resx] ||アプリの設定|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/ApplicationSettingsForm.resx &#x1F4D6;] ||2022||☆
 |-
 | [https://github.com/ShareX/ShareX/blob/develop/ShareX/Forms/AutoCaptureForm.resx AutoCaptureForm.resx] ||自動キャプチャー|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Forms/AutoCaptureForm.resx &#x1F4D6;] ||2022||
 |-
