@@ -20,7 +20,7 @@
 |-
 |rowspan="10"|Forms|| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Forms/ClipboardViewerForm.resx ClipboardViewerForm.resx] ||クリップボード|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Forms/ClipboardViewerForm.resx &#x1F4D6;] ||2020||
 |-
-| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Forms/ColorPickerForm.resx ColorPickerForm.resx] ||カラーピッカー|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Forms/ColorPickerForm.resx &#x1F4D6;] ||2021||訳不明 Key 
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Forms/ColorPickerForm.resx ColorPickerForm.resx] ||カラーピッカー|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Forms/ColorPickerForm.resx &#x1F4D6;] ||2021||
 |-
 | [https://github.com/ShareX/ShareX/blob/develop/ShareX.HelpersLib/Forms/DebugForm.resx DebugForm.resx] ||デバッグ ログ|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.HelpersLib/Forms/DebugForm.resx &#x1F4D6;] ||2020||
 |-
@@ -78,7 +78,7 @@
 
 |colspan="6" | [https://github.com/ShareX/ShareX/tree/develop/ShareX.MediaLib ShareX.MediaLib]
 |-
-|rowspan="5"|Forms|| [https://github.com/ShareX/ShareX/blob/develop/ShareX.MediaLib/Forms/ImageCombinerForm.resx ImageCombinerForm.resx] ||画像の結合|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.MediaLib/Forms/ImageCombinerForm.resx &#x1F4D6;] ||2022|| 要実物確認 Wrap after:
+|rowspan="5"|Forms|| [https://github.com/ShareX/ShareX/blob/develop/ShareX.MediaLib/Forms/ImageCombinerForm.resx ImageCombinerForm.resx] ||画像の結合|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.MediaLib/Forms/ImageCombinerForm.resx &#x1F4D6;] ||2022||
 |-
 | [https://github.com/ShareX/ShareX/blob/develop/ShareX.MediaLib/Forms/ImageSplitterForm.resx ImageSplitterForm.resx] ||画像の分割|| [https://github.com/ShareX/ShareX/commits/develop/ShareX.MediaLib/Forms/ImageSplitterForm.resx &#x1F4D6;] ||2020|| 機能不明 emoji syntax
 |-
@@ -197,15 +197,15 @@
 |-
 |Properties|| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Properties/Resources.resx Resources.resx] ||&nbsp;|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Properties/Resources.resx &#x1F4D6;] ||2022||
 |-
-|rowspan="5"|Tools|| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Tools/BorderlessWindow/BorderlessWindowForm.resx BorderlessWindowForm.resx] ||&nbsp;|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Tools/BorderlessWindow/BorderlessWindowForm.resx &#x1F4D6;] ||2022||未訳
+|rowspan="5"|Tools|| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Tools/BorderlessWindow/BorderlessWindowForm.resx BorderlessWindowForm.resx] ||&nbsp;|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Tools/BorderlessWindow/BorderlessWindowForm.resx &#x1F4D6;] ||2022||
 |-
-| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Tools/BorderlessWindow/BorderlessWindowSettingsForm.resx BorderlessWindowSettingsForm.resx] ||&nbsp;|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Tools/BorderlessWindow/BorderlessWindowSettingsForm.resx &#x1F4D6;] ||2022||未訳
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Tools/BorderlessWindow/BorderlessWindowSettingsForm.resx BorderlessWindowSettingsForm.resx] ||&nbsp;|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Tools/BorderlessWindow/BorderlessWindowSettingsForm.resx &#x1F4D6;] ||2022||
 |-
 | [https://github.com/ShareX/ShareX/blob/develop/ShareX/Tools/OCR/OCRForm.resx OCR/OCRForm.resx] ||光学式文字認識|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Tools/OCR/OCRForm.resx &#x1F4D6;] ||2022||
 |-
 | [https://github.com/ShareX/ShareX/blob/develop/ShareX/Tools/OCR/ServiceLinksForm.resx OCR/ServiceLinksForm.resx] ||サービスのリンク|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Tools/OCR/ServiceLinksForm.resx &#x1F4D6;] ||2022||
 |-
-| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Tools/PinToScreen/PinToScreenStartupForm.resx PinToScreenStartupForm.resx] ||&nbsp;|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Tools/PinToScreen/PinToScreenStartupForm.resx &#x1F4D6;] ||2022||最前面に固定
+| [https://github.com/ShareX/ShareX/blob/develop/ShareX/Tools/PinToScreen/PinToScreenStartupForm.resx PinToScreenStartupForm.resx] ||最前面に固定|| [https://github.com/ShareX/ShareX/commits/develop/ShareX/Tools/PinToScreen/PinToScreenStartupForm.resx &#x1F4D6;] ||2022||
 |-
 
 |}
