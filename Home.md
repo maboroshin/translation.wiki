@@ -22,6 +22,7 @@
 * YouTube Account Playlist for AIMP [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は翻訳済み。
 * Online YouTube for music streaming [holoplay-pwa](https://github.com/stephane-r/holoplay-pwa) （全訳）https://app.holoplay.io/
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
+* [SponsorBlock](https://github.com/ajayyy/SponsorBlock) [#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) : 翻訳を改善し機械翻訳でロックされていたものを解除
 
 ### 候補
 ### 多言語化待ち
