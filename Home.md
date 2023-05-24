@@ -15,15 +15,15 @@
 * yt-dlp [youtube-DLG](https://github.com/oleksis/youtube-dl-gui) (oleksis作、別のyoutube-dl-gui) / [yt-dlg](https://github.com/yt-dlg/yt-dlg)（追加翻訳※）
 * yt-dlp [Vividl](https://github.com/Bluegrams/Vividl)（全訳）
 * YouTube Viewer/Downloader [PsTube](https://github.com/prateekmedia/pstube) （主に見直し）[Beta版](https://github.com/prateekmedia/pstube/releases/continuous)
-* YouTube Viewer [yattee](https://github.com/yattee/yattee) （全訳、Macはなく未検証のため誤訳があれば修正求む）
+* YouTube Viewer (広告飛ばし有) [yattee](https://github.com/yattee/yattee) （全訳、iOSで検証。Macはなく未検証のため誤訳があれば修正求む）
 * * 「yatteeの使い方」としては、設定の「場所」にインスタンスのAPIを登録します。Pipedならここ[Piped Instances](https://github.com/TeamPiped/Piped/wiki/Instances)。invidiousの一覧はどこ？
 * Music Player [harmonoid](https://github.com/harmonoid/harmonoid) （見直し、少し翻訳追加）YouTube/YouTube Musicの再生にも対応
-* Music Player for streaming service [nuclear](https://github.com/nukeop/nuclear) （見直し、少し翻訳追加）YouTube SoundCloud Bandcamp Last.fm 設定用インスタンス: https://invidious.kavin.rocks/
+* Music Player for streaming service (広告飛ばし有) [nuclear](https://github.com/nukeop/nuclear) （見直し、少し翻訳追加）YouTube SoundCloud Bandcamp Last.fm 設定用インスタンス: https://invidious.kavin.rocks/
 * Music Player for streaming service [Moosync](https://github.com/Moosync/Moosync) （見直し、翻訳追加）Youtube Spotify Last.fm
 * YouTube Account Playlist for AIMP [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は翻訳済み。
 * Online YouTube for music streaming [holoplay-pwa](https://github.com/stephane-r/holoplay-pwa) （全訳）https://app.holoplay.io/
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
-* [SponsorBlock](https://github.com/ajayyy/SponsorBlock) [#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) : 翻訳を改善し機械翻訳でロックされていたものを解除
+* [SponsorBlock](https://github.com/ajayyy/SponsorBlock) （全体の翻訳修正）[#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) : 機械翻訳でロックされていた翻訳を解除
 
 ### 候補
 ### 多言語化待ち
