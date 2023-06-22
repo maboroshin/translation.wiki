@@ -26,6 +26,7 @@
 * [SponsorBlock](https://github.com/ajayyy/SponsorBlock) （全体の翻訳修正）[#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) で機械翻訳ぎみにロックされていた翻訳を解除
 * Online YouTube Frontend Invidious（全体の翻訳修正）https://docs.invidious.io/instances/ / Piped https://piped.video/ / （全訳）[Piped-Material](https://github.com/mmjee/Piped-Material) : https://piped-material.১.net/
 * YouTube client for Android [LibreTube](https://github.com/libre-tube/LibreTube) / [clipious](https://github.com/lamarios/clipious)（全体の翻訳修正）
+* YouTube/YouTube Music client for Linux Plasmatube/Audiotube （全訳）詳細不明だが翻訳。使用する方、修正などお願いします。
 
 ### 候補
 ### 多言語化待ち
