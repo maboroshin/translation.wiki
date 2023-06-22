@@ -15,7 +15,7 @@
 * yt-dlp [youtube-DLG](https://github.com/oleksis/youtube-dl-gui) (oleksis作、別のyoutube-dl-gui) / [yt-dlg](https://github.com/yt-dlg/yt-dlg)（追加翻訳※）
 * yt-dlp [Vividl](https://github.com/Bluegrams/Vividl)（全訳）
 * YouTube Viewer/Downloader [PsTube](https://github.com/prateekmedia/pstube) （主に見直し）[Beta版](https://github.com/prateekmedia/pstube/releases/continuous)
-* YouTube Viewer (広告飛ばし有) [yattee](https://github.com/yattee/yattee) （全訳、iOSで検証。Macはなく未検証のため誤訳があれば修正求む）
+* YouTube client for Apple (広告飛ばし有) [yattee](https://github.com/yattee/yattee) （全訳、iOSで検証。Macはなく未検証のため誤訳があれば修正求む）
 * * 「yatteeの使い方」としては、設定の「場所」にインスタンスのAPIを登録します。Pipedならここ[Piped Instances](https://github.com/TeamPiped/Piped/wiki/Instances)。invidiousの一覧はどこ？
 * Music Player [harmonoid](https://github.com/harmonoid/harmonoid) （見直し、少し翻訳追加）YouTube/YouTube Musicの再生にも対応
 * Music Player for streaming service (広告飛ばし有) [nuclear](https://github.com/nukeop/nuclear) （見直し、少し翻訳追加）YouTube SoundCloud Bandcamp Last.fm 設定用インスタンス: https://invidious.kavin.rocks/
@@ -23,12 +23,14 @@
 * YouTube Account Playlist for AIMP [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は翻訳済み。
 * Online YouTube for music streaming [holoplay-pwa](https://github.com/stephane-r/holoplay-pwa) （全訳）https://app.holoplay.io/
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
-* [SponsorBlock](https://github.com/ajayyy/SponsorBlock) （全体の翻訳修正）[#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) : 機械翻訳でロックされていた翻訳を解除
+* [SponsorBlock](https://github.com/ajayyy/SponsorBlock) （全体の翻訳修正）[#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) で機械翻訳ぎみにロックされていた翻訳を解除
+* Online YouTube Frontend Invidious（全体の翻訳修正）https://docs.invidious.io/instances/ / Piped https://piped.video/
+* YouTube client for Android [LibreTube](https://github.com/libre-tube/LibreTube) / [clipious](https://github.com/lamarios/clipious)（全体の翻訳修正）
 
 ### 候補
 ### 多言語化待ち
 * Music Player for streaming service [spotube](https://spotube.netlify.app/) 多言語化の予定あり
-* Online YouTube & Music [Beatbump](https://github.com/snuffyDev/Beatbump) - https://beatbump.ml/ 改造中でiOSでは数分の曲間になる。issueに多言語化の質問あり、返答なし
+* Online YouTube & Music [Beatbump](https://github.com/snuffyDev/Beatbump) - https://beatbump.ml/ 改造中でiOSでは数分の曲間になる。issueに多言語化の質問あり、返答なし https://github.com/snuffyDev/Beatbump/issues/128
 * Online YouTube https://tunezeal.com/ 日本語で検索すると結果が変なことも
 * Online reddit [troddit](https://github.com/burhan-syed/troddit) - https://www.troddit.com/
 
