@@ -29,11 +29,11 @@
 * YouTube/YouTube Music client for Linux Plasmatube/Audiotube （全訳）詳細不明だが翻訳。使用する方、修正などお願いします。
 * YouTube client for Android [SongTube-App](https://github.com/SongTube/SongTube-App) （残りの8割くらいを翻訳）これは文字列だけを見たのでほかより翻訳精度が低いです。
 * YouTube client for Android [InnerTune](https://github.com/maboroshin/InnerTune) （残りが少しあったのを翻訳）
+* Music Player for streaming service [spotube](https://spotube.netlify.app/) （全訳）dev brancheに多言語化があった。
 
 ### 候補
 ### 多言語化待ち
-* Music Player for streaming service [spotube](https://spotube.netlify.app/) 多言語化の予定あり
-* Online YouTube & Music [Beatbump](https://github.com/snuffyDev/Beatbump) - https://beatbump.ml/ 改造中でiOSでは数分の曲間になる。issueに多言語化の質問あり、返答なし https://github.com/snuffyDev/Beatbump/issues/128
+* Online YouTube & Music [Beatbump](https://github.com/snuffyDev/Beatbump) - https://beatbump.io/ 改造中でiOSでは数分の曲間になる。issueに多言語化の質問あり、返答なし https://github.com/snuffyDev/Beatbump/issues/128
 * Online YouTube https://tunezeal.com/ 日本語で検索すると結果が変なことも
 * Online reddit [troddit](https://github.com/burhan-syed/troddit) - https://www.troddit.com/
 
