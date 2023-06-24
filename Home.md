@@ -27,7 +27,8 @@
 * Online YouTube Frontend Invidious（全体の翻訳修正）https://docs.invidious.io/instances/ / Piped https://piped.video/ / （全訳）[Piped-Material](https://github.com/mmjee/Piped-Material) : https://piped-material.১.net/
 * YouTube client for Android [LibreTube](https://github.com/libre-tube/LibreTube) / [clipious](https://github.com/lamarios/clipious)（全体の翻訳修正）
 * YouTube/YouTube Music client for Linux Plasmatube/Audiotube （全訳）詳細不明だが翻訳。使用する方、修正などお願いします。
-* YouTube client for Android [SongTube-App](https://github.com/SongTube/SongTube-App) ざっくり8割くらい翻訳。これは文字列だけを見たのでほかより翻訳精度が低いです。
+* YouTube client for Android [SongTube-App](https://github.com/SongTube/SongTube-App) （残りの8割くらいを翻訳）これは文字列だけを見たのでほかより翻訳精度が低いです。
+* YouTube client for Android [InnerTune](https://github.com/maboroshin/InnerTune) （残りが少しあったのを翻訳）
 
 ### 候補
 ### 多言語化待ち
