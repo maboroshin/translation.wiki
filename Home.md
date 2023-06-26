@@ -29,7 +29,7 @@
 * YouTube/YouTube Music client for Linux Plasmatube/Audiotube （全訳）詳細不明だが翻訳。使用する方、修正などお願いします。
 * YouTube client for Android [SongTube-App](https://github.com/SongTube/SongTube-App) （残りの8割くらいを翻訳）これは文字列だけを見たのでほかより翻訳精度が低いです。
 * YouTube Music client for Android [InnerTune](https://github.com/maboroshin/InnerTune) （残りが少しあったのを翻訳）
-* Music Player for streaming service for Desktop/Android [spotube](https://github.com/KRTirtho/spotube) Sporifyのリストの曲をYouTubeで探している様子（全訳）dev brancheに多言語化があった。[ベータ版の場所は少し下にある](https://github.com/KRTirtho/spotube/releases/tag/nightly)
+* Music Player for streaming service for Desktop/Android [spotube](https://github.com/KRTirtho/spotube) Sporifyのリストの曲をYouTubeで探している様子（全訳）dev brancheに多言語化があった。[ベータ版の場所は少し下にある](https://github.com/KRTirtho/spotube/releases/tag/nightly) <!--最大N個(空白消し)、N局を消去します（空白不要）、N曲を系（後ろに移動）、いいねの曲はSpotifyで「お気に入りの曲」-->
 * Music Player for streaming service for Linux [Monophony](https://gitlab.com/zehkira/monophony)
 
 ### 候補
