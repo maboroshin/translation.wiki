@@ -30,6 +30,7 @@
 * YouTube client for Android [SongTube-App](https://github.com/SongTube/SongTube-App) （残りの8割くらいを翻訳）これは文字列だけを見たのでほかより翻訳精度が低いです。
 * YouTube Music client for Android [InnerTune](https://github.com/maboroshin/InnerTune) （残りが少しあったのを翻訳）
 * Music Player for streaming service for Desktop/Android [spotube](https://github.com/KRTirtho/spotube) Sporifyのリストの曲をYouTubeで探している様子（全訳）dev brancheに多言語化があった。[ベータ版の場所は少し下にある](https://github.com/KRTirtho/spotube/releases/tag/nightly)
+* Music Player for streaming service for Linux [Monophony](https://gitlab.com/zehkira/monophony)
 
 ### 候補
 ### 多言語化待ち
