@@ -20,7 +20,7 @@
 * Music Player [harmonoid](https://github.com/harmonoid/harmonoid) （見直し、少し翻訳追加）YouTube/YouTube Musicの再生にも対応
 * Music Player for streaming service (広告飛ばし有) [nuclear](https://github.com/nukeop/nuclear) （見直し、少し翻訳追加）YouTube SoundCloud Bandcamp Last.fm 設定用インスタンス: https://invidious.kavin.rocks/
 * Music Player for streaming service [Moosync](https://github.com/Moosync/Moosync) （見直し、翻訳追加）Youtube Spotify Last.fm
-* YouTube Account Playlist for AIMP [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は翻訳済み。
+* YouTube Account Playlist for AIMP [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は別の方が翻訳済み。
 * Online YouTube for music streaming [holoplay-pwa](https://github.com/stephane-r/holoplay-pwa) （全訳）https://app.holoplay.io/
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
 * [SponsorBlock](https://github.com/ajayyy/SponsorBlock) （全体の翻訳修正）[#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) で機械翻訳ぎみにロックされていた翻訳を解除
