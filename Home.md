@@ -27,11 +27,11 @@
 * [SponsorBlock](https://github.com/ajayyy/SponsorBlock) （全体の翻訳修正）[#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) で機械翻訳ぎみにロックされていた翻訳を解除
 * Online YouTube Frontend Invidious（全体の翻訳修正）https://docs.invidious.io/instances/ / Piped https://piped.video/ / （全訳）[Piped-Material](https://github.com/mmjee/Piped-Material) : https://piped-material.১.net/
 * YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) / [clipious](https://github.com/lamarios/clipious)（全体の翻訳修正）
-* YouTube/YouTube Music client for Linux Plasmatube/Audiotube （全訳）詳細不明だが翻訳。使用する方、修正などお願いします。
+* YouTube Music client for Linux : AudioTUbe （ほぼ全訳）
+* YouTube Client for Linux : PlasmaTube （ほぼ全訳）ほとんど機能がない
 * YouTube client for Android [SongTube-App](https://github.com/SongTube/SongTube-App) （残りの8割くらいを翻訳）これは文字列だけを見たのでほかより翻訳精度が低いです。
-* YouTube Music client for Android [InnerTune](https://github.com/maboroshin/InnerTune) （残りが少しあったのを翻訳）
 * Music Player for streaming service for Desktop/Android [spotube](https://github.com/KRTirtho/spotube) Sporifyのリストの曲をYouTubeで探している様子（全訳）dev brancheに多言語化があった。[ベータ版の場所は少し下にある](https://github.com/KRTirtho/spotube/releases/tag/nightly) <!--最大N個(空白消し)、N局を消去します（空白不要）、N曲を系（後ろに移動）、いいねの曲はSpotifyで「お気に入りの曲」-->
-* Music Player for streaming service for Linux [Monophony](https://gitlab.com/zehkira/monophony)
+* YouTube Music client for Linux [Monophony](https://gitlab.com/zehkira/monophony)（全訳）
 
 ### 候補
 ### 多言語化待ち
