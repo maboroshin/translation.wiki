@@ -20,7 +20,7 @@
 * * 「yatteeの使い方」としては、設定の「場所」にインスタンスのAPIを登録します。Pipedならここ[Piped Instances](https://github.com/TeamPiped/Piped/wiki/Instances)。または次のマニフェストを追加 https://r.yattee.stream/manifest-invidious-piped.json
 * * 使い方の詳細 [Watch YouTube Ad-Free and with SponsorBlock on iOS, iPadOS, tvOS and macOS with Privacy-Friendly App Yattee!](https://www.reddit.com/r/ios/comments/13b9hgs/watch_youtube_adfree_and_with_sponsorblock_on_ios/) (reddit)
 * Music Player Desktop [harmonoid](https://github.com/harmonoid/harmonoid) （見直し、少し翻訳追加）YouTube/YouTube Musicの再生にも対応
-* Music Player for streaming service Desktop (広告飛ばし有) [nuclear](https://github.com/nukeop/nuclear) （見直し、少し翻訳追加）YouTube SoundCloud Bandcamp Last.fm 設定用インスタンス: https://invidious.kavin.rocks/
+* Music Player for streaming service Desktop (広告飛ばし有) [nuclear](https://github.com/nukeop/nuclear) （見直し、少し翻訳追加）YouTube SoundCloud Bandcamp Last.fm / 読み込みが遅い場合 Invidious のインスタンスを変更しよう
 * Music Player for streaming service Desktop [Moosync](https://github.com/Moosync/Moosync) （見直し、翻訳追加）Youtube Spotify Last.fm
 * YouTube Account Playlist for AIMP [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は別の方が翻訳済み。
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
