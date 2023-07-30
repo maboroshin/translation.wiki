@@ -25,12 +25,12 @@
 * YouTube Account Playlist for AIMP [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は別の方が翻訳済み。
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
 * Online music streaming for YouTube [holoplay-pwa](https://github.com/stephane-r/holoplay-pwa) （全訳）https://app.holoplay.io/
-* Online YouTube Music frontend [HyperPype](https://codeberg.org/Hyperpipe/Hyperpipe) （全訳）https://hyperpipe.surge.sh/
-* Online YouTube Frontend: Invidious（全体の翻訳修正）https://docs.invidious.io/instances/ / Piped https://piped.video/ / （全訳）[Piped-Material](https://github.com/mmjee/Piped-Material) : https://piped-material.১.net/
-* YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) / [clipious](https://github.com/lamarios/clipious)（全体の翻訳修正）
+* Online YouTube Music frontend [HyperPype](https://codeberg.org/Hyperpipe/Hyperpipe) （全訳）https://hyperpipe.surge.sh/ Pipedと同期
+* Online YouTube Frontend: Invidious（全体の翻訳修正）https://api.invidious.io/ / Piped https://piped.video/ / （全訳）[Piped-Material](https://github.com/mmjee/Piped-Material) : https://piped-material.১.net/
+* YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) Pipedと同期 / [clipious](https://github.com/lamarios/clipious) Invidiousと同期（全体の翻訳修正）
 * YouTube Music client for Linux [Monophony](https://gitlab.com/zehkira/monophony)（全訳）
 * YouTube Music client for Linux [AudioTube](https://apps.kde.org/audiotube/) （ほぼ全訳）
-* YouTube Client for Linux [PlasmaTube](https://apps.kde.org/plasmatube/) （ほぼ全訳）ほとんど機能がない
+* YouTube Client for Linux [PlasmaTube](https://apps.kde.org/plasmatube/) （ほぼ全訳）まだ機能が少ないがKDEなので期待。Invidiousと同期。
 * YouTube Music client for Linux [muzika](https://github.com/vixalien/muzika)（全訳）
 * YouTube client for Android [SongTube-App](https://github.com/SongTube/SongTube-App) （翻訳残りのうち8割くらいをザっと翻訳）これは文字列だけを見たのでほかより翻訳精度が低いです。
 * Music Player for streaming service for Desktop/Android [spotube](https://github.com/KRTirtho/spotube) Sporifyのリストの曲をYouTubeで探している様子（全訳）dev brancheに多言語化があった。[ベータ版の場所は少し下にある](https://github.com/KRTirtho/spotube/releases/tag/nightly) <!--最大N個(空白消し)、N局を消去します（空白不要）、N曲を系（後ろに移動）、いいねの曲はSpotifyで「お気に入りの曲」-->
