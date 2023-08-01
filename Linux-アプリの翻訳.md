@@ -37,9 +37,9 @@ KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/comm
 
 アプリの最新バージョンを入手したい。ほかのアプリもインストールしたい。とりあえず Flathub を使えば私が目的とするアプリのインストールができます。これは何か？各Linuxごとにアプリを利用できるようにしなければならないが、それをやってくれているでいいのかな？よく分からないけど。
 
-* [Flathub](https://flathub.org/)
+* [Flathub](https://flathub.org/ja)
 
-* [Setup Flathub](https://flathub.org/setup) : 最初に、端末（ターミナル）から Flatpak をコマンドラインでインストールします。KubuntuではKonsoleです。以下左のサイトからのコマンド。コピペでできます。端末への張り付けのショートカットキーは、```Shift```+```Ctrl```+```V``` です。
+* [Setup Flathub](https://flathub.org/ja/setup) : 最初に、端末（ターミナル）から Flatpak をコマンドラインでインストールします。KubuntuではKonsoleです。以下左のサイトからのコマンド。コピペでできます。端末への張り付けのショートカットキーは、```Shift```+```Ctrl```+```V``` です。
 
 途中で、```Press Enter```で続行などと出るので```Enter```キーを押したり、```続行しますか？[Y/n]```と出るので```y```を入力し```Enter```キーを押す。（たまにこんな感じの入力が必要になる）
 
@@ -103,7 +103,7 @@ flatpak run org.kde.plasmatube
 * [Pipe viewer](https://github.com/trizen/pipe-viewer) YouTube 閲覧アプリ: 同様にMakedeb使用。要Git。Ubuntuで起動/ Kubuntuはmakedebがないと言われるが、わからない
 
 ```
-bash -ci "$(wget -qO - 'https://shlink.makedeb.org/install')"
+bash -ci "$(wget -qO - 'https://shlink.makedeb.org/ja/install')"
 ```
 
 ```
@@ -126,7 +126,7 @@ flatpak install flathub org.kde.audiotube
 flatpak run org.kde.audiotube
 ```
 
-* [Monophony](https://flathub.org/apps/io.gitlab.zehkira.Monophony) : YouTube Music
+* [Monophony](https://flathub.org/ja/apps/io.gitlab.zehkira.Monophony) : YouTube Music
 
 ```
 flatpak install flathub io.gitlab.zehkira.Monophony
