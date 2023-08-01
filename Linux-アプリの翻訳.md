@@ -41,12 +41,12 @@ KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/comm
 
 * [Setup Flathub](https://flathub.org/setup) : 最初に、端末（ターミナル）から Flatpak をコマンドラインでインストールします。KubuntuではKonsoleです。以下左のサイトからのコマンド。コピペでできます。端末への張り付けのショートカットキーは、```Shift```+```Ctrl```+```V``` です。
 
+途中で、```Press Enter```で続行などと出るので```Enter```キーを押したり、```続行しますか？[Y/n]```と出るので```y```を入力し```Enter```キーを押す。（たまにこんな感じの入力が必要になる）
+
 1. Kubuntu 用
 ```
 sudo add-apt-repository ppa:alexlarsson/flatpak
 ```
-
-```Press Enter```で続行などと出るので```Enter```キーを押す。
 
 1. Ubuntu 用
 ```
@@ -62,8 +62,6 @@ sudo apt update
 ```
 sudo apt install flatpak
 ```
-
-```続行しますか？[Y/n]```と出るので```y```を入力し```Enter```キーを押す。（以降もこんな感じの入力が必要になる）
 
 4. Kubuntu (20.04以降)
 ```
