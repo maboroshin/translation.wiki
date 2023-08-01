@@ -100,8 +100,10 @@ flatpak install flathub org.kde.plasmatube
 flatpak run org.kde.plasmatube
 ```
 
-* [Pipe viewer](https://github.com/trizen/pipe-viewer) YouTube 閲覧アプリ: 同様にMakedeb使用。要Git。Ubuntuで起動/ Kubuntuはmakedebがないと言われるが、わからない
+* [Pipe viewer](https://github.com/trizen/pipe-viewer) YouTube 閲覧アプリ: 翻訳未対応: FlathubでなくMakedeb使用。要Git。
 
+
+1. Ubuntu:
 ```
 bash -ci "$(wget -qO - 'https://shlink.makedeb.org/ja/install')"
 ```
@@ -110,13 +112,27 @@ bash -ci "$(wget -qO - 'https://shlink.makedeb.org/ja/install')"
 sudo apt-get install git
 ```
 
+1. Kubuntu
+```
+wget -qO - 'https://proget.makedeb.org/debian-feeds/makedeb.pub' | gpg --dearmor | sudo tee /usr/share/keyrings/makedeb-archive-keyring.gpg 1> /dev/null
+echo 'deb [signed-by=/usr/share/keyrings/makedeb-archive-keyring.gpg arch=all] https://proget.makedeb.org/ makedeb main' | sudo tee /etc/apt/sources.list.d/makedeb.list
+sudo apt update
+```
+
+```
+sudo apt install makedeb
+```
+
+2.
 ```
 git clone 'https://mpr.makedeb.org/pipe-viewer-git'
 cd pipe-viewer-git/
 makedeb -si
 ```
 
-* [AudioTube](https://apps.kde.org/audiotube/) : YouTube Music: 翻訳未対応: Kubuntuで起動 / Ubuntuは起動失敗
+終わったらスタートメニューに GTK+ Pipe Viewer として追加されている。
+
+* [AudioTube](https://apps.kde.org/audiotube/) : YouTube Music: Kubuntuで起動 / Ubuntuは起動失敗
 
 ```
 flatpak install flathub org.kde.audiotube
