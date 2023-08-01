@@ -23,6 +23,16 @@ ISO を入手し、ライブOSとしてインストールなしで起動しま�
 
 [maboroshin/translation](../) では、一般的なアプリの翻訳について解説してあります。
 
+### Kubuntu のロック画面解除
+
+Kubuntuでは、しばらく目を離していると画面がロックされ Live session usetとしてパスワードが求められます。その解除方法。Ubuntuではそんなことはありません。
+
+1. ```Alt```+```Ctrl```+```F3``` でコマンド入力に切り替える。
+2. ```Kubuntu login:``` に対し ```kubuntu``` と入力し決定（```Enter```）。
+3. ```passwd``` と入力し決定、```current password``` は入力なしで決定。
+4. 新しいパスワードを入力し、確認用に再度入力する。6文字以上かもしれない。
+5. ```... successfully ...``` と成功したら、```Alt```+```Ctrl```+```F1``` でログイン画面に戻る。
+
 ## KDE の日本語翻訳
 
 KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/community/getinvolved/translation/)、ここにリンクのある [Summit](https://websvn.kde.org/trunk/l10n-support/ja/summit/messages/) からファイルを入手する。PoEditorを使って翻訳し、KDEにメールを送る。```.po```ファイルの先頭に```# name <mail@address>, 2023```などと記載。```NAME OF TRANSLATORS```などにも自分の名前を記入。
