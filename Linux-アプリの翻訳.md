@@ -28,10 +28,13 @@ ISO を入手し、ライブOSとしてインストールなしで起動しま�
 Kubuntuでは、しばらく目を離していると画面がロックされ Live session usetとしてパスワードが求められます。その解除方法。Ubuntuではそんなことはありません。
 
 1. ```Alt```+```Ctrl```+```F3``` でコマンド入力に切り替える。
-2. ```Kubuntu login:``` に対し ```kubuntu``` と入力し決定（```Enter```）。
-3. ```passwd``` と入力し決定、```current password``` は入力なしで決定。
-4. 新しいパスワードを入力し、確認用に再度入力する。6文字以上かもしれない。
-5. ```... successfully ...``` と成功したら、```Alt```+```Ctrl```+```F1``` でログイン画面に戻る。
+2. ```kubuntu login:``` に対し ```kubuntu``` と入力し決定（```Enter```キー）。
+3. ```Password:``` に対し入力なしで決定。
+4. ```kubuntu@kubuntu:~$``` に対し ```passwd``` と入力し決定。
+5. ```Current password``` は入力なしで決定。（現在のパスワードなし）
+6. ```New password``` に対し、6文字以上でパスワードを作り入力。確認用 (Retype new password) に同じものを再入力する。
+7. ```password updated successfully``` で成功（パスワードは正常に更新されました）。```You must choose a longer password.```はもっと長いパスワードにせよ。
+8. ```Alt```+```Ctrl```+```F1``` でログイン画面に戻る。
 
 * 参照元: u/Stone_Bucket. [Ubuntu Studio 22.10 "Live session user" password?](https://www.reddit.com/r/Ubuntu/comments/zwjxwk/comment/ji5u432/) (reddit, 2023-04-29)
 
