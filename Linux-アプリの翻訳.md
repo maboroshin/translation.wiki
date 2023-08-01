@@ -33,6 +33,8 @@ Kubuntuでは、しばらく目を離していると画面がロックされ Liv
 4. 新しいパスワードを入力し、確認用に再度入力する。6文字以上かもしれない。
 5. ```... successfully ...``` と成功したら、```Alt```+```Ctrl```+```F1``` でログイン画面に戻る。
 
+* 参照元: u/Stone_Bucket. [Ubuntu Studio 22.10 "Live session user" password?](https://www.reddit.com/r/Ubuntu/comments/zwjxwk/comment/ji5u432/) (reddit, 2023-04-29)
+
 ## KDE の日本語翻訳
 
 KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/community/getinvolved/translation/)、ここにリンクのある [Summit](https://websvn.kde.org/trunk/l10n-support/ja/summit/messages/) からファイルを入手する。PoEditorを使って翻訳し、KDEにメールを送る。```.po```ファイルの先頭に```# name <mail@address>, 2023```などと記載。```NAME OF TRANSLATORS```などにも自分の名前を記入。
