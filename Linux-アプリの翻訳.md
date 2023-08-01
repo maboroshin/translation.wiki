@@ -46,6 +46,8 @@ KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/comm
 sudo add-apt-repository ppa:alexlarsson/flatpak
 ```
 
+```Press Enter```で続行などと出るので```Enter```キーを押す。
+
 1. Ubuntu 用
 ```
 sudo add-apt-repository ppa:flatpak/stable
@@ -60,6 +62,8 @@ sudo apt update
 ```
 sudo apt install flatpak
 ```
+
+```続行しますか？[Y/n]```と出るので```y```を入力し```Enter```キーを押す。（以降もこんな感じの入力が必要になる）
 
 4. Kubuntu (20.04以降)
 ```
@@ -78,6 +82,16 @@ flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.f
 
 ### 目的のアプリのインストールと起動
 
+KDE アプリ用のテンプレ。```.```の後ろにアプリ名を入れる。
+
+```
+flatpak install flathub org.kde.
+```
+
+```
+flatpak run org.kde.
+```
+
 * [PlasmaTube](https://apps.kde.org/plasmatube/) YouTube 閲覧アプリ
 
 ```
@@ -88,7 +102,7 @@ flatpak install flathub org.kde.plasmatube
 flatpak run org.kde.plasmatube
 ```
 
-* [Pipe viewer](https://github.com/trizen/pipe-viewer) YouTube 閲覧アプリ: 同様にMakedeb使用。要Git
+* [Pipe viewer](https://github.com/trizen/pipe-viewer) YouTube 閲覧アプリ: 同様にMakedeb使用。要Git。Ubuntuで起動/ Kubuntuはmakedebがないと言われるが、わからない
 
 ```
 bash -ci "$(wget -qO - 'https://shlink.makedeb.org/install')"
@@ -104,7 +118,7 @@ cd pipe-viewer-git/
 makedeb -si
 ```
 
-* [AudioTube](https://apps.kde.org/audiotube/) : YouTube Music: 翻訳未対応: Kubuntuで起動 / Ubuntu は起動失敗
+* [AudioTube](https://apps.kde.org/audiotube/) : YouTube Music: 翻訳未対応: Kubuntuで起動 / Ubuntuは起動失敗
 
 ```
 flatpak install flathub org.kde.audiotube
