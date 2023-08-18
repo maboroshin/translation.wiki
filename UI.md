@@ -76,5 +76,9 @@ The list, history, translation memory, Comment, and context are aggregated on 1 
 
 ## Wordpress.org Project list
 
+Project search targets include descriptions. You will not know if it is eligible for translation until you open the page several times.
+
+https://translate.wordpress.org/locale/ja/default/stats/plugins/
+
 ![image](https://github.com/maboroshin/translation/assets/41102508/e41bc692-fa9d-4d26-a8d8-1c1f232d684d)
 
