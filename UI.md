@@ -1,4 +1,4 @@
-## Comparison of Translation Platform UI in 2023
+## Comparison of Translation Platform UI (2023)
 
 In general, it would be convenient if your language is displayed first. I'm Japanese.
 
