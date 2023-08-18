@@ -1,20 +1,80 @@
+## Comparison of Translation Platform UI in 2023
 
+In general, it would be convenient if your language is displayed first. I'm Japanese.
 
-## Crowdin
+## Transifex Editor
 
-All information is aggregated. List, Filter, History, machine translation
-, Comments, Context.
+Editor: All information can be aggregated on 1 page, List, Filter, Sort, Input field. However, The following must be clicked to switch : History, Suggestions, Comments, Context.
+
+![image](https://github.com/maboroshin/translation/assets/41102508/e20c2603-39f8-4902-9d16-70df3a10265a)
+
+## Crowdin Editor
+
+Editor: All information is aggregated. List, Filter, Sort, History, machine translation, Comments, Context. If there are many participants, we can vote plus or minus. However, Since the list is a page system, If there are a large number of items, it will take time to return to the previous item. 50 items per page. Perhaps more strings per page would be good.
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/3fada881-7cb8-48b2-8993-0869741f0229)
 
-## Weblate
+## Weblate Editor
 
-Translation mode for one string at a time. There are many margins and information is not aggregated. There is 2-3 times more space than Crowdin to display one history.
+Changes are easily recognizable, highlighted in red and green in Weblate.
+
+Editor: **Single mode** : Translation mode for one string at a time. This mode is difficult to use if you want to unify terminology. You can't easily go back 10 units. There are many margins and information is not aggregated. There is 2-3 times more space than Crowdin to display one history.
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/f9209469-4238-451c-b392-643207b6dc34)
 
-List mode (Zen mode) : There is only context.
+Editor: **List mode** (Zen mode) : There is only variable names. If you want additional information, you will need to open more windows.
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/3c9f47b1-65e3-4147-803f-a3be31ba334a)
 
+## Transifex Project list
+
+Project search targets include descriptions.
+
+Project list: To see the progress (translation percentage), you need to open each part of the project. There is no list of projects in which I participate. It takes a huge number of clicks just to find a project to join. It's crazy.
+
+The list I joined is on the mini-menu.
+
+![image](https://github.com/maboroshin/translation/assets/41102508/0d5ea185-7e67-49ed-ab80-19c164177156)
+
+Top page of non-participating projects.
+
+![image](https://github.com/maboroshin/translation/assets/41102508/85906c0d-1372-4dff-a886-e4055eb258c9)
+
+Project list next page: Because they are listed in percentage order, it is difficult to find them if they are low. The Joined Project Top is similar to this, But there are untranslated numbers.
+
+![image](https://github.com/maboroshin/translation/assets/41102508/99729822-a502-4813-bb2b-a44ebb4e8f97)
+
+## Crowdin Project list
+
+Project search targets include descriptions.
+
+Project list: Crowdin will notify you of the addition of new strings. But I only know the update time in the list. This doesn't mean adding a new string.
+
+![image](https://github.com/maboroshin/translation/assets/41102508/63f34d40-6806-48c0-aedc-52171e64b34a)
+
+Project list next page: Your language will be displayed at first.
+
+![image](https://github.com/maboroshin/translation/assets/41102508/f822bd51-3e76-40a1-82b0-587bae2cde55)
+
+## Weblate Project list
+
+Project search targets is only project name. 
+
+Progress is very clear. You can recognize more before you click.
+
+![image](https://github.com/maboroshin/translation/assets/41102508/464c69df-0571-41cb-92ee-8746c711e418)
+
+----
+
+## Wordpress.org Editor
+
+Translation memory shows changes in red and green
+
+The list, history, translation memory, Comment, and context are aggregated on 1 page. There are only 15 items per page and it takes time to navigate.
+
+![image](https://github.com/maboroshin/translation/assets/41102508/ad0c6e8f-ec8b-4db4-af5f-86fdc9d0735b)
+
+## Wordpress.org Project list
+
+![image](https://github.com/maboroshin/translation/assets/41102508/e41bc692-fa9d-4d26-a8d8-1c1f232d684d)
 
