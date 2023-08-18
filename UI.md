@@ -68,9 +68,9 @@ Progress is very clear. You can recognize more before you click.
 
 ## Wordpress.org Editor
 
-Translation memory shows changes in red and green
+Translation memory shows changes in red and green.
 
-The list, history, translation memory, Comment, and context are aggregated on 1 page. There are only 15 items per page and it takes time to navigate.
+The list, history, translation memory, Comment, and context are aggregated on 1 page. There are only 15 items per page and it takes time to navigate. There is no string search function. An external editor is required for searching. Must work with an external editor.
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/ad0c6e8f-ec8b-4db4-af5f-86fdc9d0735b)
 
