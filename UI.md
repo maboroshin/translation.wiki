@@ -2,6 +2,8 @@
 
 In general, it would be convenient if your language is displayed first. I'm Japanese.
 
+* Related: [Translation Platform Comparison for Open Source softwares](https://github.com/maboroshin/translation/blob/master/TranslationPlatform.md)
+
 ## Transifex Editor
 
 Editor: All information can be aggregated on 1 page, List, Filter, Sort, Input field. However, The following must be clicked to switch : History, Suggestions, Comments, Context.
