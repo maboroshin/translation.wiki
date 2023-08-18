@@ -62,7 +62,7 @@ Project list next page: Your language will be displayed at first.
 
 Project search targets is only project name. 
 
-Progress is very clear. You can recognize more before you click.
+Progress is very clear. You can recognize more before you click. One click from this list opens the untranslated string.
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/464c69df-0571-41cb-92ee-8746c711e418)
 
