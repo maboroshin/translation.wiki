@@ -18,11 +18,11 @@ Editor: All information is aggregated. List, Filter, Sort, History, machine tran
 
 Changes are easily recognizable, highlighted in red and green in Weblate.
 
-Editor: **Single mode** : Translation mode for one string at a time. This mode is difficult to use if you want to unify terminology. You can't easily go back 10 units. There are many margins and information is not aggregated. There is 2-3 times more space than Crowdin to display one history.
+Editor: **Single mode** : Translation mode for one string at a time. One item at a time, no other platform or editor has this. Very inefficient. It is unlikely that a skilled translation contributor would use it. This mode is difficult to use if you want to unify terminology. You can't easily go back 10 units. There are many margins and information is not aggregated. There is 2-3 times more space than Crowdin to display one history.
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/f9209469-4238-451c-b392-643207b6dc34)
 
-Editor: **List mode** (Zen mode) : There is only variable names. If you want additional information, you will need to open more windows.
+Editor: **List mode** (Zen mode) : There is only variable names. If you want additional information, you will need to open more windows. Looking at comments and history is an enormous amount of work.
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/3c9f47b1-65e3-4147-803f-a3be31ba334a)
 
