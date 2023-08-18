@@ -6,7 +6,7 @@ In general, it would be convenient if your language is displayed first. I'm Japa
 
 ## Transifex Editor
 
-Editor: All information can be aggregated on 1 page, List, Filter, Sort, Input field. However, The following must be clicked to switch : History, Suggestions, Comments, Context.
+Editor: All information can be aggregated on 1 page, List, Filter, Sort, Input field. However, The following must be clicked to switch : History, Suggestions, Comments, Context. The presence or absence is clearly indicated by a numeric badge.
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/e20c2603-39f8-4902-9d16-70df3a10265a)
 
