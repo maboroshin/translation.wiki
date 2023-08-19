@@ -6,25 +6,27 @@ In general, it would be convenient if your language is displayed first. I'm Japa
 
 ## Transifex Editor
 
-Editor: All information can be aggregated on 1 page, List, Filter, Sort, Input field. However, The following must be clicked to switch : History, Suggestions, Comments, Context. The presence or absence is clearly indicated by a numeric badge.
+Editor: All information can be aggregated on 1 page, List, Filter, Sort, Input field. However, The following must be clicked to switch : History, Suggestions, Comments, Context. The presence or absence is clearly indicated by a numeric badge. Context includes: variable name, file name. 
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/e20c2603-39f8-4902-9d16-70df3a10265a)
 
 ## Crowdin Editor
 
-Editor: All information is aggregated. List, Filter, Sort, History, machine translation, Comments, Context. If there are many participants, we can vote plus or minus. However, Since the list is a page system, If there are a large number of items, it will take time to return to the previous item. 50 items per page. Perhaps more strings per page would be good.
+Editor: All information is aggregated. List, Filter, Sort, History, machine translation, Comments, Context, Used in other languages. Context includes: variable name only. If there are many participants, we can vote plus or minus. Crowdsourced voting systems are excellent. However, Since the list is a page system, If there are a large number of items, it will take time to return to the previous item. 50 items per page. Perhaps more strings per page would be good.
 
-![image](https://github.com/maboroshin/translation/assets/41102508/3fada881-7cb8-48b2-8993-0869741f0229)
+![image](https://github.com/maboroshin/translation/assets/41102508/2d2d4fc8-9c10-4486-a7b3-e9882324b052)
 
 ## Weblate Editor
 
 Changes are easily recognizable, highlighted in red and green in Weblate.
 
-Editor: **Single mode** : Translation mode for one string at a time. One item at a time, no other platform or editor has this. Very inefficient. It is unlikely that a skilled translation contributor would use it. This mode is difficult to use if you want to unify terminology. You can't easily go back 10 units. There are many margins and information is not aggregated. There is 2-3 times more space than Crowdin to display one history.
+Editor: **Single mode** : Translation mode for one string at a time. Context includes: variable name, file name, 
+
+One item at a time, no other platform or editor has this. Very inefficient. It is unlikely that a skilled translation contributor would use it. This mode is difficult to use if you want to unify terminology. You can't easily go back 10 units. There are many margins and information is not aggregated. There is 2-3 times more space than Crowdin to display one history.
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/f9209469-4238-451c-b392-643207b6dc34)
 
-Editor: **List mode** (Zen mode) : There is only variable names. If you want additional information, you will need to open more windows. Looking at comments and history is an enormous amount of work.
+Editor: **List mode** (Zen mode) : There is only variable names. Skilled translation contributors will primarily use this mode. Because even when editing a file with a text editor, it is in list mode. However, If you want additional information, you will need to open more windows. Looking at comments and history is an enormous amount of work. So, more users will miss the comments.
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/3c9f47b1-65e3-4147-803f-a3be31ba334a)
 
@@ -60,7 +62,7 @@ Project list next page: Your language will be displayed at first.
 
 ## Weblate Project list
 
-Project search targets is only project name. 
+Project search targets is only project name.
 
 Progress is very clear. You can recognize more before you click. One click from this list opens the untranslated string.
 
@@ -70,9 +72,11 @@ Progress is very clear. You can recognize more before you click. One click from 
 
 ## Wordpress.org Editor
 
-Translation memory shows changes in red and green.
+Wordpress.org is for blog software and its plugins, so it differs slightly from the above. However, there are characteristics that I would like to explain.
 
-The list, history, translation memory, Comment, and context are aggregated on 1 page. There are only 15 items per page and it takes time to navigate. There is no string search function. An external editor is required for searching. Must work with an external editor.
+Translation memory shows changes in red and green. This displays differences from similar source texts. Include changes from the previous original text.
+
+The list, history, translation memory, Comment, and Context (References) are aggregated on 1 page. Context is excellent, and the actual code can be showed by clicking on the file name. However, There are only 15 items per page and it takes time to navigate. I open about 20 pages at a time to address the listing issue. There is no string search function. An external editor is required for searching. Must work with an external editor.
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/ad0c6e8f-ec8b-4db4-af5f-86fdc9d0735b)
 
