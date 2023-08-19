@@ -6,13 +6,13 @@ In general, it would be convenient if your language is displayed first. I'm Japa
 
 ## Transifex Editor
 
-Editor: All information can be aggregated on 1 page, List, Filter, Sort, Input field. However, The following must be clicked to switch : History, Suggestions, Comments, Context. The presence or absence is clearly indicated by a numeric badge. Context includes: variable name, file name. 
+[Editor](https://app.transifex.com/transmissionbt/): All information can be aggregated on 1 page, List, Filter, Sort, Input field. However, The following must be clicked to switch : History, Suggestions, Comments, Context. The presence or absence is clearly indicated by a numeric badge. Context includes: variable name, file name. 
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/e20c2603-39f8-4902-9d16-70df3a10265a)
 
 ## Crowdin Editor
 
-Editor: All information is aggregated. List, Filter, Sort, History, machine translation, Comments, Context, Used in other languages. Context includes: variable name only. If there are many participants, we can vote plus or minus. Crowdsourced voting systems are excellent. However, Since the list is a page system, If there are a large number of items, it will take time to return to the previous item. 50 items per page. Perhaps more strings per page would be good.
+[Editor](https://crowdin.com/project/crowdintest/fr): All information is aggregated. List, Filter, Sort, History, machine translation, Comments, Context, Used in other languages. Context includes: variable name only. If there are many participants, we can vote plus or minus. Crowdsourced voting systems are excellent. However, Since the list is a page system, If there are a large number of items, it will take time to return to the previous item. 50 items per page. Perhaps more strings per page would be good.
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/2d2d4fc8-9c10-4486-a7b3-e9882324b052)
 
@@ -20,7 +20,7 @@ Editor: All information is aggregated. List, Filter, Sort, History, machine tran
 
 Changes are easily recognizable, highlighted in red and green in Weblate.
 
-Editor: **Single mode** : Translation mode for one string at a time. Context includes: variable name, file name, 
+[Editor](https://hosted.weblate.org/translate/weblate/glossary/en/?checksum=87224c7ac48037a0): **Single mode** : Translation mode for one string at a time. Context includes: variable name, file name, 
 
 One item at a time, no other platform or editor has this. Very inefficient. It is unlikely that a skilled translation contributor would use it. This mode is difficult to use if you want to unify terminology. You can't easily go back 10 units. There are many margins and information is not aggregated. There is 2-3 times more space than Crowdin to display one history.
 
@@ -32,7 +32,7 @@ Editor: **List mode** (Zen mode) : There is only variable names. Skilled transla
 
 ## Transifex Project list
 
-Project search targets include descriptions.
+[Project search](https://explore.transifex.com/) targets include descriptions. 
 
 Project list: To see the progress (translation percentage), you need to open each part of the project. There is no list of projects in which I participate. It takes a huge number of clicks just to find a project to join. It's crazy.
 
@@ -50,9 +50,9 @@ Project list next page: Because they are listed in percentage order, it is diffi
 
 ## Crowdin Project list
 
-Project search targets include descriptions.
+[Project search](https://crowdin.com/projects#showcases) targets include descriptions.
 
-Project list: Crowdin will notify you of the addition of new strings. But I only know the update time in the list. This doesn't mean adding a new string.
+[Project list](https://crowdin.com/profile): Crowdin will notify you of the addition of new strings. But I only know the update time in the list. This doesn't mean adding a new string.
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/63f34d40-6806-48c0-aedc-52171e64b34a)
 
@@ -62,7 +62,7 @@ Project list next page: Your language will be displayed at first.
 
 ## Weblate Project list
 
-Project search targets is only project name.
+[Project search](https://hosted.weblate.org/) targets is only project name.
 
 Progress is very clear. You can recognize more before you click. One click from this list opens the untranslated string.
 
@@ -74,7 +74,7 @@ Progress is very clear. You can recognize more before you click. One click from 
 
 Wordpress.org is for blog software and its plugins, so it differs slightly from the above. However, there are characteristics that I would like to explain.
 
-Translation memory shows changes in red and green. This displays differences from similar source texts. Include changes from the previous original text.
+[Editor](https://translate.wordpress.org/projects/wp-plugins/just-test-email/dev/zul/default/): Translation memory shows changes in red and green. This displays differences from similar source texts. Include changes from the previous original text.
 
 The list, history, translation memory, Comment, and Context (References) are aggregated on 1 page. Context is excellent, and the actual code can be showed by clicking on the file name. However, There are only 15 items per page and it takes time to navigate. I open about 20 pages at a time to address the listing issue. There is no string search function. An external editor is required for searching. Must work with an external editor.
 
@@ -82,9 +82,9 @@ The list, history, translation memory, Comment, and Context (References) are agg
 
 ## Wordpress.org Project list
 
-Project search targets include descriptions. You will not know if it is eligible for translation until you open the page several times.
+[Project search](https://wordpress.org/plugins/) targets include descriptions. You will not know if it is eligible for translation until you open the page several times.
 
-https://translate.wordpress.org/locale/ja/default/stats/plugins/
+https://translate.wordpress.org/locale/ja/default/stats/plugins/ :
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/e41bc692-fa9d-4d26-a8d8-1c1f232d684d)
 
