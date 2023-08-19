@@ -52,7 +52,7 @@ Project list next page: Because they are listed in percentage order, it is diffi
 
 [Project search](https://crowdin.com/projects#showcases) targets include descriptions.
 
-[Project list](https://crowdin.com/profile): Crowdin will notify you of the addition of new strings. But I only know the update time in the list. This doesn't mean adding a new string.
+[Project list](https://crowdin.com/profile): Crowdin will notify you of the addition of new strings. But I only know the update time in the list. This update time doesn't mean adding a new string.
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/63f34d40-6806-48c0-aedc-52171e64b34a)
 
