@@ -7,6 +7,7 @@
 * Screenshot [ShairX](https://github.com/ShareX/ShareX) （追加翻訳※、全体見直し）
 * Screenshot [ksnip](https://github.com/ksnip/ksnip) （追加翻訳※）
 * yt-dlp & doujinshi [Hitomi Downloader](https://github.com/KurtBestor/Hitomi-Downloader) （翻訳修正）
+* DarkReader 拡張機能 （翻訳修正 & ヘルプ翻訳）
 
 2023
 * Password Generator [Password Tech](https://github.com/cthoeing/passwordtech)（全訳）日本語ファイルは別途ダウンロード
