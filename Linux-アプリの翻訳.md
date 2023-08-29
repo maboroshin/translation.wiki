@@ -14,7 +14,7 @@ ISO を入手し、ライブ環境でインストールなしで起動します�
 * [Linux Mint](https://linuxmint.com/) は、ISOイメージマウントデバイスから起動できなかったのでとりあえず上記。種類はメモリ使用が少ないMATEとXfce、倍のCinnamon。
 
 1. 上記サイトからISOをダウンロードします。より速いサーバーがあるので色んなところからダウンロードし、遅いのをキャンセルします。
-2. ISOを焼いてください。[Rufus](https://rufus.ie/ja/) は、USBドライブからISOを起動できるようにする。私はISOを選択するだけでマウントできる外付けSSDを使います。
+2. ISOを焼いてください。[Rufus](https://rufus.ie/ja/) は、USBドライブからISOを起動できるようにする。私はISOを選択するだけでマウントできる外付けSSDを使います。似たフリーソフト [Ventoy](https://github.com/ventoy/Ventoy)。
 
 ### これらOSの関係性
 
