@@ -1,5 +1,9 @@
 ## Comparison of Translation Platform UI (2023)
 
+***Transifex*** and ***Crowdin*** can display all strings and translation history, comments, etc. in 1 page via Ajax. In particular, Crowdin can display the list of strings, history, comments, and candidates within a single page. On the other hand, ***Weblate*** requires one window to be open to view the comments associated with a single string. So, Huge number of windows open to To view history and others' comments in Weblate.
+
+Weblate can display all translation rates at 1 page. Excellent. Not so with Transifex and Crowdin, which requires many steps to detect additional translation strings.
+
 In general, it would be convenient if your language is displayed first. I'm Japanese.
 
 * Related: [Translation Platform Comparison for Open Source softwares](https://github.com/maboroshin/translation/blob/master/TranslationPlatform.md)
