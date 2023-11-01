@@ -37,6 +37,7 @@
 * YouTube client for Android [SongTube-App](https://github.com/SongTube/SongTube-App) （翻訳残りのうち8割くらいをザっと翻訳）これは文字列だけを見たのでほかより翻訳精度が低いです。
 * Music Player for streaming service for Desktop/Android [spotube](https://github.com/KRTirtho/spotube) Sporifyのリストの曲をYouTubeで探している様子（全訳）dev brancheに多言語化があった。[ベータ版の場所は少し下にある](https://github.com/KRTirtho/spotube/releases/tag/nightly) <!--最大N個(空白消し)、N局を消去します（空白不要）、N曲を系（後ろに移動）、いいねの曲はSpotifyで「お気に入りの曲」-->
 * PC Fan Speed [FanCtrl](https://github.com/lich426/FanCtrl)
+* UserScript Manager [violentmonkey](https://github.com/violentmonkey/violentmonkey) （残り翻訳、既存訳の修正）
 
 ### 候補
 ### 多言語化待ち
