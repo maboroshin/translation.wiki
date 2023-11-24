@@ -30,7 +30,7 @@ One item at a time, no other platform or editor has this. Very inefficient. It i
 
 ![image](https://github.com/maboroshin/translation/assets/41102508/f9209469-4238-451c-b392-643207b6dc34)
 
-Editor: **List mode** (Zen mode) : There is only variable names. Skilled translation contributors will primarily use this mode. Because even when editing a file with a text editor, it is in list mode. However, If you want additional information, you will need to open more windows. Looking at comments and history is an enormous amount of work. So, more users will miss the comments.
+Editor: **List mode** (Zen mode) : There is only variable names. Skilled translation contributors will primarily use this mode. Because even when editing a file with a text editor, it is in list mode. However, I don't know if suggestions or comments exist. If you want additional information, you will need to open more windows. Looking at comments and history is an enormous amount of work. So, more users will miss the comments. Not suited for collaborative work.
 
 This list gives relative URLs when opening each string. e.g. 3rd untranslated string. So when opening many windows, if this 3rd string is translated, zen mode windows will refer to a different string. [I filed a bug report](https://github.com/WeblateOrg/weblate/issues/8882). But they just added a button to copy the absolute URL. So now I need to do the following for each string. (1) Copy URL. (2) Open a new window. (3) Copy to address.
 
