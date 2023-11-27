@@ -235,7 +235,9 @@ flatpak run io.gitlab.zehkira.Monophony
 
 * [Muzika](https://github.com/vixalien/muzika) : YouTube Music: 両方起動失敗。Flathubではない。
 
-ログインしたGitHubのCI buildからダウンロードし（x86_64）、ホームに解凍する。ファイル名に nightly. が付与されていれば、除去。しかし起動失敗（2023年11月、Kubuntsu）
+ログインしたGitHubのCI buildからダウンロードし（x86_64）、ホームに解凍する。ファイル名に nightly. が付与されていれば、この部分を除去する。（または下記2番目のコマンドでインストール）しかし起動失敗（2023年11月、Ubuntu/Kubuntu） 
+
+このファイルを開くとDiscoverで開くので、最初 Flatpak backendをインストールする。Discoverを閉じもう一度開くとアプリの解説が見れる。インストールしても起動しない。
 
 ```
 flatpak install com.vixalien.muzika.flatpak
