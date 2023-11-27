@@ -223,7 +223,7 @@ flatpak install flathub org.kde.audiotube
 flatpak run org.kde.audiotube
 ```
 
-* [Monophony](https://flathub.org/ja/apps/io.gitlab.zehkira.Monophony) : YouTube Music
+* [Monophony](https://flathub.org/ja/apps/io.gitlab.zehkira.Monophony) : YouTube Music: 自分のLiveISOでは、ほかのアプリのインストールすると容量不足になるので再起動直後にインストールする。
 
 ```
 flatpak install flathub io.gitlab.zehkira.Monophony
@@ -235,7 +235,7 @@ flatpak run io.gitlab.zehkira.Monophony
 
 * [Muzika](https://github.com/vixalien/muzika) : YouTube Music: 両方起動失敗。Flathubではない。
 
-GitHubのCI buildからダウンロードし、ホームに解凍する。
+ログインしたGitHubのCI buildからダウンロードし（x86_64）、ホームに解凍する。ファイル名に nightly. が付与されていれば、除去。しかし起動失敗（2023年11月、Kubuntsu）
 
 ```
 flatpak install com.vixalien.muzika.flatpak
