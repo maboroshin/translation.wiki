@@ -242,6 +242,10 @@ flatpak install com.vixalien.muzika.flatpak
 ```
 
 ```
+flatpak install com.vixalien.muzika.nightly.flatpak
+```
+
+```
 flatpak run com.vixalien.muzika
 ```
 
