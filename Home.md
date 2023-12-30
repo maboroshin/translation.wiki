@@ -42,7 +42,7 @@
 
 ### 候補
 ### 多言語化待ち
-* Online YouTube & Music [Beatbump](https://github.com/snuffyDev/Beatbump) - https://beatbump.io/ <!--改造中でiOSでは数分の曲間になる。-->issueに多言語化の質問あり、返答なし [#128](https://github.com/snuffyDev/Beatbump/issues/128)
+* ☆Online YouTube & Music [Beatbump](https://github.com/snuffyDev/Beatbump) - https://beatbump.io/ 音楽聞くのに一番使ってる推し。<!--改造中でiOSでは数分の曲間になる。-->issue  [#128](https://github.com/snuffyDev/Beatbump/issues/128) に多言語化の質問あり、返答なし。
 * Online reddit [troddit](https://github.com/burhan-syed/troddit) - https://www.troddit.com/
 <!--* 消滅 ~~Online YouTube https://tunezeal.com/ 日本語で検索すると結果が変なことも~~-->
 
