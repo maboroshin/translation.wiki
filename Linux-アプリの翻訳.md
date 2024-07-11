@@ -51,10 +51,12 @@ OS
 
 Kubuntuでは、ロック画面に10-15分で移行するので変更します。左下の「スタートメニュー」→「KDEシステム設定」→左サイドの「電源管理」→「セッションをサスペンド」をオフにする。ACアダプタ、バッテリーなどそれぞれの条件もあります。
 
-自分の環境ですが、WiFiカードのAX210が認識していないので、端末で以下を実行。
+自分の環境ですが、WiFiカードのAX210を認識するには、Ubuntu 23.10では、Try or Install Ubuntuを選びます。Try Ubuntu では認識しない。Kubuntuでは認識しない。
+<!--端末で以下を実行。
 ```
 sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.bak
 ```
+-->
 
 ### Kubuntu のロック画面解除
 
