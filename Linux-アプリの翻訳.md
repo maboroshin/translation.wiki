@@ -1,8 +1,8 @@
-使われやすい ```Linux``` デスクトップの根幹機能や、基本的なアプリを中心に、```Linux 用のアプリの翻訳```がこなれているといいでしょう。自分が翻訳したアプリがLinuxにも対応しているようだがどうなっているかな？そんな時、しかし、がっつりとはLinuxを使っていないのでインストールせずライブ環境で起動しましょう。（作成日: 2023年7月、ここへの短縮URL: ```https://x.gd/linuxx```）
+使われやすい ```Linux``` デスクトップの根幹機能や、基本的なアプリを中心に、```Linux 用のアプリの翻訳```がこなれているといいでしょう。自分が翻訳したアプリがLinuxにも対応しているようだが、どうなっているかな？そんな時、しかし、がっつりとはLinuxを使っていないのでインストールせずライブ環境で起動しましょう。（作成日: 2023年7月、ここへの短縮URL: ```https://x.gd/linuxx```）
 
 またLinux のアプリをインストールしたり最新状態にアップデートの方法を解説します。アプリを起動していると翻訳が不完全なものがありますね！ [maboroshin/translation](../) のほうに、GitHubなどより一般的に使われるサービスでの翻訳について解説してあります。ここではKDEの翻訳について記載します。
 
-標準でインストール済みのアプリ一覧に関する記事です。翻訳前にオープンソースでマルチプラットフォームのアプリを選ぶと、一度の翻訳で大勢の役に立ちやすいでしょう。
+標準でインストール済みのアプリ一覧に関する記事です。オープンソースでマルチプラットフォームのアプリを選ぶと、一度の翻訳で大勢の役に立ちやすいでしょう。
 * [A Complete Guide To Default **Ubuntu** Apps And Their Purposes](https://www.ubuntubuzz.com/2021/05/a-complete-guide-to-default-ubuntu-apps-and-their-purposes.html), 2021
 * [A Complete Guide To **Kubuntu** Default Apps And Their Purposes](https://www.ubuntubuzz.com/2023/01/a-complete-guide-to-kubuntu-default-apps-and-their-purposes.html), 2023
 
@@ -11,10 +11,13 @@ ISO を入手し、ライブ環境でインストールなしで起動します�
 
 * [Kubuntu](https://kubuntu.org/) よりWindows感があります。KDE Plasmaのデスクトップ。ライブでの起動直後では日本語入力ができない。
 * [Ubuntu Japanese](https://www.ubuntulinux.jp/) 毎4/10月以降に更新のため、これをベースのKubuntuもそう。少し遅れて出る日本語版リミックスが良い。
-* [Linux Mint](https://linuxmint.com/) は、ISOイメージマウントデバイスから起動できなかったのでとりあえず上記。種類はメモリ使用が少ないMATEとXfce、倍のCinnamon。
+* [Linux Mint](https://linuxmint.com/) は、ISOイメージマウントデバイスから起動できなかったので、とりあえず上記を使う。種類はメモリ使用が少ないMATEとXfce、倍のCinnamon。
 
-1. 上記サイトからISOをダウンロードします。より速いサーバーがあるので色んなところからダウンロードし、遅いのをキャンセルします。
-2. ISOを焼いてください。[Rufus](https://rufus.ie/ja/) は、USBドライブからISOを起動できるようにする。私はISOを選択するだけでマウントできる外付けSSDを使います。似たフリーソフト [Ventoy](https://github.com/ventoy/Ventoy)。
+上記サイトからISOをダウンロードします。より速いサーバーがあるので色んなところからダウンロードし、遅いのをキャンセルします。
+1. [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数ISOのどれかをマウントできます。Ventoyが楽です。ISOファイルをコピーするだけです。2020年に登場。
+2. 私はISOを選択するだけでマウントできるUSBの外付けSSDのIODDを使います。Ventoyより以前から存在していましたが、USBメモリより高額です。パスワード入力で暗号化できます。
+3. [Rufus](https://rufus.ie/ja/) は、USBドライブからISOを起動できるようにする。ひとつのUSBメモリに1個のISOしか入らない。
+4. DVDにISOを焼いてから読み込む。最近のUbuntuでは読み込み時間がかかりすぎて、ライブ起動自体ができないかも。
 
 ### これらOSの関係性
 
