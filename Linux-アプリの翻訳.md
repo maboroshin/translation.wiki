@@ -52,11 +52,14 @@ OS
 Kubuntuでは、ロック画面に10-15分で移行するので変更します。左下の「スタートメニュー」→「KDEシステム設定」→左サイドの「電源管理」→「セッションをサスペンド」をオフにする。ACアダプタ、バッテリーなどそれぞれの条件もあります。
 
 自分の環境ですが、WiFiカードのAX210を認識するには、Ubuntu 23.10では、Try or Install Ubuntuを選びます。Try Ubuntu では認識しない。Kubuntuでは認識しない。
-<!--端末で以下を実行。
+<!--端末で以下を実行はKubuntuでは未検査？
 ```
 sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.bak
 ```
 -->
+
+#### 日本語入力
+Ubuntuでは、タスクバーの ja の表示をクリックし、日本語 (Mozc)を選んでから、入力モードのひらがなを選ぶ。Kubutuではインストールが必要なので、このような手軽さはない。
 
 ### Kubuntu のロック画面解除
 
