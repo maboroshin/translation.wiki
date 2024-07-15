@@ -1,23 +1,57 @@
-使われやすい ```Linux``` デスクトップの根幹機能や、基本的なアプリを中心に、```Linux 用のアプリの翻訳```がこなれているといいでしょう。自分が翻訳したアプリがLinuxにも対応しているようだが、どうなっているかな？そんな時、しかし、がっつりとはLinuxを使っていないのでインストールせずライブ環境で起動しましょう。（作成日: 2023年7月、ここへの短縮URL: ```https://x.gd/linuxx```）
+使われやすい ```Linux``` デスクトップの根幹機能や、基本的なアプリを中心に、```Linux 用のアプリの翻訳```がこなれているといいでしょう。自分が翻訳したアプリがLinuxにも対応しているようだが、どうなっているかな？しかし、がっつりとはLinuxを使っていない。そんな時はインストールせずライブ環境で起動しましょう。（作成日: 2023年7月、ここへの短縮URL: ```https://x.gd/linuxx```）
 
-またLinux のアプリをインストールしたり最新状態にアップデートの方法を解説します。アプリを起動していると翻訳が不完全なものがありますね！ [maboroshin/translation](../) のほうに、GitHubなどより一般的に使われるサービスでの翻訳について解説してあります。ここではKDEの翻訳について記載します。
+Linux 用のアプリをインストールしたり、最新状態にアップデートする方法も解説します。ここではKDEの翻訳について記載します。[maboroshin/translation](../) のほうに、GitHubなど、より一般的に使われるサービスでの翻訳について解説してあります。
 
-標準でインストール済みのアプリ一覧に関する記事です。オープンソースでマルチプラットフォームのアプリを選ぶと、一度の翻訳で大勢の役に立ちやすいでしょう。
+以下は、Linuxに標準でインストール済みのアプリ一覧に関する記事です。一度の翻訳で大勢の役に立つには、マルチプラットフォームのアプリを選ぶといいです。
 * [A Complete Guide To Default **Ubuntu** Apps And Their Purposes](https://www.ubuntubuzz.com/2021/05/a-complete-guide-to-default-ubuntu-apps-and-their-purposes.html), 2021
 * [A Complete Guide To **Kubuntu** Default Apps And Their Purposes](https://www.ubuntubuzz.com/2023/01/a-complete-guide-to-kubuntu-default-apps-and-their-purposes.html), 2023
 
 ## OS の ISO を入手し準備
-ISO を入手し、ライブ環境でインストールなしで起動します。
+インストールせずライブ環境で起動するための準備です。流行りのLinuxの種類（ディストリビューション）を選びましょう。
 
+* [Ubuntu Japanese](https://www.ubuntulinux.jp/) 毎4月/10月以降に更新のため、これをベースの下記Kubuntuもそう。少し遅れて出る日本語版リミックスを選ぶと良いです。
 * [Kubuntu](https://kubuntu.org/) よりWindows感があります。KDE Plasmaのデスクトップ。ライブでの起動直後では日本語入力ができない。
-* [Ubuntu Japanese](https://www.ubuntulinux.jp/) 毎4/10月以降に更新のため、これをベースのKubuntuもそう。少し遅れて出る日本語版リミックスが良い。
-* [Linux Mint](https://linuxmint.com/) は、ISOイメージマウントデバイスから起動できなかったので、とりあえず上記を使う。種類はメモリ使用が少ないMATEとXfce、倍のCinnamon。
+* [Linux Mint](https://linuxmint.com/) は、ISOイメージマウントデバイスから起動できなかったので、とりあえず私は上記を使います。種類は、メモリ使用が少ないMATEとXfce、メモリ使用量が倍のCinnamonがあります。
 
 上記サイトからISOをダウンロードします。より速いサーバーがあるので色んなところからダウンロードし、遅いのをキャンセルします。
-1. [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数ISOのどれかをマウントできます。Ventoyが楽です。ISOファイルをコピーするだけです。2020年に登場。
-2. 私はISOを選択するだけでマウントできるUSBの外付けSSDのIODDを使います。Ventoyより以前から存在していましたが、USBメモリより高額です。パスワードのボタンを押さないと読み込めないようにできるので、Ventoyよりセキュリティは安全かつ読み込みに手間がかかります。
-3. [Rufus](https://rufus.ie/ja/) は、USBドライブからISOを起動できるようにする。ひとつのUSBメモリに1個のISOしか入らない。今ではVentoyが楽です。
-4. DVDにISOを焼いてから読み込む。最近のUbuntuでは読み込み時間がかかりすぎて、ライブ起動自体ができないかも。
+
+次に、ISOを起動できるように書き込みます。
+* [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。
+* IODDは、ISOを選択するだけでマウントできるUSBの外付けSSDを使います。Ventoyより前から存在しているのでこれも使っています。USBメモリより高額です。パスワードのボタンを押さないと読み込めないようにできるので、セキュリティは安全になり、同時に読み込みにはひと手間がかかります。最初はマウントしてからPCを再起動しないといけない。ISOマウントと外付けディスクが同時利用可能。
+* [Rufus](https://rufus.ie/ja/) は、USBドライブからISOを起動できるようにする。ひとつのUSBメモリに1個のISOしか入らない。今ではVentoyのほうが楽です。
+* DVDにISOを焼いてから読み込む。最近のUbuntuでは読み込み時間がかかりすぎて、ライブ起動自体ができないかも。
+
+ディスクのファイルシステム
+*NTFS: Windowsで幅広く使える。macOSで書き込み不可。Windowsでは独自の圧縮フォルダや暗号化機能も使える。ジャーナリングシステムのログにより破損ファイルを修復。
+*exFAT:家電やmacOSでも使える。古いWindows XP では更新プログラムが必要。
+*FAT32: 1ファイル4GBの上限があるので。それ以上の巨大ファイルは使えない。
+
+#### ISOマウント機器
+この節は不要なら読み飛ばしてください。ISOを選択するだけでマウントできる外付けUSBドライブ。仮想光学ディスクドライブ (Virtual ODD)。基本的に2.5インチHDD/SSDに対応。おそらくほとんどが韓国の[IODD社](http://iodd.kr/wordpress/)の製品。
+
+USB2.0時代:
+USB2.0は遅く、最大で理論値60MB/秒、実測50MB/秒くらいじゃないかな。eSATAの最大の理論値300Mb/秒(3.0Gbps)のほうが早いが、今では珍しい端子なので使い勝手は悪く、古いので理論値近くは出ないかも。
+* 2009年: UMA-ISO : HDD別売り、FAT32フォーマットのみ、iodd製、USB 2.0またはeSATA接続: [PC Watch](https://pc.watch.impress.co.jp/docs/news/329315.html) / [PC Watchレビュー](https://pc.watch.impress.co.jp/docs/topic/feature/330194.html): レビューにあるよう iodd の製品
+* 2011年2月: UMA-ISO2: HDD別売り、NTFSフォーマットにも対応、USB 2.0またはeSATA接続: [PC Watch](https://pc.watch.impress.co.jp/docs/news/424910.html): 
+* 2011年: ZM-VE200: [SATA2](https://www.techpowerup.com/138624/zalman-announces-hdd-enclosure-with-virtual-drive-feature)、USB2.0またはeSATA接続: [Zalman](https://web.archive.org/web/20140420005726/http://www.zalman.com/jpn/product/Product_Read.php?Idx=666)
+
+USB3.0時代: SATA2の最大の理論値300Mb/秒(3.0Gbps)がボトルネックだが、この時点で一般的なUSBメモリよりははるかに早い。
+* 2011年12月: ZM-VE300: HDD別売り、exFATやNTFSフォーマット対応、SATA2、USB 3.0 接続: [PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/732761.html): ZMは、韓国 Zalman が販売。
+* 2013年1月: ZM-VE400: テンキー付きモデル: HDD別売り、exFATやNTFSフォーマット対応、[SATA2](https://web.archive.org/web/20150406062411/http://www.zalman.com/jpn/product/Product_Read.php?Idx=750)、USB 3.0 接続: [エルミタージュ](https://www.gdm.or.jp/pressrelease/2013/0123/18088)
+* 2013年8月: iSOMOUNT3: USB3.0、最大3つのISOファイルを切り替えてマウント。商品名の3はその意味でしょう。
+
+USB3.0・SATA3時代:SATA3の最大の理論値600Mb/秒(6.0Gbps)と、USB3.0は最大で理論値640MB/秒、実測500-550MB/秒ほどなので、2.5インチSSDの最大速度550MB/秒ほど出る可能性がある。使用チップが古いとそこまで出ないかもしれない。
+* 2015年: ZM-VE350: NTFSフォーマット対応、SATA3、（[古いページのAmazonレビュー](https://www.amazon.co.jp/product-reviews/B018WUQVY8): マウント状態を記憶できない）: [PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/732761.html)
+* 201?年: ZM-VE500 (ZM-SHE500): 日本未発売？、テンキー付きモデル: HDD別売り
+* iODD 2531:公式にZM-VE300と書いてあるが、SATA3なのでZM-VE350？ [iodd](http://en.iodd.kr/wiki/index.php/IODD-2531#Specifications): ファームウェアで、NTFSか、FAT32/exFAT対応かを変更とのこと、まあでも最初だけですね。
+* iODD 2541:ZM-VE500？上と同じ理由で: [iodd](http://en.iodd.kr/wiki/index.php/IODD-2541#Specifications): 同じくファームウェアで、NTFSか、FAT32/exFAT対応かを変更: 2TB以上のディスクが使えないMBRのみ？→[Amazonレビュー](https://www.amazon.co.jp/product-reviews/B00S3G12E6/)
+
+ディスプレイ大型化
+* iODD MINI: テンキー付き小型モデル: 小型でSSD内蔵 (内蔵のは250MB/秒、M.2 NGFF 2242 SATA)、NTFS/exFAT/FAT32、SATA3、USB 3.0 接続: [iodd](http://en.iodd.kr/wiki/index.php/IoddMINI#Specifications): こいつは小型ですね
+* iODD ST300: テンキー付きモデル、NTFS/exFAT/FAT32、SATA3、USB 3.1 Gen1 接続 (5GbpsなのでUSB3.0相当): [iodd](http://en.iodd.kr/wiki/index.php/Iodd-ST300#Specifications)
+* iODD ST400: テンキー付きモデル、上記の Type-C 接続モデル (5GbpsなのでUSB3.0相当): [iodd](http://en.iodd.kr/wiki/index.php/Iodd-ST400#Specifications)
+
+自分は、iODD MINI 256GBを2019年に、米国Amazonで135ドル(110円レートで1.5万円前後)で買っている。2024年半ばでも133ドルの160レートなら2.1万円です。米AmazonならST300が85ドルの1.35万円、ST400が95ドルの1.5万円くらいか。[iODD ST400を使ってみた](https://qiita.com/JUNKER_TOMATO/items/28b4537e9916632d3831)を見ると、日本Amazonで2022年ではMINI3.1万、iODD ST400が1.6万円です。2024年半ばではST400が3万円、MINI 1TBが５万とかになっている。ZM-VE350が日本Amazonで6千円。
 
 ### これらOSの関係性
 
