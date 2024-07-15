@@ -17,39 +17,39 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 
 次に、ISOを起動できるように書き込みます。
 * [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。
-* IODDは、ISOを選択するだけでマウントできるUSBの外付けSSDを使います。Ventoyより前から存在しているのでこれも使っています。USBメモリより高額です。パスワードのボタンを押さないと読み込めないようにできるので、セキュリティは安全になり、同時に読み込みにはひと手間がかかります。最初はマウントしてからPCを再起動しないといけない。ISOマウントと外付けディスクが同時利用可能。
+* IODDは、ISOを選択するだけでマウントできるUSBの外付けディスクドライブ。Ventoyより前から存在しているのでこれも使っています。USBメモリより高額です。パスワードのボタンを押さないと読み込めないようにできるので、セキュリティは安全になり、同時に読み込みにはひと手間がかかります。最初はマウントしてからPCを再起動しないといけない。ISOマウントと外付けディスクが同時利用可能。
 * [Rufus](https://rufus.ie/ja/) は、USBドライブからISOを起動できるようにする。ひとつのUSBメモリに1個のISOしか入らない。今ではVentoyのほうが楽です。
 * DVDにISOを焼いてから読み込む。最近のUbuntuでは読み込み時間がかかりすぎて、ライブ起動自体ができないかも。
 
-ディスクのファイルシステム
-*NTFS: Windowsで幅広く使える。macOSで書き込み不可。Windowsでは独自の圧縮フォルダや暗号化機能も使える。ジャーナリングシステムのログにより破損ファイルを修復。
-*exFAT:家電やmacOSでも使える。古いWindows XP では更新プログラムが必要。
-*FAT32: 1ファイル4GBの上限があるので。それ以上の巨大ファイルは使えない。
+ディスクのファイルシステム: 初期ではFAT32はになっていることも多いけど、8GB以上のディスクならそれ以外にしておくといいです。上記Linuxはまだ大丈夫だけど、Windowsのインストール用ISOも使う場合、1ファイルで5GB以上になるので。
+* NTFS: Windowsで幅広く使える。macOSで書き込み不可。Windowsでは独自の圧縮フォルダや暗号化機能も使える。ジャーナリングシステムのログにより破損ファイルを修復。上記Linuxでは大丈夫だと思うが、Linuxによっては読み込めないかも。
+* exFAT:家電やmacOSでも使える。かなり古いWindows XP では更新プログラムが必要。[断片化しやすい？](https://www.amazon.com/product-reviews/B07Y4FR9H7/)
+* FAT32: 1ファイル4GBの上限があるので。それ以上の巨大ファイルは使えない。
 
 #### ISOマウント機器
 この節は不要なら読み飛ばしてください。ISOを選択するだけでマウントできる外付けUSBドライブ。仮想光学ディスクドライブ (Virtual ODD)。基本的に2.5インチHDD/SSDに対応。おそらくほとんどが韓国の[IODD社](http://iodd.kr/wordpress/)の製品。
 
 USB2.0時代:
-USB2.0は遅く、最大で理論値60MB/秒、実測50MB/秒くらいじゃないかな。eSATAの最大の理論値300Mb/秒(3.0Gbps)のほうが早いが、今では珍しい端子なので使い勝手は悪く、古いので理論値近くは出ないかも。
+USB2.0は遅く、最大で理論値60MB/秒、実測50MB/秒くらいじゃないかな。eSATAの最大の理論値300Mb/秒(3.0Gbps)のほうが早いが、今では珍しい端子なので使い勝手は悪く、古い機器なので理論値近くは出ないかも。
 * 2009年: UMA-ISO : HDD別売り、FAT32フォーマットのみ、iodd製、USB 2.0またはeSATA接続: [PC Watch](https://pc.watch.impress.co.jp/docs/news/329315.html) / [PC Watchレビュー](https://pc.watch.impress.co.jp/docs/topic/feature/330194.html): レビューにあるよう iodd の製品
 * 2011年2月: UMA-ISO2: HDD別売り、NTFSフォーマットにも対応、USB 2.0またはeSATA接続: [PC Watch](https://pc.watch.impress.co.jp/docs/news/424910.html): 
 * 2011年: ZM-VE200: [SATA2](https://www.techpowerup.com/138624/zalman-announces-hdd-enclosure-with-virtual-drive-feature)、USB2.0またはeSATA接続: [Zalman](https://web.archive.org/web/20140420005726/http://www.zalman.com/jpn/product/Product_Read.php?Idx=666)
 
-USB3.0時代: SATA2の最大の理論値300Mb/秒(3.0Gbps)がボトルネックだが、この時点で一般的なUSBメモリよりははるかに早い。
+USB3.0時代: SATA2の最大の理論値300Mb/秒(3.0Gbps)。これがボトルネックになるが、これでも一般的なUSBメモリよりははるかに早い。
 * 2011年12月: ZM-VE300: HDD別売り、exFATやNTFSフォーマット対応、SATA2、USB 3.0 接続: [PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/732761.html): ZMは、韓国 Zalman が販売。
 * 2013年1月: ZM-VE400: テンキー付きモデル: HDD別売り、exFATやNTFSフォーマット対応、[SATA2](https://web.archive.org/web/20150406062411/http://www.zalman.com/jpn/product/Product_Read.php?Idx=750)、USB 3.0 接続: [エルミタージュ](https://www.gdm.or.jp/pressrelease/2013/0123/18088)
 * 2013年8月: iSOMOUNT3: USB3.0、最大3つのISOファイルを切り替えてマウント。商品名の3はその意味でしょう。
 
-USB3.0・SATA3時代:SATA3の最大の理論値600Mb/秒(6.0Gbps)と、USB3.0は最大で理論値640MB/秒、実測500-550MB/秒ほどなので、2.5インチSSDの最大速度550MB/秒ほど出る可能性がある。使用チップが古いとそこまで出ないかもしれない。
-* 2015年: ZM-VE350: NTFSフォーマット対応、SATA3、（[古いページのAmazonレビュー](https://www.amazon.co.jp/product-reviews/B018WUQVY8): マウント状態を記憶できない）: [PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/732761.html)
+USB3.0・SATA3時代: SATA3の最大の理論値600Mb/秒(6.0Gbps)。USB3.0は最大で理論値640MB/秒、実測500-550MB/秒ほど。なので、2.5インチSSDの最大速度550MB/秒ほど出る可能性がある。使用チップが古いとそこまで出ないかもしれない。相性問題が出やすい、
+* 2015年11月: ZM-VE350: NTFSフォーマット対応のみに減少、SATA3: [PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/732761.html): VE200/300は可能は可能だがマウント状態を記憶できない、2TB以上のディスクが使えないMBRのみ？、VE300では発生しないHDDとの相性問題→[古いページのAmazonレビュー](https://www.amazon.co.jp/product-reviews/B018WUQVY8)
 * 201?年: ZM-VE500 (ZM-SHE500): 日本未発売？、テンキー付きモデル: HDD別売り
-* iODD 2531:公式にZM-VE300と書いてあるが、SATA3なのでZM-VE350？ [iodd](http://en.iodd.kr/wiki/index.php/IODD-2531#Specifications): ファームウェアで、NTFSか、FAT32/exFAT対応かを変更とのこと、まあでも最初だけですね。
-* iODD 2541:ZM-VE500？上と同じ理由で: [iodd](http://en.iodd.kr/wiki/index.php/IODD-2541#Specifications): 同じくファームウェアで、NTFSか、FAT32/exFAT対応かを変更: 2TB以上のディスクが使えないMBRのみ？→[Amazonレビュー](https://www.amazon.co.jp/product-reviews/B00S3G12E6/)
+* 2015年2月: iODD 2531:公式にZM-VE300の改良品と書いてあるが、SATA3なのでZM-VE350の後続？米国Amazonでの登録日2015年2月はVE350よりも早い: [iodd](http://en.iodd.kr/wiki/index.php/IODD-2531#Specifications): ファームウェアで、NTFSか、FAT32/exFAT対応かを変更とのこと、まあでも最初だけですね。
+* 2015年2月: iODD 2541:ZM-VE500の後続？上と同じ理由で。AES256暗号化: [iodd](http://en.iodd.kr/wiki/index.php/IODD-2541#Specifications): 同じくファームウェアで、NTFSか、FAT32/exFAT対応かを変更: 2TB以上のディスクが使えないMBRのみ？（そんな容量は不要かつMBRのほうがUEFIではない旧BIOSに対応できる）→[Amazonレビュー](https://www.amazon.co.jp/product-reviews/B00S3G12E6/)
 
-ディスプレイ大型化
-* iODD MINI: テンキー付き小型モデル: 小型でSSD内蔵 (内蔵のは250MB/秒、M.2 NGFF 2242 SATA)、NTFS/exFAT/FAT32、SATA3、USB 3.0 接続: [iodd](http://en.iodd.kr/wiki/index.php/IoddMINI#Specifications): こいつは小型ですね
-* iODD ST300: テンキー付きモデル、NTFS/exFAT/FAT32、SATA3、USB 3.1 Gen1 接続 (5GbpsなのでUSB3.0相当): [iodd](http://en.iodd.kr/wiki/index.php/Iodd-ST300#Specifications)
-* iODD ST400: テンキー付きモデル、上記の Type-C 接続モデル (5GbpsなのでUSB3.0相当): [iodd](http://en.iodd.kr/wiki/index.php/Iodd-ST400#Specifications)
+ディスプレイ大型化・ボタン操作
+* 2019年9月: iODD MINI: テンキー付き小型モデル: 小型でSSD内蔵 (内蔵のは250MB/秒、M.2 NGFF 2242 SATA)、NTFS/exFAT/FAT32、AES256暗号化、SATA3、USB 3.0 接続: [iodd](http://en.iodd.kr/wiki/index.php/IoddMINI#Specifications): 縦10センチx横4センチの小型で、2.5インチディスク用より横幅半分。[ISOマウントはMBRでのみのよう](http://iodd.kr/wordpress/product/iodd-mini/)。より早いSSDに変えても250MB/秒までしか出ない様子→[米国Amazonレビュー](https://www.amazon.com/product-reviews/B07Y4FR9H7/) 2242のSSDが高いので、より大容量にする予定でコスパ重視なら2.5インチ用も選択しかも。
+* 2022年8月: iODD ST300: テンキー付きモデル、NTFS/exFAT/FAT32、SATA3、Type-C 接続？本体側？(USB 3.1 Gen 1 で5GbpsなのでUSB3.0相当)、下記より暗号化がない: [iodd](http://en.iodd.kr/wiki/index.php/Iodd-ST300#Specifications) [米国Amazonレビュー](https://www.amazon.com/product-reviews/B0B9WRYYX4/)
+* 2022年6月: iODD ST400: テンキー付きモデル、Type-C 接続？本体側？ (同じくUSB3.0相当)、AES256暗号化: [iodd](http://en.iodd.kr/wiki/index.php/Iodd-ST400#Specifications) [米国Amazonレビュー](https://www.amazon.com/product-reviews/B0B3HQMV5T/)
 
 自分は、iODD MINI 256GBを2019年に、米国Amazonで135ドル(110円レートで1.5万円前後)で買っている。2024年半ばでも133ドルの160レートなら2.1万円です。米AmazonならST300が85ドルの1.35万円、ST400が95ドルの1.5万円くらいか。[iODD ST400を使ってみた](https://qiita.com/JUNKER_TOMATO/items/28b4537e9916632d3831)を見ると、日本Amazonで2022年ではMINI3.1万、iODD ST400が1.6万円です。2024年半ばではST400が3万円、MINI 1TBが５万とかになっている。ZM-VE350が日本Amazonで6千円。
 
