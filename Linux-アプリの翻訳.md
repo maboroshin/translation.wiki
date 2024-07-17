@@ -1,4 +1,4 @@
-使われやすい ```Linux``` デスクトップの根幹機能や、基本的なアプリを中心に、```Linux 用のアプリの翻訳```がこなれているといいでしょう。自分が翻訳したアプリがLinuxにも対応しているようだが、どうなっているかな？しかし、がっつりとはLinuxを使っていない。そんな時はインストールせずライブ環境で起動しましょう。（作成日: 2023年7月、ここへの短縮URL: ```https://x.gd/linuxx```）
+使われやすい ```Linux``` デスクトップの根幹機能や、基本的なアプリを中心に、```Linux 用のアプリの翻訳```がこなれているといいですね。自分が翻訳したアプリがLinuxにも対応しているようだが、どうなっているかな？しかし、がっつりとはLinuxを使っていない。そんな時はインストールせずライブ環境で起動しましょう。（作成日: 2023年7月、ここへの短縮URL: ```https://x.gd/linuxx```）
 
 Linux 用のアプリをインストールしたり、最新状態にアップデートする方法も解説します。ここではKDEの翻訳について記載します。[maboroshin/translation](../) のほうに、GitHubなど、より一般的に使われるサービスでの翻訳について解説してあります。
 
@@ -9,7 +9,7 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 ## OS の ISO を入手し準備
 インストールせずライブ環境で起動するための準備です。流行りのLinuxの種類（ディストリビューション）を選びましょう。
 
-* [Ubuntu Japanese](https://www.ubuntulinux.jp/) 毎4月/10月以降に更新のため、これをベースの下記Kubuntuもそう。少し遅れて出る日本語版リミックスを選ぶと良いです。
+* [Ubuntu Japanese](https://www.ubuntulinux.jp/) 毎4月/10月以降に更新。これをベースの下記Kubuntuもそうです。少し遅れて出る日本語版リミックスを選ぶと良いです。24.04 (24年4月版の24.04日本語リミックスを出さないとあるので、2024年は23.10使ってます)
 * [Kubuntu](https://kubuntu.org/) よりWindows感があります。KDE Plasmaのデスクトップ。ライブでの起動直後では日本語入力ができない。
 * [Linux Mint](https://linuxmint.com/) は、ISOイメージマウントデバイスから起動できなかったので、とりあえず私は上記を使います。種類は、メモリ使用が少ないMATEとXfce、メモリ使用量が倍のCinnamonがあります。
 
@@ -17,45 +17,45 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 
 次に、ISOを起動できるように書き込みます。
 * [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。
-* IODDは、ISOを選択するだけでマウントできるUSBの外付けディスクドライブ。Ventoyより前から存在しているのでこれも使っています。USBメモリより高額です。パスワードのボタンを押さないと読み込めないようにできるので、セキュリティは安全になり、同時に読み込みにはひと手間がかかります。最初はマウントしてからPCを再起動しないといけない。ISOマウントと外付けディスクが同時利用可能。
+* IODD: ISOを選択するだけでマウントできるUSBの外付けディスクドライブ。Ventoyより前から存在しているのでこれも使っています。USBメモリより高額です。パスワードのボタンを押さないと読み込めないようにできるので、セキュリティは安全になり、同時に読み込みにはひと手間がかかります。最初はISOをマウントしてからPCを再起動しないといけない。ISOマウントと外付けディスクが同時利用可能。
 * [Rufus](https://rufus.ie/ja/) は、USBドライブからISOを起動できるようにする。ひとつのUSBメモリに1個のISOしか入らない。今ではVentoyのほうが楽です。
 * DVDにISOを焼いてから読み込む。最近のUbuntuでは読み込み時間がかかりすぎて、ライブ起動自体ができないかも。
 
-ディスクのファイルシステム: 初期ではFAT32はになっていることも多いけど、8GB以上のディスクならそれ以外にしておくといいです。上記Linuxはまだ大丈夫だけど、Windowsのインストール用ISOも使う場合、1ファイルで5GB以上になるので。
+ディスクのファイルシステム: 初期ではFAT32になっていることも多いけど、8GB以上のディスクならそれ以外にしておくといいです。上記Linuxは大丈夫だけど、Windowsのインストール用ISOを使う場合、1ファイルで5GB以上になるので。
 * NTFS: Windowsで幅広く使える。macOSで書き込み不可。Windowsでは独自の圧縮フォルダや暗号化機能も使える。ジャーナリングシステムのログにより破損ファイルを修復。上記Linuxでは大丈夫だと思うが、Linuxによっては読み込めないかも。
 * exFAT:家電やmacOSでも使える。かなり古いWindows XP では更新プログラムが必要。[断片化しやすい？](https://www.amazon.com/product-reviews/B07Y4FR9H7/)
-* FAT32: 1ファイル4GBの上限があるので。それ以上の巨大ファイルは使えない。
+* FAT32: 1ファイル4GBまでという上限がある。
 
 #### ISOマウント機器
 この節は不要なら読み飛ばしてください。ISOを選択するだけでマウントできる外付けUSBドライブ。仮想光学ディスクドライブ (Virtual ODD)。基本的に2.5インチHDD/SSDに対応。おそらくほとんどが韓国の[IODD社](http://iodd.kr/wordpress/)の製品。
 
 USB2.0時代:
 USB2.0は遅く、最大で理論値60MB/秒、実測50MB/秒くらいじゃないかな。eSATAの最大の理論値300Mb/秒(3.0Gbps)のほうが早いが、今では珍しい端子なので使い勝手は悪く、古い機器なので理論値近くは出ないかも。
-* 2009年: UMA-ISO : HDD別売り、FAT32フォーマットのみ、iodd製、USB 2.0またはeSATA接続: [PC Watch](https://pc.watch.impress.co.jp/docs/news/329315.html) / [PC Watchレビュー](https://pc.watch.impress.co.jp/docs/topic/feature/330194.html): レビューにあるよう iodd の製品
-* 2011年2月: UMA-ISO2: HDD別売り、NTFSフォーマットにも対応、USB 2.0またはeSATA接続: [PC Watch](https://pc.watch.impress.co.jp/docs/news/424910.html): 
+* 2009年: UMA-ISO : FAT32フォーマットのみ、iodd製、USB 2.0またはeSATA接続: [PC Watch](https://pc.watch.impress.co.jp/docs/news/329315.html) / [PC Watchレビュー](https://pc.watch.impress.co.jp/docs/topic/feature/330194.html): レビューにあるよう iodd の製品
+* 2011年2月: UMA-ISO2: NTFSフォーマットにも対応、USB 2.0またはeSATA接続: [PC Watch](https://pc.watch.impress.co.jp/docs/news/424910.html): 
 * 2011年: ZM-VE200: [SATA2](https://www.techpowerup.com/138624/zalman-announces-hdd-enclosure-with-virtual-drive-feature)、USB2.0またはeSATA接続: [Zalman](https://web.archive.org/web/20140420005726/http://www.zalman.com/jpn/product/Product_Read.php?Idx=666)
 
 USB3.0時代: SATA2の最大の理論値300Mb/秒(3.0Gbps)。これがボトルネックになるが、これでも一般的なUSBメモリよりははるかに早い。
-* 2011年12月: ZM-VE300: HDD別売り、exFATやNTFSフォーマット対応、SATA2、USB 3.0 接続: [PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/732761.html): ZMは、韓国 Zalman が販売。
-* 2013年1月: ZM-VE400: テンキー付きモデル: HDD別売り、exFATやNTFSフォーマット対応、[SATA2](https://web.archive.org/web/20150406062411/http://www.zalman.com/jpn/product/Product_Read.php?Idx=750)、USB 3.0 接続: [エルミタージュ](https://www.gdm.or.jp/pressrelease/2013/0123/18088)
+* 2011年12月: ZM-VE300: exFATやNTFSフォーマット対応、SATA2、USB 3.0 接続: [PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/732761.html): ZMは、韓国 Zalman が販売。
+* 2013年1月: ZM-VE400: テンキー付きモデル: exFATやNTFSフォーマット対応、[SATA2](https://web.archive.org/web/20150406062411/http://www.zalman.com/jpn/product/Product_Read.php?Idx=750)、USB 3.0 接続: [エルミタージュ](https://www.gdm.or.jp/pressrelease/2013/0123/18088)
 * 2013年8月: iSOMOUNT3: USB3.0、最大3つのISOファイルを切り替えてマウント。商品名の3はその意味でしょう。
 
 USB3.0・SATA3時代: SATA3の最大の理論値600Mb/秒(6.0Gbps)。USB3.0は最大で理論値640MB/秒、実測500-550MB/秒ほど。なので、2.5インチSSDの最大速度550MB/秒ほど出る可能性がある。使用チップが古いとそこまで出ないかもしれない。相性問題が出やすい、
-* 2015年11月: ZM-VE350: NTFSフォーマット対応のみに減少、SATA3: [PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/732761.html): VE200/300は可能は可能だがマウント状態を記憶できない、2TB以上のディスクが使えないMBRのみ？、VE300では発生しないHDDとの相性問題→[古いページのAmazonレビュー](https://www.amazon.co.jp/product-reviews/B018WUQVY8)
-* 201?年: ZM-VE500 (ZM-SHE500): 日本未発売？、テンキー付きモデル: HDD別売り
+* 2015年11月: ZM-VE350: NTFSフォーマット対応のみに減少、SATA3: [PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/732761.html): VE200/300では可能なマウント状態の記憶ができない、2TB以上のディスクが使えないMBRのみ？、VE300では発生しないHDDとの相性問題→[古いページのAmazonレビュー](https://www.amazon.co.jp/product-reviews/B018WUQVY8)
+* 201?年: ZM-VE500 (ZM-SHE500): 日本未発売？、テンキー付きモデル
 * 2015年2月: iODD 2531:公式にZM-VE300の改良品と書いてあるが、SATA3なのでZM-VE350の後続？米国Amazonでの登録日2015年2月はVE350よりも早い: [iodd](http://en.iodd.kr/wiki/index.php/IODD-2531#Specifications): ファームウェアで、NTFSか、FAT32/exFAT対応かを変更とのこと、まあでも最初だけですね。
-* 2015年2月: iODD 2541:ZM-VE500の後続？上と同じ理由で。AES256暗号化: [iodd](http://en.iodd.kr/wiki/index.php/IODD-2541#Specifications): 同じくファームウェアで、NTFSか、FAT32/exFAT対応かを変更: 2TB以上のディスクが使えないMBRのみ？（そんな容量は不要かつMBRのほうがUEFIではない旧BIOSに対応できる）→[Amazonレビュー](https://www.amazon.co.jp/product-reviews/B00S3G12E6/)
+* 2015年2月: iODD 2541:ZM-VE500の後続？上と同じ理由で。AES256暗号化、テンキー付きモデル: [iodd](http://en.iodd.kr/wiki/index.php/IODD-2541#Specifications): 同じくファームウェアで、NTFSか、FAT32/exFAT対応かを変更: 2TB以上のディスクが使えないMBRのみ？（そんな容量は不要かつMBRのほうがUEFIではない旧BIOSに対応できる）→[Amazonレビュー](https://www.amazon.co.jp/product-reviews/B00S3G12E6/)
 
 ディスプレイ大型化・ボタン操作
-* 2019年9月: iODD MINI: テンキー付き小型モデル: 小型でSSD内蔵 (内蔵のは250MB/秒、M.2 NGFF 2242 SATA)、NTFS/exFAT/FAT32、AES256暗号化、SATA3、USB 3.0 接続: [iodd](http://en.iodd.kr/wiki/index.php/IoddMINI#Specifications): 縦10センチx横4センチの小型で、2.5インチディスク用より横幅半分。[ISOマウントはMBRでのみのよう](http://iodd.kr/wordpress/product/iodd-mini/)。より早いSSDに変えても250MB/秒までしか出ない様子→[米国Amazonレビュー](https://www.amazon.com/product-reviews/B07Y4FR9H7/) 2242のSSDが高いので、より大容量にする予定でコスパ重視なら2.5インチ用も選択しかも。
-* 2022年8月: iODD ST300: テンキー付きモデル、NTFS/exFAT/FAT32、SATA3、Type-C 接続？本体側？(USB 3.1 Gen 1 で5GbpsなのでUSB3.0相当)、下記より暗号化がない: [iodd](http://en.iodd.kr/wiki/index.php/Iodd-ST300#Specifications) [米国Amazonレビュー](https://www.amazon.com/product-reviews/B0B9WRYYX4/)
+* 2019年9月: iODD MINI: テンキー付き小型モデル: 小型でSSD内蔵 (内蔵のは250MB/秒、M.2 NGFF 2242 SATA)、NTFS/exFAT/FAT32、AES256暗号化、SATA3、USB 3.0 接続: [iodd](http://en.iodd.kr/wiki/index.php/IoddMINI#Specifications): 縦10センチx横4センチの小型で、2.5インチディスク用より横幅半分。[ISOマウントはMBRでのみのよう](http://iodd.kr/wordpress/product/iodd-mini/)。より早いSSDに変えても250MB/秒までしか出ない様子→[米国Amazonレビュー](https://www.amazon.com/product-reviews/B07Y4FR9H7/) 2242のSSDが高いので、より大容量にする予定でコスパ重視なら2.5インチ用も選択肢。
+* 2022年8月: iODD ST300: テンキー付きモデル、NTFS/exFAT/FAT32、SATA3、Type-C 接続？本体側？(USB 3.1 Gen 1 で5GbpsなのでUSB3.0相当)、下記ST400と比べ暗号化がない: [iodd](http://en.iodd.kr/wiki/index.php/Iodd-ST300#Specifications) [米国Amazonレビュー](https://www.amazon.com/product-reviews/B0B9WRYYX4/)
 * 2022年6月: iODD ST400: テンキー付きモデル、Type-C 接続？本体側？ (同じくUSB3.0相当)、AES256暗号化: [iodd](http://en.iodd.kr/wiki/index.php/Iodd-ST400#Specifications) [米国Amazonレビュー](https://www.amazon.com/product-reviews/B0B3HQMV5T/)
 
-自分は、iODD MINI 256GBを2019年に、米国Amazonで135ドル(110円レートで1.5万円前後)で買っている。2024年半ばでも133ドルの160レートなら2.1万円です。米AmazonならST300が85ドルの1.35万円、ST400が95ドルの1.5万円くらいか。[iODD ST400を使ってみた](https://qiita.com/JUNKER_TOMATO/items/28b4537e9916632d3831)を見ると、日本Amazonで2022年ではMINI3.1万、iODD ST400が1.6万円です。2024年半ばではST400が3万円、MINI 1TBが５万とかになっている。ZM-VE350が日本Amazonで6千円。
+自分は、iODD MINI 256GBを2019年に、米国Amazonで135ドル(110円レートで1.5万円前後)で買っている。2024年半ばでも133ドルの160円レートなので2.1万円です。米AmazonならST300が85ドルの1.35万円、ST400が95ドルの1.5万円くらいか。[iODD ST400を使ってみた](https://qiita.com/JUNKER_TOMATO/items/28b4537e9916632d3831)を見ると、日本Amazonで2022年ではMINI3.1万、iODD ST400が1.6万円です。2024年半ばではST400が3万円、MINI 1TBが５万とかになっている。ZM-VE350が日本Amazonで6千円。
 
 ### これらOSの関係性
 
-デスクトップ環境
+デスクトップ環境の種類
 * KDE: Linuxのデスクトップ環境としてのオープンソースの計画。1998年リリース。開発に使うツールキットはQt。デスクトップのKDE PlasmaやKDE Geirとしてアプリがある。Kubuntuのデスクトップ環境。
 * GNOME: KDEとは別のデスクトップの開発で、1999年にリリース。ツールキットにもオープンソースを選び、GTK (GIMP ToolKit) を採用した。GTK+ へと書き直され発展したが、さらに後に正式名称を GTK に決定した。Ubuntuやその派生のLinux Mintのデスクトップ環境。
 
@@ -75,20 +75,20 @@ OS
 
 ### OSをライブで起動
 
-1. パソコンの起動直後にキーを連打し、起動メニューを表示。```F12```キーなど、そのパソコン特有の呼び出しキーがあります。メニューから選択できる種類のバイオスもあるかと。バイオスを呼ぶには典型的には```F2```キー。
+1. パソコンの起動直後にキーを押しっぱ（または連打）し、起動メニューを表示。```F12```キーなど、そのパソコン特有の呼び出しキーがあります。メニューから選択できる種類のバイオスもあるかと。バイオスを呼ぶには典型的には```F2```キー。
 2. 起動メニューを呼びだす。ISOイメージのデバイスを選び起動する。起動メニュー内に、Ubuntuまたはデバイスの型番など表示されているので選択する。デバイスが認識されていれば既に表示されています。なければ逆に接続がおかしいとか、イメージの作成に失敗しているとか。（私のパソコンでは、この画面で```ESC```キーを押すとそのままWindows起動、```Alt```+```Ctrl```+```Dell``` で再起動します。私の場合は初回起動時は、ISOを選択してマウントして認識させるために再起動したい）
-3. 次に ```Try Ubuntu``` / ```Install Ubuntu``` を選択する画面になるので Try... を選択。Kubuntu では、```Try or Install Kubuntu``` です。Try or Installを選ぶと、起動画面でTryでライブ起動か、インストールかを選ぶことになります。ライブ起動と決まっていて、UbuntuならTry Ubuntuが早いということです。選択すると読み込みが始まり、途中で```Enter```キーの入力など求められるかもしれません。
-4. ようこそ (Welcome) が開きます。OS感のあるグラフィックの画面です。まだ英語表記で、選択ボックスが「English」となっていれば、一番下の「日本語」を選択します（```End```キーが早い）。「Ubuntuを試す / Kubuntuを試す」を選ぶと起動します。
+3. 次に ```Try Ubuntu``` / ```Install Ubuntu``` などを選択する画面になるので Try... を選択。Kubuntu では、```Try or Install Kubuntu``` です。```Try or Install``` を選ぶと、起動画面にて Try でライブ起動するか、インストールするかを選ぶことになります。ライブ起動と決まっていて、Ubuntuなら ```Try Ubuntu``` を選ぶと早いです。選択すると読み込みが始まり、途中で```Enter```キーの入力など求められるかもしれません。
+4. ようこそ (Welcome) が開きます。OS感のあるグラフィックの画面です。まだ英語表記で、選択ボックスが「English」となっていれば、一番下の「日本語」を選択します（```End```キーで一番下に移動すると早い）。「Ubuntuを試す / Kubuntuを試す」を選ぶと起動します。
 
 ### OSを設定
 一般に、画面が明るいので調整します。ノートパソコンではFnキーとの組み合わせで調整できます。Kubumtuではタスクバー右下の下マークから「バッテリと輝度」です。
 
-* 有線でネットに接続されていなければ、Wifiをつなぎましょう。タスクバーの音量マークのあたりをクリック。目的のWifiが見つかったら、パスワードを入力して接続を押すとつながるかと。一般的ではないとか古いパソコンでは、Wifiデバイスを認識させる難しい手順が必要かもしれません。対応ドライバーが増えていないか、とりあえず最新のOSを使ってみるといいかも。
-* FireFoxでネットを見てみます。ネットにつながっていれば準備完了です。[TWP addon](https://addons.mozilla.org/ja/firefox/addon/traduzir-paginas-web/)で検索し、ページ翻訳用のこの拡張機能は入れておきたい。広告を消すには[uBlock Origin](https://ublockorigin.com/jp)
+* 有線でネットに接続されていなければ、WiFiをつなぎましょう。タスクバーの音量マークのあたりをクリック。目的のWiFiが見つかったら、パスワードを入力して接続を押すとつながるかと。一般的ではないとか古いパソコンでは、WiFiデバイスを認識させる難しい手順が必要かもしれません。対応ドライバーが増えていないか、とりあえず最新のOSを使ってみるといいかも。
+* FireFoxでネットを見てみます。ネットにつながっていれば準備完了です。ページ翻訳用のこの拡張機能 [TWP addon](https://addons.mozilla.org/ja/firefox/addon/traduzir-paginas-web/) は入れておきたい。広告を消すのは [uBlock Origin](https://ublockorigin.com/jp)
 
 Kubuntuでは、ロック画面に10-15分で移行するので変更します。左下の「スタートメニュー」→「KDEシステム設定」→左サイドの「電源管理」→「セッションをサスペンド」をオフにする。ACアダプタ、バッテリーなどそれぞれの条件もあります。
 
-自分の環境ですが、WiFiカードのAX210を認識するには、Ubuntu 23.10ではVentoyで起動する際に電源を入れた初回時のみ可能です。再起動すると認識しない。Kubuntuでは認識しない。
+自分の環境ですが、WiFiカードのAX210を認識するには、Ubuntu 23.10ではVentoyで起動する際に電源を入れた初回時のみ可能です。再起動するとWiFiカードを認識しない。Kubuntuでは認識すらしない。
 <!--端末で以下を実行は再起動が必要なのでできないかも
 ```
 sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.bak
@@ -100,14 +100,14 @@ Ubuntuでは、タスクバーの ja の表示をクリックし、日本語 (Mo
 
 ### Kubuntu のロック画面解除
 
-Kubuntuの初期設定では、しばらく目を離しているとサスペンドになり画面がロックされ Live session user としてパスワードを求められます。その解除方法。自分の環境では、復帰してからアプリを起動できなかったり、固まることが多いので、最初にサスペンドをオフにすべき。Ubuntuでは固まらない。
+Kubuntuの初期設定では、しばらく目を離しているとサスペンドになり画面がロックされ Live session user としてパスワードを求められます。自分の環境では、復帰してからアプリを起動できなかったり、固まることが多いので、最初にサスペンドをオフにすべき。Ubuntuでは固まらない。画面ロックの解除方法です。
 
 1. ```Alt```+```Ctrl```+```F3``` でコマンド入力に切り替える。
 2. ```kubuntu login:``` に対し ```kubuntu``` と入力し決定（```Enter```キー）。
 3. ```Password:``` に対し入力なしで決定。
 4. ```kubuntu@kubuntu:~$``` に対し ```passwd``` と入力し決定。
 5. ```Current password``` は入力なしで決定。（現在のパスワードなし）
-6. ```New password``` に対し、6文字以上でパスワードを作り入力。確認用 (Retype new password) に同じものを再入力する。
+6. ```New password``` に対し、6文字以上でパスワードを作り入力。確認用 (```Retype new password```) に同じものを再入力する。
 7. ```password updated successfully``` で成功（パスワードは正常に更新されました）。```You must choose a longer password.```はもっと長いパスワードにせよ。
 8. ```Alt```+```Ctrl```+```F1``` でログイン画面に戻る。
 
@@ -117,9 +117,9 @@ Kubuntuの初期設定では、しばらく目を離しているとサスペン�
 
 KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/community/getinvolved/translation/)、ここにリンクのある [Summit](https://websvn.kde.org/trunk/l10n-support/ja/summit/messages/) からファイルを入手する。PoEditorなどを使って翻訳し、メールで送信。
 
-* **KDEアプリ一覧**と翻訳された比率: [Apps » stable-kf5 » Japanese](https://l10n.kde.org/stats/gui/stable-kf5/team/ja/)(KDE Localization) 300個以上のアプリ、15万の文字列（優先順位が必要）
+* **KDEアプリ一覧**と翻訳された比率: [Apps » stable-kf5 » Japanese](https://l10n.kde.org/stats/gui/stable-kf5/team/ja/) (KDE Localization) 300個以上のアプリ、15万の文字列（優先順位が必要）
 
-* **署名**は```.po```ファイルの先頭に```# name <mail@address>, 2023```などと記載。これはライセンス上の方針として定まっているので必須だと思うが。```NAME OF TRANSLATORS```などにも自分の名前を記入。[Licensing Policy](https://community.kde.org/Policies/Licensing_Policy)(KDE Community Wiki)
+* **署名**は```.po```ファイルの先頭に```# name <mail@address>, 2023```などと記載。これはライセンス上の方針として定まっているので必須だと思うが。```NAME OF TRANSLATORS```などの翻訳文字列があれば自分の名前を記入。[Licensing Policy](https://community.kde.org/Policies/Licensing_Policy)(KDE Community Wiki)
 * **翻訳の解説**があり、多くの場合に適用しているが、サイトからは解説を消した様子。[KDEの翻訳についてメモ 2](https://qiita.com/Lemon73/items/ad93e1ab5bad0cd1b44a) に古い情報だと書いてあるが、実際にアプリを見てみると割とそうなってます。[Re: 対訳表 2023年 5月 17日 (水) 06:17](https://mail.kde.org/pipermail/kde-jp/2023-May/001485.html) 文字列整形に適用しているとのこと。
 * * [ja/README 基本解説](https://websvn.kde.org/trunk/l10n-support/ja/README?revision=1485927&view=markup)
 * * [ja/bad-patterns.txt ガイドライン型](https://websvn.kde.org/trunk/l10n-support/ja/bad-patterns.txt?revision=900731&view=markup)。
