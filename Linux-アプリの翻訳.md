@@ -270,7 +270,7 @@ flatpak install flathub org.kde.audiotube
 flatpak run org.kde.audiotube
 ```
 
-* [Monophony](https://flathub.org/ja/apps/io.gitlab.zehkira.Monophony) : YouTube Music: 自分のLiveISOでは、ほかのアプリのインストールすると容量不足になるので再起動直後にインストールする。
+* [Monophony](https://flathub.org/ja/apps/io.gitlab.zehkira.Monophony) : YouTube Music: 自分のLiveISOでは、ほかのアプリをインストール後だと容量不足になる場合は再起動直後にインストールする。
 
 ```
 flatpak install flathub io.gitlab.zehkira.Monophony
