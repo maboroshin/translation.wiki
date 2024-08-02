@@ -30,12 +30,6 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 
 ISOを入れた方のドライブに ```/ventoy/ventoy.json``` を作ると Ventoy のオプション設定が可能です。このjsonファイルの文字コードは ```UTF-8``` です（[Plugin Configurator : Ventoy](https://www.ventoy.net/en/plugin_entry.html)）
 
-* control の ```VTOY_MENU_LANGUAGE``` : Ventoy の表示言語（改訳したのでバージョン1.0.99の次のバージョンで改訳されるかと）
-* control の ```VTOY_DEFAULT_SEARCH_ROOT``` : ISO を検索するフォルダを指定できるので、関係のないファイルの列挙を避けられます。
-* control の ```VTOY_DEFAULT_IMAGE``` : 最初から選択状態にするファイル
-* control の ```VTOY_DEFAULT_KBD_LAYOUT``` : 最初から適応するキーボード配列。```QWERTY_USA```が初期値。```JAPAN_106```にしたい？
-* [control](https://www.ventoy.net/en/plugin_control.html)
-
 ```
 {
     "control": [
@@ -48,6 +42,12 @@ ISOを入れた方のドライブに ```/ventoy/ventoy.json``` を作ると Vent
 ```
 
 値の最後は行は ```,``` なしにします。
+
+* control の ```VTOY_MENU_LANGUAGE``` : Ventoy の表示言語（改訳したのでバージョン1.0.99の次のバージョンで改訳されるかと）
+* control の ```VTOY_DEFAULT_SEARCH_ROOT``` : ISO を検索するフォルダを指定できるので、関係のないファイルの列挙を避けられます。
+* control の ```VTOY_DEFAULT_IMAGE``` : 最初から選択状態にするファイル
+* control の ```VTOY_DEFAULT_KBD_LAYOUT``` : 最初から適応するキーボード配列。```QWERTY_USA```が初期値。```JAPAN_106```にしたい？
+* [control](https://www.ventoy.net/en/plugin_control.html) の設定詳細
 
 #### ISOマウント機器
 この節は不要なら読み飛ばしてください。ISOを選択するだけでマウントできる外付けUSBドライブ。仮想光学ディスクドライブ (Virtual ODD)。基本的に2.5インチHDD/SSDに対応。おそらくほとんどが韓国の[IODD社](http://iodd.kr/wordpress/)の製品。
