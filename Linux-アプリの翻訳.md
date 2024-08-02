@@ -16,7 +16,7 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 上記サイトからISOをダウンロードします。より速いサーバーがあるので色んなところからダウンロードし、遅いのをキャンセルします。
 
 次に、ISOを起動できるように書き込みます。
-* [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。オプションの設定方法は下記参照。Ventoyのドライブをマウントするには以下を設定。F5 -> Temporary Control Settings (制御用の設定) -> Mount Ventoy partition after boot Linux (Linux起動後にVentoyパーティションをマウント)
+* [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。オプションの設定方法は下記参照。Ventoyのドライブをマウントし、外付けディスクとして使うには下記参照、または以下を設定。F5 -> Temporary Control Settings (制御用の設定) -> Mount Ventoy partition after boot Linux (Linux起動後にVentoyパーティションをマウント)
 * IODD: ISOを選択するだけでマウントできるUSBの外付けディスクドライブ。Ventoyより前から存在しているのでこれも使っています。USBメモリより高額です。パスワードのボタンを押さないと読み込めないようにできるので、セキュリティは安全になり、同時に読み込みにはひと手間がかかります。最初はISOをマウントしてからPCを再起動しないといけない。何もしなくてもISOマウントと外付けディスクが同時利用可能。
 * [Rufus](https://rufus.ie/ja/) は、USBドライブからISOを起動できるようにする。ひとつのUSBメモリに1個のISOしか入らない。今ではVentoyのほうが楽です。
 * DVDにISOを焼いてから読み込む。最近のUbuntuでは読み込み時間がかかりすぎて、ライブ起動自体ができないかも。DVD8倍速で11MB/秒しか出ない。
@@ -36,7 +36,8 @@ ISOを入れた方のドライブに ```/ventoy/ventoy.json``` を作ると Vent
         { "VTOY_MENU_LANGUAGE": "ja_JP" },
         { "VTOY_DEFAULT_SEARCH_ROOT": "/ISO" },
         { "VTOY_DEFAULT_IMAGE": "/ISO/ubuntu-ja-23.10-desktop-legacy-amd64.iso" },
-        { "VTOY_DEFAULT_KBD_LAYOUT": "QWERTY_USA" }
+        { "VTOY_DEFAULT_KBD_LAYOUT": "QWERTY_USA" },
+        { "VTOY_LINUX_REMOUNT": "1" }
     ]
 }
 ```
@@ -46,7 +47,8 @@ ISOを入れた方のドライブに ```/ventoy/ventoy.json``` を作ると Vent
 * control の ```VTOY_MENU_LANGUAGE``` : Ventoy の表示言語（改訳したのでバージョン1.0.99の次のバージョンで改訳されるかと）
 * control の ```VTOY_DEFAULT_SEARCH_ROOT``` : ISO を検索するフォルダを指定できるので、関係のないファイルの列挙を避けられます。
 * control の ```VTOY_DEFAULT_IMAGE``` : 最初から選択状態にするファイル
-* control の ```VTOY_DEFAULT_KBD_LAYOUT``` : 最初から適応するキーボード配列。```QWERTY_USA```が初期値。```JAPAN_106```にしたい？
+* control の ```VTOY_DEFAULT_KBD_LAYOUT``` : 最初から適応するキーボード配列。```QWERTY_USA```が初期値。日本語キーボードなら ```JAPAN_106```にしたい？
+* control の ```VTOY_LINUX_REMOUNT``` : ```1```にすると、Linux のLive起動時に、ISOの入ったドライブをマウントし、外付けディスクとして使う。起動後は通常マウントできないので。
 * [control](https://www.ventoy.net/en/plugin_control.html) の設定詳細
 
 #### ISOマウント機器
