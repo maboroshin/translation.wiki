@@ -16,8 +16,8 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 上記サイトからISOをダウンロードします。より速いサーバーがあるので色んなところからダウンロードし、遅いのをキャンセルします。
 
 次に、ISOを起動できるように書き込みます。
-* [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。
-* IODD: ISOを選択するだけでマウントできるUSBの外付けディスクドライブ。Ventoyより前から存在しているのでこれも使っています。USBメモリより高額です。パスワードのボタンを押さないと読み込めないようにできるので、セキュリティは安全になり、同時に読み込みにはひと手間がかかります。最初はISOをマウントしてからPCを再起動しないといけない。ISOマウントと外付けディスクが同時利用可能。
+* [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。オプションの設定方法は下記参照。Ventoyのドライブをマウントするには以下を設定。F5 -> Temporary Control Settings (制御用の設定) -> Mount Ventoy partition after boot Linux (Linux起動後にVentoyパーティションをマウント)
+* IODD: ISOを選択するだけでマウントできるUSBの外付けディスクドライブ。Ventoyより前から存在しているのでこれも使っています。USBメモリより高額です。パスワードのボタンを押さないと読み込めないようにできるので、セキュリティは安全になり、同時に読み込みにはひと手間がかかります。最初はISOをマウントしてからPCを再起動しないといけない。何もしなくてもISOマウントと外付けディスクが同時利用可能。
 * [Rufus](https://rufus.ie/ja/) は、USBドライブからISOを起動できるようにする。ひとつのUSBメモリに1個のISOしか入らない。今ではVentoyのほうが楽です。
 * DVDにISOを焼いてから読み込む。最近のUbuntuでは読み込み時間がかかりすぎて、ライブ起動自体ができないかも。DVD8倍速で11MB/秒しか出ない。
 
@@ -25,6 +25,29 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 * NTFS: Windowsで幅広く使える。macOSで書き込み不可。Windowsでは独自の圧縮フォルダや暗号化機能も使える。ジャーナリングシステムのログにより破損ファイルを修復。上記Linuxでは大丈夫だと思うが、Linuxによっては読み込めないかも。
 * exFAT:家電やmacOSでも使える。かなり古いWindows XP では更新プログラムが必要。[断片化しやすい？](https://www.amazon.com/product-reviews/B07Y4FR9H7/)
 * FAT32: 1ファイル4GBまでという上限がある。
+
+### Ventoy 設定
+
+ISOを入れた方のドライブに ```/ventoy/ventoy.json``` を作ると Ventoy のオプション設定が可能です。このjsonファイルの文字コードは ```UTF-8``` です（[Plugin Configurator : Ventoy](https://www.ventoy.net/en/plugin_entry.html)）
+
+* control の ```VTOY_MENU_LANGUAGE``` : Ventoy の表示言語（改訳したのでバージョン1.0.99の次のバージョンで改訳されるかと）
+* control の ```VTOY_DEFAULT_SEARCH_ROOT``` : ISO を検索するフォルダを指定できるので、関係のないファイルの列挙を避けられます。
+* control の ```VTOY_DEFAULT_IMAGE``` : 最初から選択状態にするファイル
+* control の ```VTOY_DEFAULT_KBD_LAYOUT``` : 最初から適応するキーボード配列。```QWERTY_USA```が初期値。```JAPAN_106```にしたい？
+* [control](https://www.ventoy.net/en/plugin_control.html)
+
+```
+{
+    "control": [
+        { "VTOY_MENU_LANGUAGE": "ja_JP" },
+        { "VTOY_DEFAULT_SEARCH_ROOT": "/ISO" },
+        { "VTOY_DEFAULT_IMAGE": "/ISO/ubuntu-ja-23.10-desktop-legacy-amd64.iso" },
+        { "VTOY_DEFAULT_KBD_LAYOUT": "QWERTY_USA" }
+    ]
+}
+```
+
+値の最後は行は ```,``` なしにします。
 
 #### ISOマウント機器
 この節は不要なら読み飛ばしてください。ISOを選択するだけでマウントできる外付けUSBドライブ。仮想光学ディスクドライブ (Virtual ODD)。基本的に2.5インチHDD/SSDに対応。おそらくほとんどが韓国の[IODD社](http://iodd.kr/wordpress/)の製品。
