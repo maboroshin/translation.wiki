@@ -51,7 +51,7 @@ ISOを入れた方のドライブに ```/ventoy/ventoy.json``` を作ると Vent
 * control の ```VTOY_LINUX_REMOUNT``` : ```1```にすると、Linux のLive起動時に、ISOの入ったドライブをマウントし、外付けディスクとして使う。起動後は通常マウントできないので。
 * [control](https://www.ventoy.net/en/plugin_control.html) の設定詳細
 
-#### ISOマウント機器
+### ISOマウント機器
 この節は不要なら読み飛ばしてください。ISOを選択するだけでマウントできる外付けUSBドライブ。仮想光学ディスクドライブ (Virtual ODD)。基本的に2.5インチHDD/SSDに対応。おそらくほとんどが韓国の[IODD社](http://iodd.kr/wordpress/)の製品。
 
 USB2.0時代:
@@ -86,7 +86,7 @@ USB3.0・SATA3時代: SATA3の最大の理論値600Mb/秒(6.0Gbps)。USB3.0は�
 
 Windows 70%（↓）/ OS X 20% (↑) / Chrome OS 4% (↑) / Linux 3% (↑) (出典3)
 
-OS
+OSの種類
 * Ubuntu: 大本のLinuxのひとつ Debian から派生。2005年ごろにはCDからライブ環境で起動できるよう、Debianを改変した。
 * CentOS: 2024年で終了する。商用の Red Hat Enterprise Linux (RHEL) から派生し、無料だった。
 
@@ -98,7 +98,7 @@ OS
 3. [LinuxのデスクトップOSシェアが3％に到達](https://gigazine.net/news/20230712-linux-desktop-market-share-3percent/) (Gigazine、2023年7月13日)
 4. [Historical yearly trends in the usage statistics of Linux subcategories for websites](https://w3techs.com/technologies/history_details/os-linux/all/y) (W3Techs)
 
-### OSをライブで起動
+## OSをライブで起動
 
 1. パソコンの起動直後にキーを押しっぱ（または連打）し、起動メニューを表示。```F12```キーなど、そのパソコン特有の呼び出しキーがあります。メニューから選択できる種類のバイオスもあるかと。バイオスを呼ぶには典型的には```F2```キー。
 2. 起動メニューを呼びだす。ISOイメージのデバイスを選び起動する。起動メニュー内に、Ubuntuまたはデバイスの型番など表示されているので選択する。デバイスが認識されていれば既に表示されています。なければ逆に接続がおかしいとか、イメージの作成に失敗しているとか。（私のパソコンでは、この画面で```ESC```キーを押すとそのままWindows起動、```Alt```+```Ctrl```+```Dell``` で再起動します。私の場合は初回起動時は、ISOを選択してマウントして認識させるために再起動したい）
@@ -196,14 +196,14 @@ Linux Mint MATEとXfceの翻訳はtransifex上にある。
 
 途中で、```Press Enter```で続行などと出るので```Enter```キーを押したり、```続行しますか？[Y/n]```と出るので```y```を入力し```Enter```キーを押す。（たまにこんな感じの入力が必要になる）
 
-1. Kubuntu 用
-```
-sudo add-apt-repository ppa:alexlarsson/flatpak
-```
-
 1. Ubuntu 用
 ```
 sudo add-apt-repository ppa:flatpak/stable
+```
+
+1. Kubuntu 用
+```
+sudo add-apt-repository ppa:alexlarsson/flatpak
 ```
 
 2.
@@ -216,14 +216,14 @@ sudo apt update
 sudo apt install flatpak
 ```
 
-4. Kubuntu (20.04以降)
-```
-sudo apt install plasma-discover-backend-flatpak
-```
-
 4. Ubuntu
 ```
 sudo apt install gnome-software-plugin-flatpak
+```
+
+4. Kubuntu (20.04以降)
+```
+sudo apt install plasma-discover-backend-flatpak
 ```
 
 5.
