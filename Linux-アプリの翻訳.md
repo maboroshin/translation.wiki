@@ -56,7 +56,7 @@ ISOを入れた方のドライブに ```/ventoy/ventoy.json``` を作ると Vent
 
 USB2.0時代:
 USB2.0は遅く、最大で理論値60MB/秒、実測50MB/秒くらいじゃないかな。eSATAの最大の理論値300Mb/秒(3.0Gbps)のほうが早いが、今では珍しい端子なので使い勝手は悪く、古い機器なので理論値近くは出ないかも。
-* 2009年: UMA-ISO : FAT32フォーマットのみ、iodd製、USB 2.0またはeSATA接続: [PC Watch](https://pc.watch.impress.co.jp/docs/news/329315.html) / [PC Watchレビュー](https://pc.watch.impress.co.jp/docs/topic/feature/330194.html): レビューにあるよう iodd の製品
+* 2009年: UMA-ISO : FAT32フォーマットのみ（つまり1ファイル4GBまで）、iodd製、USB 2.0またはeSATA接続: [PC Watch](https://pc.watch.impress.co.jp/docs/news/329315.html) / [PC Watchレビュー](https://pc.watch.impress.co.jp/docs/topic/feature/330194.html): レビューにあるよう iodd の製品
 * 2011年2月: UMA-ISO2: NTFSフォーマットにも対応、USB 2.0またはeSATA接続: [PC Watch](https://pc.watch.impress.co.jp/docs/news/424910.html): 
 * 2011年: ZM-VE200: [SATA2](https://www.techpowerup.com/138624/zalman-announces-hdd-enclosure-with-virtual-drive-feature)、USB2.0またはeSATA接続: [Zalman](https://web.archive.org/web/20140420005726/http://www.zalman.com/jpn/product/Product_Read.php?Idx=666)
 
@@ -65,11 +65,15 @@ USB3.0時代: SATA2の最大の理論値300Mb/秒(3.0Gbps)。これがボトル�
 * 2013年1月: ZM-VE400: テンキー付きモデル: exFATやNTFSフォーマット対応、[SATA2](https://web.archive.org/web/20150406062411/http://www.zalman.com/jpn/product/Product_Read.php?Idx=750)、USB 3.0 接続: [エルミタージュ](https://www.gdm.or.jp/pressrelease/2013/0123/18088)
 * 2013年8月: iSOMOUNT3: USB3.0、最大3つのISOファイルを切り替えてマウント。商品名の3はその意味でしょう。
 
+用語
+*MBR : 2TB以上のディスクが使えない。古いBIOSに対応できる（外付けで幅広い対応ならMBRか）。プライマリパーティション4個まで制限。
+*GPT: 2TB以上のディスクならこちら。古いBIOSから認識できない。パーティションテーブルの破損にMBRより強い（PC内蔵ディスクならGPTか）。
+
 USB3.0・SATA3時代: SATA3の最大の理論値600Mb/秒(6.0Gbps)。USB3.0は最大で理論値640MB/秒、実測500-550MB/秒ほど。なので、2.5インチSSDの最大速度550MB/秒ほど出る可能性がある。使用チップが古いとそこまで出ないかもしれない。相性問題が出やすい、
-* 2015年11月: ZM-VE350: NTFSフォーマット対応のみに減少、SATA3: [PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/732761.html): VE200/300では可能なマウント状態の記憶ができない、2TB以上のディスクが使えないMBRのみ？、VE300では発生しないHDDとの相性問題→[古いページのAmazonレビュー](https://www.amazon.co.jp/product-reviews/B018WUQVY8)
+* 2015年11月: ZM-VE350: NTFSフォーマット対応のみに減少、SATA3: [PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/732761.html): VE200/300では可能なマウント状態の記憶ができない、またMBRのみ？、VE300では発生しないHDDとの相性問題→[古いページのAmazonレビュー](https://www.amazon.co.jp/product-reviews/B018WUQVY8)
 * 201?年: ZM-VE500 (ZM-SHE500): 日本未発売？、テンキー付きモデル
 * 2015年2月: iODD 2531:公式にZM-VE300の改良品と書いてあるが、SATA3なのでZM-VE350の後続？米国Amazonでの登録日2015年2月はVE350よりも早い: [iodd](http://en.iodd.kr/wiki/index.php/IODD-2531#Specifications): ファームウェアで、NTFSか、FAT32/exFAT対応かを変更とのこと、まあでも最初だけですね。
-* 2015年2月: iODD 2541:ZM-VE500の後続？上と同じ理由で。AES256暗号化、テンキー付きモデル: [iodd](http://en.iodd.kr/wiki/index.php/IODD-2541#Specifications): 同じくファームウェアで、NTFSか、FAT32/exFAT対応かを変更: 2TB以上のディスクが使えないMBRのみ？（そんな容量は不要かつMBRのほうがUEFIではない旧BIOSに対応できる）→[Amazonレビュー](https://www.amazon.co.jp/product-reviews/B00S3G12E6/)
+* 2015年2月: iODD 2541:ZM-VE500の後続？上と同じ理由で。AES256暗号化、テンキー付きモデル: [iodd](http://en.iodd.kr/wiki/index.php/IODD-2541#Specifications): 同じくファームウェアで、NTFSか、FAT32/exFAT対応かを変更: MBRのみ？（そんな容量は不要かつMBRのほうがUEFIではない旧BIOSに対応できる）→[Amazonレビュー](https://www.amazon.co.jp/product-reviews/B00S3G12E6/)
 
 ディスプレイ大型化・ボタン操作
 * 2019年9月: iODD MINI: テンキー付き小型モデル: 小型でSSD内蔵 (内蔵のは250MB/秒、M.2 NGFF 2242 SATA)、NTFS/exFAT/FAT32、AES256暗号化、SATA3、USB 3.0 接続: [iodd](http://en.iodd.kr/wiki/index.php/IoddMINI#Specifications): 縦10センチx横4センチの小型で、2.5インチディスク用より横幅半分。[ISOマウントはMBRでのみのよう](http://iodd.kr/wordpress/product/iodd-mini/)。より早いSSDに変えても250MB/秒までしか出ない様子→[米国Amazonレビュー](https://www.amazon.com/product-reviews/B07Y4FR9H7/) 2242のSSDが高いので、より大容量にする予定でコスパ重視なら2.5インチ用も選択肢。
