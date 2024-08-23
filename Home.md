@@ -39,7 +39,7 @@
 * PC Fan Speed [FanCtrl](https://github.com/lich426/FanCtrl)
 * UserScript Manager [violentmonkey](https://github.com/violentmonkey/violentmonkey) （残り翻訳、既存訳の修正）
 * YouTube Music client [Harmony-Music](https://github.com/anandnet/Harmony-Music) （全訳）
-* YouTube Music client ~~[BlackHole](https://github.com/Sangwan5688/BlackHole) 消滅
+* YouTube Music client ~~[BlackHole](https://github.com/Sangwan5688/BlackHole)~~ 消滅
 
 ### 候補
 ### 多言語化待ち
