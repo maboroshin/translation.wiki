@@ -42,6 +42,7 @@
 * YouTube Music client ~~[BlackHole](https://github.com/Sangwan5688/BlackHole)~~ 消滅
 
 ### 候補
+* [grayjay-android](https://github.com/futo-org/grayjay-android)
 * [SimpMusic](https://github.com/maxrave-dev/SimpMusic)
 * [RiMusic](https://github.com/fast4x/RiMusic)
 
