@@ -6,7 +6,7 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 * [A Complete Guide To Default **Ubuntu** Apps And Their Purposes](https://www.ubuntubuzz.com/2021/05/a-complete-guide-to-default-ubuntu-apps-and-their-purposes.html), 2021
 * [A Complete Guide To **Kubuntu** Default Apps And Their Purposes](https://www.ubuntubuzz.com/2023/01/a-complete-guide-to-kubuntu-default-apps-and-their-purposes.html), 2023
 
-* [Flathub](https://flathub.org/ja) アプリストア。ここに登録されているとインストールしやすい。
+* [Flathub](https://flathub.org/ja) アプリストア。ここに登録されているとインストールしやすい。（このサイトも私がけっこう翻訳しています）
 
 ## OS の ISO を入手し準備
 インストールせずライブ環境で起動するための準備です。流行りのLinuxの種類（ディストリビューション）を選びましょう。
