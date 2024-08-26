@@ -259,6 +259,8 @@ flatpak install flathub org.kde.plasmatube
 flatpak run org.kde.plasmatube
 ```
 
+* [Pipelinw](https://flathub.org/ja/apps/de.schmidhuberj.tubefeeder) YouTube チャンネル購読アプリ: 要[MPV](https://flathub.org/ja/apps/io.mpv.Mpv)など。
+
 * [Pipe viewer](https://github.com/trizen/pipe-viewer) YouTube 閲覧アプリ: 翻訳未対応: FlathubでなくMakedeb使用。要Git。
 
 
@@ -290,6 +292,8 @@ makedeb -si
 ```
 
 終わったらスタートメニューに GTK+ Pipe Viewer として追加されている。
+
+* [SpMp](https://flathub.org/ja/apps/dev.toastbits.spmp) YouTube Music
 
 * [AudioTube](https://apps.kde.org/audiotube/) : YouTube Music: Kubuntuで起動 / Ubuntuは起動失敗
 
