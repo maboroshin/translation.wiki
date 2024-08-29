@@ -41,6 +41,9 @@
 * YouTube Music client [Harmony-Music](https://github.com/anandnet/Harmony-Music) （全訳）
 * YouTube Music client ~~[BlackHole](https://github.com/Sangwan5688/BlackHole)~~ 消滅
 
+2024
+YouTube client for music ~~[Musify](https://github.com/gokadzev/Musify)
+
 ### 候補
 * [grayjay-android](https://github.com/futo-org/grayjay-android)
 * [SimpMusic](https://github.com/maxrave-dev/SimpMusic)
