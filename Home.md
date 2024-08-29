@@ -42,7 +42,8 @@
 * YouTube Music client ~~[BlackHole](https://github.com/Sangwan5688/BlackHole)~~ 消滅
 
 2024
-YouTube client for music ~~[Musify](https://github.com/gokadzev/Musify)
+YouTube client for music ~~[Musify](https://github.com/gokadzev/Musify) （全訳）
+[Fossify Music Player](https://github.com/FossifyOrg/Music-Player) （調整）開発者が機械翻訳を入れてあった感じ
 
 ### 候補
 * [SimpMusic](https://github.com/maxrave-dev/SimpMusic)
