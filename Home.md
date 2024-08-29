@@ -45,9 +45,9 @@
 YouTube client for music ~~[Musify](https://github.com/gokadzev/Musify)
 
 ### 候補
-* [grayjay-android](https://github.com/futo-org/grayjay-android)
 * [SimpMusic](https://github.com/maxrave-dev/SimpMusic)
 * [RiMusic](https://github.com/fast4x/RiMusic)
+* [grayjay-android](https://github.com/futo-org/grayjay-android) - ほぼ翻訳済み
 
 ### 多言語化待ち
 * Online YouTube & Music [Beatbump](https://github.com/snuffyDev/Beatbump) - https://beatbump.io/ 音楽聞くのに一番使ってる推し（だったが2023年半ばから動作しない）。<!--改造中でiOSでは数分の曲間になる。-->issue  [#128](https://github.com/snuffyDev/Beatbump/issues/128) に多言語化の質問あり、返答なし。
