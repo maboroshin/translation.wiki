@@ -42,13 +42,15 @@
 * YouTube Music client ~~[BlackHole](https://github.com/Sangwan5688/BlackHole)~~ 消滅
 
 2024
+* YouTube Music client [SpMp](https://github.com/toasterofbread/spmp/) （第一段階の修正済み・また後日第二弾）ふりがな付きで歌詞を表示。イギリス系日本人ということで不自然な日本語あった。
+* YouTube subscription list viewer [Pipeline](https://flathub.org/ja/apps/de.schmidhuberj.tubefeeder) （翻訳追加）
 * YouTube client for music ~~[Musify](https://github.com/gokadzev/Musify) （全訳）
 * Music player [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) （調整）開発者が機械翻訳を入れてあった感じ
 * YouTube and YouTube Music client for music [SimpMusic](https://github.com/maxrave-dev/SimpMusic) （調整だが機械翻訳？が多くて手間はかかった） 動画再生も可能
 * [RiMusic](https://github.com/fast4x/RiMusic) （追加翻訳）2/3翻訳済みだった
 
 ### 候補
-* YouTube and multi sources client [grayjay-android](https://github.com/futo-org/grayjay-android) - ほぼ翻訳済み Android版で登場したが、Windows版を開発中とのことで期待大
+* YouTube and multi sources client **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場したが、Windows版を開発中とのことで期待大
 
 ### 多言語化待ち
 * YouTube client [NewFlow](https://github.com/malisipi/NewFlow) - 開発初期状態だが、いい感じ。
