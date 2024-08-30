@@ -42,16 +42,17 @@
 * YouTube Music client ~~[BlackHole](https://github.com/Sangwan5688/BlackHole)~~ 消滅
 
 2024
-YouTube client for music ~~[Musify](https://github.com/gokadzev/Musify) （全訳）
-[Fossify Music Player](https://github.com/FossifyOrg/Music-Player) （調整）開発者が機械翻訳を入れてあった感じ
+* YouTube client for music ~~[Musify](https://github.com/gokadzev/Musify) （全訳）
+* Music player [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) （調整）開発者が機械翻訳を入れてあった感じ
+* YouTube and YouTube Music client for music [SimpMusic](https://github.com/maxrave-dev/SimpMusic) （調整だが機械翻訳？が多くて手間はかかった） 動画再生も可能
+* [RiMusic](https://github.com/fast4x/RiMusic) （追加翻訳）2/3翻訳済みだった
 
 ### 候補
-* [SimpMusic](https://github.com/maxrave-dev/SimpMusic)
-* [RiMusic](https://github.com/fast4x/RiMusic)
-* [grayjay-android](https://github.com/futo-org/grayjay-android) - ほぼ翻訳済み
+* YouTube and multi sources client [grayjay-android](https://github.com/futo-org/grayjay-android) - ほぼ翻訳済み Android版で登場したが、Windows版を開発中とのことで期待大
 
 ### 多言語化待ち
-* Online YouTube & Music [Beatbump](https://github.com/snuffyDev/Beatbump) - https://beatbump.io/ 音楽聞くのに一番使ってる推し（だったが2023年半ばから動作しない）。<!--改造中でiOSでは数分の曲間になる。-->issue  [#128](https://github.com/snuffyDev/Beatbump/issues/128) に多言語化の質問あり、返答なし。
+* YouTube client [NewFlow](https://github.com/malisipi/NewFlow) - 開発初期状態だが、いい感じ。
+* 最近動作しない Online YouTube & Music [Beatbump](https://github.com/snuffyDev/Beatbump) - https://beatbump.io/ 音楽聞くのに一番使ってる推し（だったが2023年半ばから動作しない）。<!--改造中でiOSでは数分の曲間になる。-->issue  [#128](https://github.com/snuffyDev/Beatbump/issues/128) に多言語化の質問あり、返答なし。
 * Online reddit [troddit](https://github.com/burhan-syed/troddit) - https://www.troddit.com/
 <!--* 消滅 ~~Online YouTube https://tunezeal.com/ 日本語で検索すると結果が変なことも~~-->
 
