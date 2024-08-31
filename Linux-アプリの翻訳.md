@@ -115,7 +115,7 @@ OSの種類
 一般に、画面が明るいので調整します。ノートパソコンではFnキーとの組み合わせで調整できます。Kubumtuではタスクバー右下の下マークから「バッテリと輝度」です。
 
 * 有線でネットに接続されていなければ、WiFiをつなぎましょう。タスクバーの音量マークのあたりをクリック。目的のWiFiが見つかったら、パスワードを入力して接続を押すとつながるかと。一般的ではないとか古いパソコンでは、WiFiデバイスを認識させる難しい手順が必要かもしれません。対応ドライバーが増えていないか、とりあえず最新のOSを使ってみるといいかも。
-* FireFoxでネットを見てみます。ネットにつながっていれば準備完了です。ページ翻訳用の拡張機能 [TWP addon](https://addons.mozilla.org/ja/firefox/addon/traduzir-paginas-web/) は入れておきたい。広告を消すのは [uBlock Origin](https://ublockorigin.com/jp)
+* FireFoxでネットを見てみます。ネットにつながっていれば準備完了です。ページ翻訳用の拡張機能 [TWP addon](https://addons.mozilla.org/ja/firefox/addon/traduzir-paginas-web/) は入れておきたい。広告を消すのは [uBlock Origin](https://ublockorigin.com/jp)、夜にダークモードのサイトにするには[Dark Reader](https://darkreader.org/) （Dark Reader は私が翻訳）
 
 Kubuntuでは、ロック画面に10-15分で移行するので変更します。左下の「スタートメニュー」→「KDEシステム設定」→左サイドの「電源管理」→「セッションをサスペンド」をオフにする。ACアダプタ、バッテリーなどそれぞれの条件もあります。
 
