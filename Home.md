@@ -50,7 +50,7 @@
 * YouTube client for music ~~[Musify](https://github.com/gokadzev/Musify) （全訳）
 * Music player [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) （調整）開発者が機械翻訳を入れてあった感じ
 * YouTube and YouTube Music client for music [SimpMusic](https://github.com/maxrave-dev/SimpMusic) （調整だが機械翻訳？が多くて手間はかかった） 動画再生も可能
-* [RiMusic](https://github.com/fast4x/RiMusic) （追加翻訳）2/3翻訳済みだった
+* [RiMusic](https://github.com/fast4x/RiMusic) （追加翻訳）2/3翻訳済みだった。有望なアプリだが、元の意味がわかりにくかったり、問題を抱えている。
 
 ### 候補
 * YouTube and multi sources client **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場したが、Windows版を開発中とのことで期待大
