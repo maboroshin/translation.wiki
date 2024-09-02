@@ -10,6 +10,9 @@
 * DarkReader 拡張機能 （翻訳修正 & ヘルプ翻訳）
 
 2023
+* Script repository : Greayfork https://greasyfork.org/（翻訳修正）
+* Linux App Store : Flathub https://flathub.org/（翻訳修正）この2個のオンラインサイトは、全体にわたって統一、修正しています。
+
 * Password Generator [Password Tech](https://github.com/cthoeing/passwordtech)（全訳）日本語ファイルは別途ダウンロード
 * yt-dlp [youtube-dl-gui](https://github.com/murrty/youtube-dl-gui) murrty作（追加翻訳※）(Mac用のyt-dllp系は英語のみの[Stacher](https://stacher.io/)もある)
 * yt-dlp [yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) カンナギ作（全訳）
