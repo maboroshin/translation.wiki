@@ -90,19 +90,27 @@ USB3.0・SATA3時代: SATA3の最大の理論値600Mb/秒(6.0Gbps)。USB3.0は�
 * KDE: Linuxのデスクトップ環境としてのオープンソースの計画。1998年リリース。開発に使うツールキットはQt。デスクトップのKDE PlasmaやKDE Geirとしてアプリがある。Kubuntuのデスクトップ環境。
 * GNOME: KDEとは別のデスクトップの開発で、1999年にリリース。ツールキットにもオープンソースを選び、GTK (GIMP ToolKit) を採用した。GTK+ へと書き直され発展したが、さらに後に正式名称を GTK に決定した。Ubuntuやその派生のLinux Mintのデスクトップ環境。
 
-Windows 70%（↓）/ OS X 20% (↑) / Chrome OS 4% (↑) / Linux 3% (↑) (出典3)
+シェア
+* 2023年Windows 70%（↓）/ OS X 20% (↑) / Chrome OS 4% (↑) / Linux 3% (↑) (出典3)
+Linuxは2023年3.18％から、12か月後2024年の4.55％と増加傾向にある。Macは減少傾向 (出典4) 続いてChromeOSが2%（2024年、出典5）
 
 OSの種類
 * Ubuntu: 大本のLinuxのひとつ Debian から派生。2005年ごろにはCDからライブ環境で起動できるよう、Debianを改変した。
 * CentOS: 2024年で終了する。商用の Red Hat Enterprise Linux (RHEL) から派生し、無料だった。
 
-ウェブサーバーの使用率としてはLinuxが多く、2012年は Debian 29% /CentOS 29% /Ubuntu 18% /Red Hat 12.7%/ Fedora 5.2% で以上の4強だったのが、2023年には Ubuntu 32%/ Debian 17% /CentOS 8% ほかは1%未満になっている(出典4)。CentOS は今後さらに減るのだろう。
+ウェブサーバーの使用率としてはLinuxが多く、2012年は Debian 29% /CentOS 29% /Ubuntu 18% /Red Hat 12.7%/ Fedora 5.2% で四強だったのが、2023年には Ubuntu 32%/ Debian 17% /CentOS 8% 、ほかは1%未満になっている(出典7)。CentOS は今後さらに減るのだろう。Ubuntu もシェア1位なものの減ってきている。
 
-参考文献:
+Linux Mintも含めた別の2016年までのグラフでは、UbuntuよりもLinux Mintのほうがシェアがある。(出典7) その推定の出典元を辿ると、検索数のランキングなので信頼性は低いの注意ということだ。2024年で、1位:MX Linux 2461、2位:Mint 2212、6位:Ubuntu 1135となっている。(出典8)
+
+出典:
 1. [第8回】デスクトップ環境ってなんだろう？](https://pc.watch.impress.co.jp/docs/column/ubuntu/1430476.html) (PC Watch [Ubuntu日和](https://pc.watch.impress.co.jp/docs/column/ubuntu/index2022.html)、2022年8月6日)
-2. [【第1回】Ubuntuのススメ](https://pc.watch.impress.co.jp/docs/column/ubuntu/1403270.html) (PC Watch Ubuntu日和、2022年4月23日)
+2. [【第1回】Ubu5ntuのススメ](https://pc.watch.impress.co.jp/docs/column/ubuntu/1403270.html) (PC Watch Ubuntu日和、2022年4月23日)
 3. [LinuxのデスクトップOSシェアが3％に到達](https://gigazine.net/news/20230712-linux-desktop-market-share-3percent/) (Gigazine、2023年7月13日)
-4. [Historical yearly trends in the usage statistics of Linux subcategories for websites](https://w3techs.com/technologies/history_details/os-linux/all/y) (W3Techs)
+4. [Linuxのシェアがじわじわと伸長。デスクトップ向けOSでシェア5％の大台到達も間近？](https://internet.watch.impress.co.jp/docs/yajiuma/1620761.html) (Internet Watch、2024年9月3日)
+5. [Desktop Operating System Market Share Worldwide](https://gs.statcounter.com/os-market-share/desktop/worldwide) (statcounter GlobalStats)
+6. [Ubuntu market-share is in a nosedive (and that's ok)](https://lunduke.substack.com/p/ubuntu-market-share-is-in-a-nosedive) (The Lunduke Journal of Technology, 2022)
+7. [Historical yearly trends in the usage statistics of Linux subcategories for websites](https://w3techs.com/technologies/history_details/os-linux/all/y) (W3Techs)
+8. [DistroWatch Page Hit Ranking](https://distrowatch.com/dwres.php?resource=popularity) (distrowatch)
 
 ## OSをライブで起動
 
