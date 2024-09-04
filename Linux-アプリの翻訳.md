@@ -101,7 +101,7 @@ OSの種類
 
 ウェブサーバーの使用率としてはLinuxが多く、2012年は Debian 29% /CentOS 29% /Ubuntu 18% /Red Hat 12.7%/ Fedora 5.2% で四強だったのが、2023年には Ubuntu 32%/ Debian 17% /CentOS 8% 、ほかは1%未満になっている(出典7)。CentOS は今後さらに減るのだろう。Ubuntu もシェア1位なものの減ってきている。
 
-Linux Mintも含めた別の2016年までのグラフでは、UbuntuよりもLinux Mintのほうがシェアがある。(出典7) その推定の出典元を辿ると、検索数のランキングなので信頼性は低いの注意ということだ。2024年で、1位:MX Linux 2461、2位:Mint 2212、6位:Ubuntu 1135となっている。(出典8)
+Linux Mintも含めた別の2016年までのグラフでは、UbuntuよりもLinux Mintのほうがシェアがある。(出典7) その推定の出典元を辿ると、検索数のランキングなので信頼性は低く注意ということだ。2024年で、1位:MX Linux 2461、2位:Mint 2212、6位:Ubuntu 1135となっている。(出典8)
 
 出典:
 1. [第8回】デスクトップ環境ってなんだろう？](https://pc.watch.impress.co.jp/docs/column/ubuntu/1430476.html) (PC Watch [Ubuntu日和](https://pc.watch.impress.co.jp/docs/column/ubuntu/index2022.html)、2022年8月6日)
