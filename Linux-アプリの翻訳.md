@@ -17,8 +17,9 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 
 上記サイトからISOをダウンロードします。より速いサーバーがあるので色んなところからダウンロードし、遅いのをキャンセルします。
 
+### ISOの書き込みや仮想マウント
 次に、ISOを起動できるように書き込みます。
-* [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。オプションの設定方法は下記参照。Ventoyのドライブをマウントし、外付けディスクとして使うには下記参照、または以下を設定。F5 -> Temporary Control Settings (制御用の設定) -> Mount Ventoy partition after boot Linux (Linux起動後にVentoyパーティションをマウント)
+* [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。オプションの設定方法は下記参照。Ventoyのドライブをマウントし、外付けディスクとして使うには以下を設定、または下記の定義ファイル。F5 -> Temporary Control Settings (制御用の設定) -> Mount Ventoy partition after boot Linux (Linux起動後にVentoyパーティションをマウント)
 * IODD: ISOを選択するだけでマウントできるUSBの外付けディスクドライブ。Ventoyより前から存在しているのでこれも使っています。USBメモリより高額です。パスワードのボタンを押さないと読み込めないようにできるので、セキュリティは安全になり、同時に読み込みにはひと手間がかかります。最初はISOをマウントしてからPCを再起動しないといけない。何もしなくてもISOマウントと外付けディスクが同時利用可能。Ventoyと違いCD/DVDドライブをエミュレートしているためか、VENTOYから起動できないMacrium Reflectが起動可能。
 * [Rufus](https://rufus.ie/ja/) は、USBドライブからISOを起動できるようにする。ひとつのUSBメモリに1個のISOしか入らないため、今ではVentoyのほうが楽です。
 * DVDにISOを焼いてから読み込む。最近のUbuntuでは読み込み時間がかかりすぎて、ライブ起動自体ができないかも。DVD8倍速で11MB/秒しか出ない。一方で、上記の3種の仮想ドライブからは起動できないCD/DVDからしか起動できない、ファームウェア更新用の古いISOもありました。
@@ -28,7 +29,7 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 * exFAT:家電やmacOSでも使える。かなり古いWindows XP では更新プログラムが必要。[断片化しやすい？](https://www.amazon.com/product-reviews/B07Y4FR9H7/)
 * FAT32: 1ファイル4GBまでという上限がある。
 
-### Ventoy 設定
+### Ventoy 設定と定義ファイルの作成
 
 ISOを入れた方のドライブに ```/ventoy/ventoy.json``` を作ると Ventoy のオプション設定が可能です。このjsonファイルの文字コードは ```UTF-8``` です（[Plugin Configurator : Ventoy](https://www.ventoy.net/en/plugin_entry.html)）
 
@@ -53,7 +54,7 @@ ISOを入れた方のドライブに ```/ventoy/ventoy.json``` を作ると Vent
 * control の ```VTOY_LINUX_REMOUNT``` : ```1```にすると、Linux のLive起動時に、ISOの入ったドライブをマウントし、外付けディスクとして使う。起動後は通常マウントできないので。
 * [control](https://www.ventoy.net/en/plugin_control.html) の設定詳細
 
-### ISOマウント機器
+### ISOマウント機器の一覧と小史
 この節は不要なら読み飛ばしてください。ISOを選択するだけでマウントできる外付けUSBドライブ。仮想光学ディスクドライブ (Virtual ODD)。基本的に2.5インチHDD/SSDに対応。おそらくほとんどが韓国の[IODD社](http://iodd.kr/wordpress/)の製品。
 
 USB2.0時代:
