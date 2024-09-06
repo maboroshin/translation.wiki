@@ -10,7 +10,7 @@
 * DarkReader 拡張機能 （翻訳修正 & ヘルプ翻訳）
 
 2023
-* Script repository : Greayfork https://greasyfork.org/（翻訳修正）
+* Script repository : Greayfork https://greasyfork.org/ （翻訳修正）
 * Linux App Store : Flathub https://flathub.org/ （翻訳修正）この2個のオンラインサイトは、全体にわたって統一、修正しています。
 
 * Password Generator [Password Tech](https://github.com/cthoeing/passwordtech)（全訳）日本語ファイルは別途ダウンロード
