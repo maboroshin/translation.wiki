@@ -4,7 +4,7 @@
 
 2022末
 * Clipborad maneger [CopyQ](https://github.com/hluk/CopyQ) （追加翻訳※）
-* Screenshot [ShairX](https://github.com/ShareX/ShareX) （追加翻訳※、全体見直し）
+* Screenshot [ShairX](https://github.com/ShareX/ShareX) （追加翻訳※、[全体見直し](https://github.com/ShareX/ShareX/pull/6638/files)）
 * Screenshot [ksnip](https://github.com/ksnip/ksnip) （追加翻訳※）
 * yt-dlp & doujinshi [Hitomi Downloader](https://github.com/KurtBestor/Hitomi-Downloader) （翻訳修正）
 * DarkReader 拡張機能 （翻訳修正 & ヘルプ翻訳）
