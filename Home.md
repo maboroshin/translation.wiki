@@ -53,7 +53,7 @@
 * [RiMusic](https://github.com/fast4x/RiMusic) （追加翻訳）2/3翻訳済みだった。有望なアプリだが、元の意味がわかりにくかったり、問題を抱えている。
 
 ### 候補
-* YouTube and multi sources client **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場したが、Windows版を開発中とのことで期待大
+* YouTube and multi sources client **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
 
 ### 多言語化待ち
 * YouTube client [NewFlow](https://github.com/malisipi/NewFlow) - 開発初期状態だが、いい感じ。
