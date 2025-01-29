@@ -7,11 +7,11 @@
 * Screenshot [ShairX](https://github.com/ShareX/ShareX) （追加翻訳※、[全体見直し](https://github.com/ShareX/ShareX/pull/6638/files)）
 * Screenshot [ksnip](https://github.com/ksnip/ksnip) （追加翻訳※）
 * yt-dlp & doujinshi [Hitomi Downloader](https://github.com/KurtBestor/Hitomi-Downloader) （翻訳修正）
-* DarkReader 拡張機能 （翻訳修正 & ヘルプ翻訳）
+* Browser dark mode [DarkReader](https://darkreader.org/) 拡張機能 （[機械翻訳を随時修正](https://github.com/darkreader/darkreader/pull/1717/files) & [ヘルプ翻訳](https://darkreader.org/help/ja/)）
 
 2023
 * Script repository : Greayfork https://greasyfork.org/ （翻訳修正）
-* Linux App Store : Flathub https://flathub.org/ （翻訳修正）この2個のオンラインサイトは、全体にわたって統一、修正しています。
+* Linux App Store : Flathub https://flathub.org/ja （翻訳修正）この2個のオンラインサイトは、全体にわたって修正し用語を統一。
 
 * Password Generator [Password Tech](https://github.com/cthoeing/passwordtech)（全訳）日本語ファイルは別途ダウンロード
 * yt-dlp [youtube-dl-gui](https://github.com/murrty/youtube-dl-gui) murrty作（追加翻訳※）(Mac用のyt-dllp系は英語のみの[Stacher](https://stacher.io/)もある)
@@ -25,7 +25,7 @@
 * * 使い方の詳細 [Watch YouTube Ad-Free and with SponsorBlock on iOS, iPadOS, tvOS and macOS with Privacy-Friendly App Yattee!](https://www.reddit.com/r/ios/comments/13b9hgs/watch_youtube_adfree_and_with_sponsorblock_on_ios/) (reddit)
 * Music Player Desktop [harmonoid](https://github.com/harmonoid/harmonoid) （見直し、少し翻訳追加）YouTube/YouTube Musicの再生にも対応
 * Music Player for streaming service Desktop (広告飛ばし有) [nuclear](https://github.com/nukeop/nuclear) （見直し、少し翻訳追加）YouTube SoundCloud Bandcamp Last.fm / 読み込みが遅い場合 Invidious のインスタンスを変更しよう
-* Music Player for streaming service Desktop [Moosync](https://github.com/Moosync/Moosync) （見直し、翻訳追加）Youtube Spotify Last.fm
+* Music Player for streaming service Desktop ~~[Moosync](https://github.com/Moosync/Moosync)~~ 開発中止（見直し、翻訳追加）Youtube Spotify Last.fm
 * YouTube Account Playlist for AIMP [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は別の方が翻訳済み。
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
 * Online music streaming for YouTube [holoplay-pwa](https://github.com/stephane-r/holoplay-pwa) （全訳）https://app.holoplay.io/
@@ -47,7 +47,7 @@
 2024
 * YouTube Music client [SpMp](https://github.com/toasterofbread/spmp/) （第一段階の修正済み・また後日第二弾）ふりがな付きで歌詞を表示。イギリス系日本人ということで不自然な日本語あった。
 * YouTube subscription list viewer [Pipeline](https://flathub.org/ja/apps/de.schmidhuberj.tubefeeder) （翻訳追加）
-* YouTube client for music ~~[Musify](https://github.com/gokadzev/Musify) （全訳）
+* YouTube client for music [Musify](https://github.com/gokadzev/Musify) （全訳）
 * Music player [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) （調整）開発者が機械翻訳を入れてあった感じ
 * YouTube and YouTube Music client for music [SimpMusic](https://github.com/maxrave-dev/SimpMusic) （調整だが機械翻訳？が多くて手間はかかった） 動画再生も可能
 * [RiMusic](https://github.com/fast4x/RiMusic) （追加翻訳）2/3翻訳済みだった。有望なアプリだが、元の英語の意味がわかりにくかったり、ほかの問題を抱えている。
