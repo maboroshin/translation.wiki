@@ -1,4 +1,4 @@
-'''[https://github.com/ShareX/ShareX ShareX] の日本語化'''はかなり大変です。リソースファイルが80以上のファイルに分かれているためです。翻訳には指定されたツールを使用。（Update: 2022-11）[https://getsharex.com/changelog ShareX's changelog]
+'''[https://github.com/ShareX/ShareX ShareX] の日本語化'''はかなり大変です。リソースファイルが80以上のファイルに分かれているためです。翻訳には指定されたツールを使用。（Update: 2022-11）[https://getsharex.com/changelog ShareX's changelog] (ShareX Localization Files List)
 
 各 <code>ShareX.xxx</code> フォルダの下位のフォルダ <code>Forms</code> と <code>Properties</code> 内にリソースの <code>.resx</code> ファイルがあります。<code>ja-JP</code> のついていないものが英語用で、対応する <code>ja-JP</code>付きのファイルを先行する翻訳者の方が作成済みなのでかなりの労力が省けます。
 *ShareX.HelpersLib/'''Forms'''/ColorPickerForm.ja-JP.resx
