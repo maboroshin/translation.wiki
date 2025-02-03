@@ -19,6 +19,24 @@ Open target app and click install button, so click downloaded file.
 
 e.g. [Pipeline](https://flathub.org/ja/apps/de.schmidhuberj.tubefeeder)
 
+Retuned error when try run the app:
+
+```
+flatpak run de.schmidhuberj.tubefeeder
+
+Note that the directories 
+
+'/var/lib/flatpak/exports/share'
+'/home/ubuntu/.local/share/flatpak/exports/share'
+
+are not in the search path set by the XDG_DATA_DIRS environment variable, so
+applications installed by Flatpak may not appear on your desktop until the
+session is restarted.
+
+bwrap: Creating new namespace failed: Permission denied
+error: ldconfig failed, exit status 256
+```
+
 ### [Kubuntu](https://kubuntu.org/getkubuntu/)
 
 * Install document : https://flatpak.org/setup/Kubuntu
