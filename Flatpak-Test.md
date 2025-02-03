@@ -58,6 +58,18 @@ Retuned error : 404
 
 version 24.10
 
+```
+sudo apt install kde-config-flatpak
+```
+
+Returned error:
+
+```
+Package kde-config-flatpak is not available, but is referred to by another package.
+This may mean that the package is missing, has been obsoleted, or
+is only available from another source
+```
+
 version 24.04
 
 ### Link
