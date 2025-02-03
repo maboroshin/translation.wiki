@@ -37,7 +37,7 @@ bwrap: Creating new namespace failed: Permission denied
 error: ldconfig failed, exit status 256
 ```
 
-[23.10 Japanese Remix](https://www.ubuntulinux.jp/News/ubuntu2310-ja-remix)
+version [23.10 Japanese Remix](https://www.ubuntulinux.jp/News/ubuntu2310-ja-remix)
 
 ```
 sudo apt install flatpak
