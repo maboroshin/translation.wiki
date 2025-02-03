@@ -37,6 +37,20 @@ bwrap: Creating new namespace failed: Permission denied
 error: ldconfig failed, exit status 256
 ```
 
+[23.10 Japanese Remix](https://www.ubuntulinux.jp/News/ubuntu2310-ja-remix)
+
+```
+sudo apt install flatpak
+```
+
+Retuned error : ```Package flatpak is not available``` (Note: Not exact English error output, Japanese for such meaning.)
+
+```
+sudo add-apt-repository ppa:flatpak/stable
+```
+
+Retuned error : 404
+
 ### [Kubuntu](https://kubuntu.org/getkubuntu/)
 
 * Install document : https://flatpak.org/setup/Kubuntu
