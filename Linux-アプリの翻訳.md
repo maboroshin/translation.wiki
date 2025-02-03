@@ -47,7 +47,7 @@ ISOを入れた方のドライブに ```/ventoy/ventoy.json``` を作ると Vent
 
 値の最後は行は ```,``` なしにします。
 
-* control の ```VTOY_MENU_LANGUAGE``` : Ventoy の表示言語（改訳したのでバージョン1.0.99の次のバージョンで改訳されるかと）
+* control の ```VTOY_MENU_LANGUAGE``` : Ventoy の表示言語（改訳したのでバージョン1.1.00以降いつか改訳されるかと）
 * control の ```VTOY_DEFAULT_SEARCH_ROOT``` : ISO を検索するフォルダを指定できるので、関係のないファイルの列挙を避けられます。
 * control の ```VTOY_DEFAULT_IMAGE``` : 最初から選択状態にするファイル
 * control の ```VTOY_DEFAULT_KBD_LAYOUT``` : 最初から適応するキーボード配列。```QWERTY_USA```が初期値。日本語キーボードなら ```JAPAN_106```にしたい？
@@ -139,11 +139,11 @@ sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi
 Ubuntuでは、タスクバーの ja の表示をクリックし、日本語 (Mozc)を選んでから、入力モードのひらがなを選ぶ。日本語切り替えのキーを押すとアルファベット入力と、日本語入力が切り替わります。Kubutuではインストールが必要なので、このような手軽さはない。
 
 Kubuntu での日本語入力の設定 :
-1. 先に下記だいぶ下から Flatpak を手順５まで行いインストール。Konsole で続けて mozc をインストール。
+1. 先に下記だいぶ下から Flatpak を手順3まで行いインストール。Konsole で続けて mozc をインストール。
 ```
 sudo apt install fcitx5-mozc
 ```
-2. タスクバー「KDEシステム設定」「地域の設定」「入力メソッド」
+2. タスクバー「KDEシステム設定」「地域の設定」「入力メソッド」/ 24.10では右下タスクバーの入力方式の右クリックで「インプットメソッドを設定」
 3. 「fcitx の更新が見つかりました。」「更新」
 4. 「入力メソッドの追加」Mozc「追加」「適用」
 5. Mozc を選択し「グローバルオプションを設定」
