@@ -1,6 +1,6 @@
 ## 最近の翻訳履歴
 
-※マークは、ほかの人の更新から間が空いているものを翻訳。★おすすめソフト
+※マークは、ほかの人の更新から間が空いているものを翻訳。★おすすめソフト 音楽視聴系はどれもいいのでつけてない
 
 2022末
 * Clipborad maneger [CopyQ](https://github.com/hluk/CopyQ) （追加翻訳※）
@@ -35,8 +35,8 @@
 * YouTube Account Playlist for AIMP [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は別の方が翻訳済み。
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
 * YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) Piped経由 / [clipious](https://github.com/lamarios/clipious) Invidiousと同期（全体の翻訳修正）
-* YouTube Music client for Linux ★[Monophony](https://gitlab.com/zehkira/monophony)（全訳）
-* YouTube Music client for Linux ★[AudioTube](https://apps.kde.org/audiotube/) （ほぼ全訳）
+* YouTube Music client for Linux [Monophony](https://gitlab.com/zehkira/monophony)（全訳）
+* YouTube Music client for Linux [AudioTube](https://apps.kde.org/audiotube/) （ほぼ全訳）
 * YouTube Client for Linux [PlasmaTube](https://apps.kde.org/plasmatube/) （ほぼ全訳）まだ機能が少ないがKDEなので期待。Invidiousと同期。
 * * ログイン方法: PlasmaTubeの設定を開く。インスタンスにhttps://vid.puffyan.us など性能がいいサーバーを入れる。Enterキーを押し確定し再起動。何かをチャンネル登録しようとするとログインできる。
 * YouTube Music client for Linux [muzika](https://github.com/vixalien/muzika)（全訳）
@@ -56,8 +56,8 @@
 * YouTube music client Android [RiMusic](https://github.com/fast4x/RiMusic) （追加翻訳）2/3翻訳済みだった。有望なアプリだが、元の英語の意味がわかりにくかったり、ほかの問題を抱えている。
 
 2025
-* Multi ISO boot loader [Ventoy](https://github.com/ventoy/Ventoy) - まだ採用待ち: [過剰に日本語を当てたブートメニューの改善](https://github.com/ventoy/Ventoy/pull/2927/files)、[それが改善されたが過剰に音訳されたアプリの改善と文の短縮化](https://github.com/ventoy/Ventoy/pull/2881/files)
-* Doujinshi online viewer [violet](https://github.com/project-violet/violet) と Pupil を改善。Pupilは開発段階の感じ
+* Multi ISO boot loader ★[Ventoy](https://github.com/ventoy/Ventoy) - まだ採用待ち: [過剰に日本語を当てたブートメニューの改善](https://github.com/ventoy/Ventoy/pull/2927/files)、[それが改善されたが過剰に音訳されたアプリの改善と文の短縮化](https://github.com/ventoy/Ventoy/pull/2881/files)
+* Doujinshi online viewer [Violet](https://github.com/project-violet/violet) と Pupil を改善。Pupilは開発段階の感じ
 
 ### 候補
 * YouTube and multi sources client **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、英語だが[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
