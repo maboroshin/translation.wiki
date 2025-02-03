@@ -12,9 +12,12 @@ Instruction 1 - Success
 
 ```
 sudo apt install flatpak
+sudo apt install gnome-software-plugin-flatpak
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 ```
+Open target app and click install button, so click downloaded file.
 
+e.g. [Pipeline](https://flathub.org/ja/apps/de.schmidhuberj.tubefeeder)
 
 ### [Kubuntu](https://kubuntu.org/getkubuntu/)
 
