@@ -1,63 +1,66 @@
 ## 最近の翻訳履歴
 
-※マークは、ほかの人の更新から間が空いているものを翻訳。
+※マークは、ほかの人の更新から間が空いているものを翻訳。★おすすめソフト
 
 2022末
 * Clipborad maneger [CopyQ](https://github.com/hluk/CopyQ) （追加翻訳※）
-* Screenshot [ShairX](https://github.com/ShareX/ShareX) （追加翻訳※、[全体見直し](https://github.com/ShareX/ShareX/pull/6638/files)）
+* Screenshot ★[ShairX](https://github.com/ShareX/ShareX) （追加翻訳※、[全体見直し](https://github.com/ShareX/ShareX/pull/6638/files)）
 * Screenshot [ksnip](https://github.com/ksnip/ksnip) （追加翻訳※）
-* yt-dlp & doujinshi [Hitomi Downloader](https://github.com/KurtBestor/Hitomi-Downloader) （翻訳修正）
-* Browser dark mode [DarkReader](https://darkreader.org/) 拡張機能 （[機械翻訳を随時修正](https://github.com/darkreader/darkreader/pull/1717/files) & [ヘルプ翻訳](https://darkreader.org/help/ja/)）
+* yt-dlp & doujinshi ★[Hitomi Downloader](https://github.com/KurtBestor/Hitomi-Downloader) （翻訳修正）
+* Browser dark mode ★[DarkReader](https://darkreader.org/) 拡張機能 （[機械翻訳を随時修正](https://github.com/darkreader/darkreader/pull/1717/files) & [ヘルプ翻訳](https://darkreader.org/help/ja/)）
 
 2023
 * Script repository : Greayfork https://greasyfork.org/ （翻訳修正）
 * Linux App Store : Flathub https://flathub.org/ja （翻訳修正）この2個のオンラインサイトは、全体にわたって修正し用語を統一。
 
 * Password Generator [Password Tech](https://github.com/cthoeing/passwordtech)（全訳）日本語ファイルは別途ダウンロード
-* yt-dlp [youtube-dl-gui](https://github.com/murrty/youtube-dl-gui) murrty作（追加翻訳※）(Mac用のyt-dllp系は英語のみの[Stacher](https://stacher.io/)もある)
+* yt-dlp [youtube-dl-gui] Windows (https://github.com/murrty/youtube-dl-gui) murrty作（追加翻訳※）(Mac用のyt-dllp系は英語のみの[Stacher](https://stacher.io/)もある) yt-dlp は膨大な動画サイトに対応したダウンロードツール
 * yt-dlp [yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) カンナギ作（全訳）
 * yt-dlp [youtube-DLG](https://github.com/oleksis/youtube-dl-gui) (oleksis作、別のyoutube-dl-gui) / [yt-dlg](https://github.com/yt-dlg/yt-dlg)（追加翻訳※）
 * yt-dlp [Vividl](https://github.com/Bluegrams/Vividl)（全訳）
-* [SponsorBlock](https://github.com/ajayyy/SponsorBlock) + DeArrow（全体の翻訳修正）[#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) で機械翻訳ぎみにロックされていた翻訳を解除
-* YouTube Viewer/Downloader [PsTube](https://github.com/prateekmedia/pstube) （主に見直し）[Beta版](https://github.com/prateekmedia/pstube/releases/continuous)
-* YouTube client for Apple (広告飛ばし有) [yattee](https://github.com/yattee/yattee) （全訳、iOSで検証。Macはなく未検証のため誤訳があれば修正求む）
+* Skip YouTube AD scene ★[SponsorBlock](https://github.com/ajayyy/SponsorBlock) + DeArrow（全体の翻訳修正）[#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) でまず機械翻訳ぎみにロックされていた翻訳を解除
+* YouTube Viewer/Downloader desktop [PsTube](https://github.com/prateekmedia/pstube) （主に見直し）[Beta版](https://github.com/prateekmedia/pstube/releases/continuous) 開発段階
+* Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンライン版で、2023年6月にYouTubeが対策開始。それ以降つながりにくいが、動くインスタンスを探せばいけるが連携アプリがかなり使いにくくなった。
+* * Invidious （全体の翻訳修正）https://api.invidious.io/
+* * Piped （全体の翻訳修正）https://piped.video/ / 
+* * [Piped-Material](https://github.com/mmjee/Piped-Material) （全訳） https://piped-material.১.net/ Piped 経由で取得する
+* Online YouTube Music frontend [HyperPipe](https://codeberg.org/Hyperpipe/Hyperpipe) （全訳）https://hyperpipe.surge.sh/ Piped 経由で音楽用
+* Online music streaming for YouTube [holoplay-pwa](https://github.com/stephane-r/holoplay-pwa) （全訳）https://app.holoplay.io/
+* YouTube client for Apple (広告飛ばし有) [yattee](https://github.com/yattee/yattee) （全訳、iOSで検証。Macはないので未検証、誤訳あれば修正求む）
 * * 「yatteeの使い方」としては、設定の「場所」にインスタンスのAPIを登録します。Pipedならここ[Piped Instances](https://github.com/TeamPiped/Piped/wiki/Instances)。または次のマニフェストを追加 https://r.yattee.stream/manifest-invidious-piped.json
 * * 使い方の詳細 [Watch YouTube Ad-Free and with SponsorBlock on iOS, iPadOS, tvOS and macOS with Privacy-Friendly App Yattee!](https://www.reddit.com/r/ios/comments/13b9hgs/watch_youtube_adfree_and_with_sponsorblock_on_ios/) (reddit)
 * Music Player Desktop [harmonoid](https://github.com/harmonoid/harmonoid) （見直し、少し翻訳追加）YouTube/YouTube Musicの再生にも対応
 * Music Player for streaming service Desktop (広告飛ばし有) [nuclear](https://github.com/nukeop/nuclear) （見直し、少し翻訳追加）YouTube SoundCloud Bandcamp Last.fm / 読み込みが遅い場合 Invidious のインスタンスを変更しよう
-* Music Player for streaming service Desktop ~~[Moosync](https://github.com/Moosync/Moosync)~~ 開発中止（見直し、翻訳追加）Youtube Spotify Last.fm
+* Music Player for streaming service Desktop ~~[Moosync](https://github.com/Moosync/Moosync)~~ 開発中止だがいいアプリ（見直し、翻訳追加）Youtube Spotify Last.fm
 * YouTube Account Playlist for AIMP [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は別の方が翻訳済み。
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
-* Online music streaming for YouTube [holoplay-pwa](https://github.com/stephane-r/holoplay-pwa) （全訳）https://app.holoplay.io/
-* Online YouTube Music frontend [HyperPipe](https://codeberg.org/Hyperpipe/Hyperpipe) （全訳）https://hyperpipe.surge.sh/ Pipedと同期
-* Online YouTube Frontend: Invidious（全体の翻訳修正）https://api.invidious.io/ / Piped https://piped.video/ / （全訳）[Piped-Material](https://github.com/mmjee/Piped-Material) : https://piped-material.১.net/
-* YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) Pipedと同期 / [clipious](https://github.com/lamarios/clipious) Invidiousと同期（全体の翻訳修正）
-* YouTube Music client for Linux [Monophony](https://gitlab.com/zehkira/monophony)（全訳）
-* YouTube Music client for Linux [AudioTube](https://apps.kde.org/audiotube/) （ほぼ全訳）
+* YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) Piped経由 / [clipious](https://github.com/lamarios/clipious) Invidiousと同期（全体の翻訳修正）
+* YouTube Music client for Linux ★[Monophony](https://gitlab.com/zehkira/monophony)（全訳）
+* YouTube Music client for Linux ★[AudioTube](https://apps.kde.org/audiotube/) （ほぼ全訳）
 * YouTube Client for Linux [PlasmaTube](https://apps.kde.org/plasmatube/) （ほぼ全訳）まだ機能が少ないがKDEなので期待。Invidiousと同期。
 * * ログイン方法: PlasmaTubeの設定を開く。インスタンスにhttps://vid.puffyan.us など性能がいいサーバーを入れる。Enterキーを押し確定し再起動。何かをチャンネル登録しようとするとログインできる。
 * YouTube Music client for Linux [muzika](https://github.com/vixalien/muzika)（全訳）
 * YouTube client for Android [SongTube-App](https://github.com/SongTube/SongTube-App) （翻訳残りのうち8割くらいをザっと翻訳）これは文字列だけを見たのでほかより翻訳精度が低いです。
-* Music Player for streaming service for Desktop/Android [spotube](https://github.com/KRTirtho/spotube) Sporifyのリストの曲をYouTubeで探している様子（全訳）dev brancheに多言語化があった。[ベータ版の場所は少し下にある](https://github.com/KRTirtho/spotube/releases/tag/nightly) <!--最大N個(空白消し)、N局を消去します（空白不要）、N曲を系（後ろに移動）、いいねの曲はSpotifyで「お気に入りの曲」-->
-* PC Fan Speed [FanCtrl](https://github.com/lich426/FanCtrl)
+* Music Player for streaming service for Desktop/Android ★[SpoTube](https://github.com/KRTirtho/spotube) Sporifyのリストの曲をYouTubeで探している様子（全訳）dev brancheに多言語化があった。[ベータ版の場所は少し下にある](https://github.com/KRTirtho/spotube/releases/tag/nightly) <!--最大N個(空白消し)、N局を消去します（空白不要）、N曲を系（後ろに移動）、いいねの曲はSpotifyで「お気に入りの曲」-->
+* PC Fan Speed ★[FanCtrl](https://github.com/lich426/FanCtrl)
 * UserScript Manager [violentmonkey](https://github.com/violentmonkey/violentmonkey) （残り翻訳、既存訳の修正）[Tampemonkeyは元々既存訳があり一部修正](https://github.com/Tampermonkey/tampermonkey-i18n/pull/236)
-* YouTube Music client [Harmony-Music](https://github.com/anandnet/Harmony-Music) （全訳）
-* YouTube Music client ~~[BlackHole](https://github.com/Sangwan5688/BlackHole)~~ 消滅
+* YouTube Music client Android [Harmony-Music](https://github.com/anandnet/Harmony-Music) （全訳）
+* YouTube Music client Android ~~[BlackHole](https://github.com/Sangwan5688/BlackHole)~~ 消滅
 
 2024
-* YouTube Music client [SpMp](https://github.com/toasterofbread/spmp/) （第一段階の修正済み・また後日第二弾）ふりがな付きで歌詞を表示。イギリス系日本人ということで不自然な日本語あった。
-* YouTube subscription list viewer [Pipeline](https://flathub.org/ja/apps/de.schmidhuberj.tubefeeder) （翻訳追加）
-* YouTube client for music [Musify](https://github.com/gokadzev/Musify) （全訳）
-* Music player [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) （調整）開発者が機械翻訳を入れてあった感じ
-* YouTube and YouTube Music client for music [SimpMusic](https://github.com/maxrave-dev/SimpMusic) （調整だが機械翻訳？が多くて手間はかかった） 動画再生も可能
-* [RiMusic](https://github.com/fast4x/RiMusic) （追加翻訳）2/3翻訳済みだった。有望なアプリだが、元の英語の意味がわかりにくかったり、ほかの問題を抱えている。
+* YouTube Music client Win/Linux/Android [SpMp](https://github.com/toasterofbread/spmp/) （第一段階の修正済み・また後日第二弾）ふりがな付きで歌詞を表示。イギリス系日本人ということで不自然な日本語あった。
+* YouTube subscription list viewer Linux [Pipeline](https://flathub.org/ja/apps/de.schmidhuberj.tubefeeder) （翻訳追加）
+* YouTube client for music Android [Musify](https://github.com/gokadzev/Musify) （全訳）
+* Music player Android [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) （調整）開発者が機械翻訳を入れてあった感じ
+* YouTube and YouTube Music client for music Android [SimpMusic](https://github.com/maxrave-dev/SimpMusic) （調整だが機械翻訳？が多くて手間はかかった） 動画再生も可能
+* YouTube music client Android [RiMusic](https://github.com/fast4x/RiMusic) （追加翻訳）2/3翻訳済みだった。有望なアプリだが、元の英語の意味がわかりにくかったり、ほかの問題を抱えている。
 
 2025
 * Multi ISO boot loader [Ventoy](https://github.com/ventoy/Ventoy) - まだ採用待ち: [過剰に日本語を当てたブートメニューの改善](https://github.com/ventoy/Ventoy/pull/2927/files)、[それが改善されたが過剰に音訳されたアプリの改善と文の短縮化](https://github.com/ventoy/Ventoy/pull/2881/files)
-* doujinshi streaming viewer violet と Pupil を改善。Pupilは機能少ない
+* Doujinshi online viewer [violet](https://github.com/project-violet/violet) と Pupil を改善。Pupilは開発段階の感じ
 
 ### 候補
-* YouTube and multi sources client **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
+* YouTube and multi sources client **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、英語だが[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
 
 ### 多言語化待ち
 * YouTube client [NewFlow](https://github.com/malisipi/NewFlow) - 開発初期状態だが、いい感じ。
