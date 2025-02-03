@@ -55,6 +55,8 @@ sudo add-apt-repository ppa:flatpak/stable
 
 Retuned error : 404
 
+----
+
 ### [Kubuntu](https://kubuntu.org/getkubuntu/)
 
 * Install document : https://flatpak.org/setup/Kubuntu
@@ -128,11 +130,11 @@ session is restarted.
 
 Retuned error when try run the app:
 
-----
+```
 flatpak run de.schmidhuberj.tubefeeder
-----
+```
 
-----
+```
 Note that the directories 
 
 '/var/lib/flatpak/exports/share'
@@ -144,6 +146,8 @@ session is restarted.
 
 bwrap: Creating new namespace failed: Permission denied
 error: ldconfig failed, exit status 256
+```
+
 ----
 
 version 24.04
