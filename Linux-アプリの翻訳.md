@@ -17,7 +17,35 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 
 上記サイトからISOをダウンロードします。より速いサーバーがあるので色んなところからダウンロードし、遅いのをキャンセルします。
 
-### ISOの書き込みや仮想マウント
+### これらOSの関係性
+
+デスクトップ環境の種類
+* KDE: Linuxのデスクトップ環境としてのオープンソースの計画。1998年リリース。開発に使うツールキットはQt。デスクトップのKDE PlasmaやKDE Geirとしてアプリがある。Kubuntuのデスクトップ環境。
+* GNOME: KDEとは別のデスクトップの開発で、1999年にリリース。ツールキットにもオープンソースを選び、GTK (GIMP ToolKit) を採用した。GTK+ へと書き直され発展したが、さらに後に正式名称を GTK に決定した。Ubuntuやその派生のLinux Mintのデスクトップ環境。
+
+シェア
+* 2023年Windows 70%（↓）/ OS X 20% (↑) / Chrome OS 4% (↑) / Linux 3% (↑) (出典3)
+Linuxは2023年3.18％から、12か月後2024年の4.55％と増加傾向にある。Macは減少傾向 (出典4) 続いてChromeOSが2%（2024年、出典5）
+
+OSの種類
+* Ubuntu: 大本のLinuxのひとつ Debian から派生。2005年ごろにはCDからライブ環境で起動できるよう、Debianを改変した。
+* CentOS: 2024年で終了する。商用の Red Hat Enterprise Linux (RHEL) から派生し、無料だった。
+
+ウェブサーバーの使用率としてはLinuxが多く、2012年は Debian 29% /CentOS 29% /Ubuntu 18% /Red Hat 12.7%/ Fedora 5.2% で四強だったのが、2023年には Ubuntu 32%/ Debian 17% /CentOS 8% 、ほかは1%未満になっている(出典7)。CentOS は今後さらに減るのだろう。Ubuntu もシェア1位なものの減ってきている。
+
+Linux Mintも含めた別の2016年までのグラフでは、UbuntuよりもLinux Mintのほうがシェアがある。(出典7) その推定の出典元を辿ると、検索数のランキングなので信頼性は低く注意ということだ。2024年で、1位:MX Linux 2461、2位:Mint 2212、6位:Ubuntu 1135となっている。(出典8)
+
+出典:
+1. [第8回】デスクトップ環境ってなんだろう？](https://pc.watch.impress.co.jp/docs/column/ubuntu/1430476.html) (PC Watch [Ubuntu日和](https://pc.watch.impress.co.jp/docs/column/ubuntu/index2022.html)、2022年8月6日)
+2. [【第1回】Ubu5ntuのススメ](https://pc.watch.impress.co.jp/docs/column/ubuntu/1403270.html) (PC Watch Ubuntu日和、2022年4月23日)
+3. [LinuxのデスクトップOSシェアが3％に到達](https://gigazine.net/news/20230712-linux-desktop-market-share-3percent/) (Gigazine、2023年7月13日)
+4. [Linuxのシェアがじわじわと伸長。デスクトップ向けOSでシェア5％の大台到達も間近？](https://internet.watch.impress.co.jp/docs/yajiuma/1620761.html) (Internet Watch、2024年9月3日)
+5. [Desktop Operating System Market Share Worldwide](https://gs.statcounter.com/os-market-share/desktop/worldwide) (statcounter GlobalStats)
+6. [Ubuntu market-share is in a nosedive (and that's ok)](https://lunduke.substack.com/p/ubuntu-market-share-is-in-a-nosedive) (The Lunduke Journal of Technology, 2022)
+7. [Historical yearly trends in the usage statistics of Linux subcategories for websites](https://w3techs.com/technologies/history_details/os-linux/all/y) (W3Techs)
+8. [DistroWatch Page Hit Ranking](https://distrowatch.com/dwres.php?resource=popularity) (distrowatch)
+
+## ISOの書き込みや仮想マウント
 次に、ISOを起動できるように書き込みます。
 * [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。オプションの設定方法は下記参照。Ventoyのドライブをマウントし、外付けディスクとして使うには以下を設定、または下記の定義ファイル。F5 -> Temporary Control Settings (制御用の設定) -> Mount Ventoy partition after boot Linux (Linux起動後にVentoyパーティションをマウント)
 * IODD: ISOを選択するだけでマウントできるUSBの外付けディスクドライブ。Ventoyより前から存在しているのでこれも使っています。USBメモリより高額です。パスワードのボタンを押さないと読み込めないようにできるので、セキュリティは安全になり、同時に読み込みにはひと手間がかかります。最初はISOをマウントしてからPCを再起動しないといけない。何もしなくてもISOマウントと外付けディスクが同時利用可能。Ventoyと違いCD/DVDドライブをエミュレートしているためか、VENTOYから起動できないMacrium Reflectが起動可能。
@@ -85,37 +113,9 @@ USB3.0・SATA3時代: SATA3の最大の理論値600Mb/秒(6.0Gbps)。USB3.0は�
 
 自分は、iODD MINI 256GBを2019年に、米国Amazonで135ドル(110円レートで1.5万円前後)で買っている。2024年半ばでも133ドルの160円レートなので2.1万円です。米AmazonならST300が85ドルの1.35万円、ST400が95ドルの1.5万円くらいか。[iODD ST400を使ってみた](https://qiita.com/JUNKER_TOMATO/items/28b4537e9916632d3831)を見ると、日本Amazonで2022年ではMINI3.1万、iODD ST400が1.6万円です。2024年半ばではST400が3万円、MINI 1TBが５万とかになっている。ZM-VE350が日本Amazonで6千円。
 
-### これらOSの関係性
-
-デスクトップ環境の種類
-* KDE: Linuxのデスクトップ環境としてのオープンソースの計画。1998年リリース。開発に使うツールキットはQt。デスクトップのKDE PlasmaやKDE Geirとしてアプリがある。Kubuntuのデスクトップ環境。
-* GNOME: KDEとは別のデスクトップの開発で、1999年にリリース。ツールキットにもオープンソースを選び、GTK (GIMP ToolKit) を採用した。GTK+ へと書き直され発展したが、さらに後に正式名称を GTK に決定した。Ubuntuやその派生のLinux Mintのデスクトップ環境。
-
-シェア
-* 2023年Windows 70%（↓）/ OS X 20% (↑) / Chrome OS 4% (↑) / Linux 3% (↑) (出典3)
-Linuxは2023年3.18％から、12か月後2024年の4.55％と増加傾向にある。Macは減少傾向 (出典4) 続いてChromeOSが2%（2024年、出典5）
-
-OSの種類
-* Ubuntu: 大本のLinuxのひとつ Debian から派生。2005年ごろにはCDからライブ環境で起動できるよう、Debianを改変した。
-* CentOS: 2024年で終了する。商用の Red Hat Enterprise Linux (RHEL) から派生し、無料だった。
-
-ウェブサーバーの使用率としてはLinuxが多く、2012年は Debian 29% /CentOS 29% /Ubuntu 18% /Red Hat 12.7%/ Fedora 5.2% で四強だったのが、2023年には Ubuntu 32%/ Debian 17% /CentOS 8% 、ほかは1%未満になっている(出典7)。CentOS は今後さらに減るのだろう。Ubuntu もシェア1位なものの減ってきている。
-
-Linux Mintも含めた別の2016年までのグラフでは、UbuntuよりもLinux Mintのほうがシェアがある。(出典7) その推定の出典元を辿ると、検索数のランキングなので信頼性は低く注意ということだ。2024年で、1位:MX Linux 2461、2位:Mint 2212、6位:Ubuntu 1135となっている。(出典8)
-
-出典:
-1. [第8回】デスクトップ環境ってなんだろう？](https://pc.watch.impress.co.jp/docs/column/ubuntu/1430476.html) (PC Watch [Ubuntu日和](https://pc.watch.impress.co.jp/docs/column/ubuntu/index2022.html)、2022年8月6日)
-2. [【第1回】Ubu5ntuのススメ](https://pc.watch.impress.co.jp/docs/column/ubuntu/1403270.html) (PC Watch Ubuntu日和、2022年4月23日)
-3. [LinuxのデスクトップOSシェアが3％に到達](https://gigazine.net/news/20230712-linux-desktop-market-share-3percent/) (Gigazine、2023年7月13日)
-4. [Linuxのシェアがじわじわと伸長。デスクトップ向けOSでシェア5％の大台到達も間近？](https://internet.watch.impress.co.jp/docs/yajiuma/1620761.html) (Internet Watch、2024年9月3日)
-5. [Desktop Operating System Market Share Worldwide](https://gs.statcounter.com/os-market-share/desktop/worldwide) (statcounter GlobalStats)
-6. [Ubuntu market-share is in a nosedive (and that's ok)](https://lunduke.substack.com/p/ubuntu-market-share-is-in-a-nosedive) (The Lunduke Journal of Technology, 2022)
-7. [Historical yearly trends in the usage statistics of Linux subcategories for websites](https://w3techs.com/technologies/history_details/os-linux/all/y) (W3Techs)
-8. [DistroWatch Page Hit Ranking](https://distrowatch.com/dwres.php?resource=popularity) (distrowatch)
-
 ## OSをライブで起動
 
-1. パソコンの起動直後にキーを押しっぱ（または連打）し、起動メニューを表示。```F12```キーなど、そのパソコン特有の呼び出しキーがあります。メニューから選択できる種類のバイオスもあるかと。バイオスを呼ぶには典型的には```F2```キー。
+1. パソコンの起動直後にキーを押しっぱし（または連打）、起動メニューを表示。```F12```キーなど、そのパソコン特有の呼び出しキーがあります。メニューから選択できる種類のバイオスもあるかと。バイオスを呼ぶには典型的には```F2```キー。
 2. 起動メニューを呼びだす。ISOイメージのデバイスを選び起動する。起動メニュー内に、Ubuntuまたはデバイスの型番など表示されているので選択する。デバイスが認識されていれば既に表示されています。なければ逆に接続がおかしいとか、イメージの作成に失敗しているとか。（私のパソコンでは、この画面で```ESC```キーを押すとそのままWindows起動、```Alt```+```Ctrl```+```Dell``` で再起動します。私の場合は初回起動時は、ISOを選択してマウントして認識させるために再起動したい） 起動しない場合、セキュリティエラー的な表示では、BIOS/UEFIの設定でセキュアブート (Secure boot) をオフにして再起動。No bootfile found for UEFI!（UEFI用のブートファイルが見つかりません）では、BIOS/UEFI の設定から Legacy モードでの起動可能にします。するとここの起動メニューにレガシーモード用の選択肢が増えます。
 3. 次に ```Try Ubuntu``` / ```Install Ubuntu``` などを選択する画面になるので Try... を選択。Kubuntu では、```Try or Install Kubuntu``` です。```Try or Install``` を選ぶと、起動画面にて Try でライブ起動するか、インストールするかを選ぶことになります。ライブ起動と決まっていて、Ubuntuなら ```Try Ubuntu``` を選ぶと早いです。選択すると読み込みが始まり、途中で```Enter```キーの入力など求められるかもしれません。
 4. ようこそ (Welcome) が開きます。OS感のあるグラフィックの画面です。まだ英語表記で、選択ボックスが「English」となっていれば、一番下の「日本語」を選択します（```End```キーで一番下に移動すると早い）。「Ubuntuを試す / Kubuntuを試す」を選ぶと起動します。
@@ -214,6 +214,8 @@ Linux Mint MATEとXfceの翻訳はtransifex上にある。
 
 ## アプリの入手や更新用の Flatpak
 
+（注・２０２４年末くらいからライブ起動でインストールしたアプリが起動できない 調査中）
+
 アプリの最新バージョンを入手したい。ほかのアプリもインストールしたい。とりあえず Flathub を使えば私が目的とするアプリのインストールができます。これは何か？各Linuxごとにアプリを利用できるようにしなければならないが、それをやってくれているでいいのかな？よく分からないけど。
 
 * [Flathub](https://flathub.org/ja)
@@ -255,6 +257,11 @@ sudo apt install plasma-discover-backend-flatpak
 5.
 ```
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+```
+
+端末のメッセージを英語にしたいときのコマンド
+```
+export LANG=en_US.UTF-8
 ```
 
 ### 目的のアプリのインストールと起動
