@@ -154,5 +154,13 @@ version 24.04
 
 Underconstruction
 
+### Misc
+
+Command for terminal messages in English
+
+```
+export LANG=en_US.UTF-8
+```
+
 ### Link
 * [Flatpak issue](https://github.com/flatpak/flatpak/issues?q=is%3Aissue%20state%3Aopen%20ubuntu%20sudo%20apt%20install%20flatpak%20)(GitHub)
