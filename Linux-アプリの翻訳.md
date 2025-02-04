@@ -138,6 +138,7 @@ sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi
 #### 日本語入力
 Ubuntuでは、タスクバーの ja の表示をクリックし、日本語 (Mozc)を選んでから、入力モードのひらがなを選ぶ。日本語切り替えのキーを押すとアルファベット入力と、日本語入力が切り替わります。
 
+<!--入力モード切替キーがなくなる Ubuntu で英字配列HHKBを対応させる :
 ```
 sudo dpkg-reconfigure keyboard-configuration
 ```
@@ -146,7 +147,7 @@ sudo dpkg-reconfigure keyboard-configuration
 * 入力モード切替（あ）をクリックし「キーボードの設定」
 * 「日本語」を削除、 + を押し、「英語(US)」を追加、上に移動
 * 再び、入力モード切替（あ）をクリックし「英語(US)」「日本語(Mosc)」と選び直す
-
+-->
 
 Kubutuではインストールが必要なので、このような手軽さはない。
 
