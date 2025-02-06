@@ -62,7 +62,7 @@ sudo add-apt-repository ppa:flatpak/stable
 
 Retuned error : 404
 
-----
+```
 https://launchpad.net/~flatpak/+archive/ubuntu/development provides newer prereleases of Flatpak from its development branch.
 More info: https://launchpad.net/~flatpak/+archive/ubuntu/stable
 Adding repository.
@@ -96,6 +96,8 @@ N: See apt-secure(8) manpage for repository creation and user configuration deta
 E: The repository 'https://ppa.launchpadcontent.net/flatpak/stable/ubuntu mantic Release' does not have a Release file.
 N: Updating from such a repository can't be done securely, and is therefore disabled by default.
 N: See apt-secure(8) manpage for repository creation and user configuration details.
+```
+
 ----
 
 ### [Kubuntu](https://kubuntu.org/getkubuntu/)
