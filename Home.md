@@ -57,7 +57,7 @@
 
 2025
 * Multi ISO boot loader ★[Ventoy](https://github.com/ventoy/Ventoy) - まだ採用待ち: [過剰に日本語を当てたブートメニューの改善](https://github.com/ventoy/Ventoy/pull/2927/files)、[それが改善されたが過剰に音訳されたアプリの改善と文の短縮化](https://github.com/ventoy/Ventoy/pull/2881/files)
-* Doujinshi online viewer [Violet](https://github.com/project-violet/violet) と Pupil を改善。Pupilは開発段階の感じ
+* Doujinshi online viewer [Violet](https://github.com/project-violet/violet) と Pupil を改善。Violet 1.32.2は動かなさそう。Pupilは開発段階の感じ
 
 ### 候補
 * YouTube and multi sources client **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、英語だが[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
