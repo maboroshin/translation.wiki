@@ -8,7 +8,7 @@
 
 **Ubuntu** version 24.10
 
-The Start menu in the lower left corner will not close unless I proceed through the Welcome Wizard.<!--EN (US)を選んだ-->
+Don't close the Welcome Wizard until it is finished preparing. Otherwise, the start menu in the lower left corner will not close.<!--The Start menu in the lower left corner will not close unless I proceed through the Welcome Wizard.-->
 
 ```
 sudo apt install flatpak
