@@ -136,7 +136,7 @@ sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi
 -->
 
 #### 日本語入力
-Ubuntuでは、タスクバーの ja の表示をクリックし、日本語 (Mozc)を選んでから、入力モードのひらがなを選ぶ。日本語切り替えのキーを押すとアルファベット入力と、日本語入力が切り替わります。
+Ubuntuでは、タスクバーの ja の表示をクリックし、日本語 (Mozc)を選んでから、入力モードのひらがなを選ぶ。日本語切り替えのキーを押すとアルファベット入力と、日本語入力が切り替わります。英語版では Settings -> Keyboard から Add Input Source で Japanese を選択。
 
 <!--入力モード切替キーがなくなる Ubuntu で英字配列HHKBを対応させる :
 ```
