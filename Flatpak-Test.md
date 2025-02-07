@@ -8,6 +8,8 @@
 
 **Ubuntu** version 24.10
 
+The Start menu in the lower left corner will not close unless I proceed through the Welcome Wizard.<!--EN (US)を選んだ-->
+
 ```
 sudo apt install flatpak
 sudo apt install gnome-software-plugin-flatpak
