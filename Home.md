@@ -14,13 +14,13 @@
 * Linux App Store : Flathub https://flathub.org/ja （翻訳修正）この2個のオンラインサイトは、全体にわたって修正し用語を統一。
 
 * Password Generator [Password Tech](https://github.com/cthoeing/passwordtech)（全訳）日本語ファイルは別途ダウンロード
-* yt-dlp [youtube-dl-gui] Windows (https://github.com/murrty/youtube-dl-gui) murrty作（追加翻訳※）(Mac用のyt-dllp系は英語のみの[Stacher](https://stacher.io/)もある) yt-dlp は膨大な動画サイトに対応したダウンロードツール
-* yt-dlp [yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) カンナギ作（全訳）
-* yt-dlp [youtube-DLG](https://github.com/oleksis/youtube-dl-gui) (oleksis作、別のyoutube-dl-gui) / [yt-dlg](https://github.com/yt-dlg/yt-dlg)（追加翻訳※）
-* yt-dlp [Vividl](https://github.com/Bluegrams/Vividl)（全訳）
+* yt-dlp Windows [youtube-dl-gui](https://github.com/murrty/youtube-dl-gui) murrty作（追加翻訳※）(Mac用のyt-dllp系は英語のみの[Stacher](https://stacher.io/)もある) yt-dlp は膨大な動画サイトに対応したダウンロードツール
+* yt-dlp Windows [yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) カンナギ作（全訳）
+* yt-dlp Windows [youtube-DLG](https://github.com/oleksis/youtube-dl-gui) (oleksis作、別のyoutube-dl-gui) / [yt-dlg](https://github.com/yt-dlg/yt-dlg)（追加翻訳※）
+* yt-dlp Windows [Vividl](https://github.com/Bluegrams/Vividl)（全訳）
 * Skip YouTube AD scene ★[SponsorBlock](https://github.com/ajayyy/SponsorBlock) + DeArrow（全体の翻訳修正）[#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) でまず機械翻訳ぎみにロックされていた翻訳を解除
 * YouTube Viewer/Downloader desktop [PsTube](https://github.com/prateekmedia/pstube) （主に見直し）[Beta版](https://github.com/prateekmedia/pstube/releases/continuous) 開発段階
-* Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンライン版で、2023年6月にYouTubeが対策開始。それ以降つながりにくいが、動くインスタンスを探せばいけるが連携アプリがかなり使いにくくなった。
+* Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンライン版で、2023年6月にYouTubeが対策開始。それ以降つながりにくく、動くインスタンスを探せばいけるが連携アプリがかなり使いにくくなった。
 * * Invidious （全体の翻訳修正）https://api.invidious.io/
 * * Piped （全体の翻訳修正）https://piped.video/ / 
 * * [Piped-Material](https://github.com/mmjee/Piped-Material) （全訳） https://piped-material.১.net/ Piped 経由で取得する
@@ -32,12 +32,12 @@
 * Music Player Desktop [harmonoid](https://github.com/harmonoid/harmonoid) （見直し、少し翻訳追加）YouTube/YouTube Musicの再生にも対応
 * Music Player for streaming service Desktop (広告飛ばし有) [nuclear](https://github.com/nukeop/nuclear) （見直し、少し翻訳追加）YouTube SoundCloud Bandcamp Last.fm / 読み込みが遅い場合 Invidious のインスタンスを変更しよう
 * Music Player for streaming service Desktop ~~[Moosync](https://github.com/Moosync/Moosync)~~ 開発中止だがいいアプリ（見直し、翻訳追加）Youtube Spotify Last.fm
-* YouTube Account Playlist for AIMP [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は別の方が翻訳済み。
+* YouTube Account Playlist for AIMP [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は別の方が翻訳済み
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
-* YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) Piped経由 / [clipious](https://github.com/lamarios/clipious) Invidiousと同期（全体の翻訳修正）
+* YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) Piped経由 / [clipious](https://github.com/lamarios/clipious) Invidious経由か直接接続（全体の翻訳修正）
 * YouTube Music client for Linux [Monophony](https://gitlab.com/zehkira/monophony)（全訳）
 * YouTube Music client for Linux [AudioTube](https://apps.kde.org/audiotube/) （ほぼ全訳）
-* YouTube Client for Linux [PlasmaTube](https://apps.kde.org/plasmatube/) （ほぼ全訳）まだ機能が少ないがKDEなので期待。Invidiousと同期。
+* YouTube Client for Linux [PlasmaTube](https://apps.kde.org/plasmatube/) （ほぼ全訳）まだ機能が少ないがKDEなので期待。Invidious経由。
 * * ログイン方法: PlasmaTubeの設定を開く。インスタンスにhttps://vid.puffyan.us など性能がいいサーバーを入れる。Enterキーを押し確定し再起動。何かをチャンネル登録しようとするとログインできる。
 * YouTube Music client for Linux [muzika](https://github.com/vixalien/muzika)（全訳）
 * YouTube client for Android [SongTube-App](https://github.com/SongTube/SongTube-App) （翻訳残りのうち8割くらいをザっと翻訳）これは文字列だけを見たのでほかより翻訳精度が低いです。
