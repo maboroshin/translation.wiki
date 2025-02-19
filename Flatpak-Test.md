@@ -9,7 +9,7 @@
 
 * Install document : https://flatpak.org/setup/Ubuntu
 
-**Ubuntu** version 24.10
+#### Ubuntu version 24.10
 
 Don't close the Welcome Wizard until it is finished preparing. Otherwise, the start menu in the lower left corner will not close.<!--The Start menu in the lower left corner will not close unless I proceed through the Welcome Wizard.-->
 
@@ -44,7 +44,7 @@ error: ldconfig failed, exit status 256
 
 ----
 
-**Ubuntu** version [23.10 Japanese Remix](https://www.ubuntulinux.jp/News/ubuntu2310-ja-remix)
+#### Ubuntu version [23.10 Japanese Remix](https://www.ubuntulinux.jp/News/ubuntu2310-ja-remix)
 
 ```
 sudo apt install flatpak
@@ -110,7 +110,7 @@ N: See apt-secure(8) manpage for repository creation and user configuration deta
 * Install document : https://flatpak.org/setup/Kubuntu
 
 
-**Kubuntu** version 24.10
+#### Kubuntu version 24.10
 
 ```
 sudo apt install kde-config-flatpak
@@ -199,7 +199,7 @@ error: ldconfig failed, exit status 256
 
 ----
 
-**Kubuntu** version 24.04
+#### Kubuntu version 24.04
 
 Underconstruction
 
