@@ -1,5 +1,8 @@
 ## Flatpak test on Linux USB live boot
 
+
+* [[Bug]: Unable to launch apps from live-booted Ubuntu/Kubuntu](https://github.com/flatpak/flatpak/issues/6103) (GitHub) , it's bug for Ubuntu 24.04 & 24.10
+
 ----
 
 ### [Ubuntu](https://jp.ubuntu.com/download)
@@ -209,5 +212,5 @@ export LANG=en_US.UTF-8
 ```
 
 ### Link
-* [Flatpak issue](https://github.com/flatpak/flatpak/issues?q=is%3Aissue%20state%3Aopen%20ubuntu%20sudo%20apt%20install%20flatpak%20)(GitHub)
+* [Flatpak issue](https://github.com/flatpak/flatpak/issues?q=is%3Aissue%20state%3Aopen%20ubuntu%20sudo%20apt%20install%20flatpak%20) (GitHub)
 * [Can't run Processing flatpak: exit status 256](https://www.reddit.com/r/Ubuntu/comments/1cic144/) (reddit)
