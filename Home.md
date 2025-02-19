@@ -66,6 +66,7 @@
 ### 多言語化待ち
 * YouTube client [NewFlow](https://github.com/malisipi/NewFlow) - 開発初期状態だが、いい感じ。
 * 最近動作しない Online YouTube & Music [Beatbump](https://github.com/snuffyDev/Beatbump) - https://beatbump.io/ 音楽聞くのに一番使ってる推し（だったが2023年半ばから動作しない）。<!--改造中でiOSでは数分の曲間になる。-->issue  [#128](https://github.com/snuffyDev/Beatbump/issues/128) に多言語化の質問あり、返答なし。
+* * [giwty/Beatbump](https://github.com/giwty/Beatbump) : [別の人がバグ修正した](https://github.com/snuffyDev/Beatbump/issues/233#issuecomment-2425556110)が自分でサーバーを作ってという感じ
 * Online reddit [troddit](https://github.com/burhan-syed/troddit) - https://www.troddit.com/
 <!--* 消滅 ~~Online YouTube https://tunezeal.com/ 日本語で検索すると結果が変なことも~~-->
 
