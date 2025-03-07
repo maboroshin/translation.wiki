@@ -34,7 +34,7 @@
 * Music Player for streaming service Desktop ~~[Moosync](https://github.com/Moosync/Moosync)~~ 開発中止だがいいアプリ（見直し、翻訳追加）Youtube Spotify Last.fm
 * YouTube Account Playlist for AIMP [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は別の方が翻訳済み
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
-* YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) Piped経由 / [clipious](https://github.com/lamarios/clipious) Invidious経由か直接接続（全体の翻訳修正）
+* YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) Piped経由・経由なしも可能 / [clipious](https://github.com/lamarios/clipious) Invidious経由（全体の翻訳修正）
 * YouTube Music client for Linux [Monophony](https://gitlab.com/zehkira/monophony)（全訳）
 * YouTube Music client for Linux [AudioTube](https://apps.kde.org/audiotube/) （ほぼ全訳）
 * YouTube Client for Linux [PlasmaTube](https://apps.kde.org/plasmatube/) （ほぼ全訳）まだ機能が少ないがKDEなので期待。Invidious経由。
@@ -58,7 +58,7 @@
 2025
 * Multi ISO boot loader ★[Ventoy](https://github.com/ventoy/Ventoy) - まだ採用待ち: [過剰に日本語を当てたブートメニューの改善](https://github.com/ventoy/Ventoy/pull/2927/files)、[それが改善されたが過剰に音訳されたアプリの改善と文の短縮化](https://github.com/ventoy/Ventoy/pull/2881/files)
 * Doujinshi online viewer [Violet](https://github.com/project-violet/violet) と Pupil を改善。Violet 1.32.2は動かなさそう。Pupilは開発段階の感じ
-* File sharing between desktop/mobile https://pairdrop.net/ ごく少しの文字列でモバイル用に文字数を減らす調整
+* File sharing between desktop/mobile https://pairdrop.net/ 少しの文字列でモバイル用に文字数を減らす調整
 
 ### 候補
 * YouTube and multi sources client **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、英語だが[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
