@@ -4,7 +4,7 @@
 
 2022末
 * Clipborad maneger [CopyQ](https://github.com/hluk/CopyQ) （追加翻訳※）
-* Screenshot ★[ShairX](https://github.com/ShareX/ShareX) （追加翻訳※、[全体見直し(2022年)](https://github.com/ShareX/ShareX/pull/6638/files)、[追加分の翻訳(2025年2月)](https://github.com/ShareX/ShareX/pull/7805/files)）Microsoft Store Community Choice Awards 2022
+* Screenshot ★[ShairX](https://github.com/ShareX/ShareX) （追加翻訳※、[全体見直し(2022年)](https://github.com/ShareX/ShareX/pull/6638/files)、[追加分の翻訳(2025年2月)](https://github.com/ShareX/ShareX/pull/7805/files)）*Microsoft Store Community Choice Awards 2022*
 * Screenshot [ksnip](https://github.com/ksnip/ksnip) （追加翻訳※）
 * yt-dlp & doujinshi ★[Hitomi Downloader](https://github.com/KurtBestor/Hitomi-Downloader) （翻訳修正）
 * Browser dark mode ★[DarkReader](https://darkreader.org/) 拡張機能 （[機械翻訳を随時修正](https://github.com/darkreader/darkreader/pull/1717/files) & [ヘルプ翻訳](https://darkreader.org/help/ja/)）
