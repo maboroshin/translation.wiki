@@ -12,18 +12,22 @@
 ### 2023
 * Script repository : Greayfork https://greasyfork.org/ （翻訳修正）
 * Linux App Store : Flathub https://flathub.org/ja （翻訳修正）この2個のオンラインサイトは、全体にわたって修正し用語を統一。
-
 * PC Fan Speed ★[FanCtrl](https://github.com/lich426/FanCtrl)
 * Password Generator [Password Tech](https://github.com/cthoeing/passwordtech)（全訳）日本語ファイルは別途ダウンロード
-* yt-dlp Windows [youtube-dl-gui](https://github.com/murrty/youtube-dl-gui) murrty作（追加翻訳※）(Mac用のyt-dllp系は英語のみの[Stacher](https://stacher.io/)もある) yt-dlp は膨大な動画サイトに対応したダウンロードツール
+* Music Player Desktop [harmonoid](https://github.com/harmonoid/harmonoid) （見直し、少し翻訳追加）YouTube/YouTube Musicの再生にも対応
+* YouTube Account Playlist for AIMP (AIMP is a music player) [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は別の方が翻訳済み
+
+##### yt-dlp frontend
+yt-dlp は膨大な動画サイトに対応したダウンロードツールでコマンドラインでの利用なので、利用を簡単にする下記のようなGUIフロントエンドがある。 Mac用のyt-dllp系は英語のみの[Stacher](https://stacher.io/)もある
+* yt-dlp Windows [youtube-dl-gui](https://github.com/murrty/youtube-dl-gui) murrty作（追加翻訳※）
 * yt-dlp Windows [yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) カンナギ作（全訳）
 * yt-dlp Windows [youtube-DLG](https://github.com/oleksis/youtube-dl-gui) (oleksis作、別のyoutube-dl-gui) / [yt-dlg](https://github.com/yt-dlg/yt-dlg)（追加翻訳※）
 * yt-dlp Windows [Vividl](https://github.com/Bluegrams/Vividl)（全訳）
+
+#### YouTube
+
 * Skip YouTube AD scene ★[SponsorBlock](https://github.com/ajayyy/SponsorBlock) + DeArrow（全体の翻訳修正）[#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) でまず機械翻訳ぎみにロックされていた翻訳を解除
 * YouTube Viewer/Downloader desktop △まだ開発段階 [PsTube](https://github.com/prateekmedia/pstube) （主に見直し）[Beta版](https://github.com/prateekmedia/pstube/releases/continuous)
-
-* Music Player Desktop [harmonoid](https://github.com/harmonoid/harmonoid) （見直し、少し翻訳追加）YouTube/YouTube Musicの再生にも対応
-* YouTube Account Playlist for AIMP (AIMP is a music player) [AIMPYouTube](https://github.com/AdrianEddy/AIMPYouTube)（全訳）[AIMPSoundcloud](https://github.com/AdrianEddy/AIMPSoundcloud)は別の方が翻訳済み
 
 #### YouTube Frontend
 Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンライン版で、2023年6月にYouTubeが対策開始。それ以降つながりにくく、動くインスタンス（サーバー）を探せばいけるが連携アプリがかなり使いにくくなった。
