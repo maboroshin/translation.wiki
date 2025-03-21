@@ -3,14 +3,14 @@
 ※マークは、ほかの人の更新から間が空いているものを翻訳。★おすすめソフト 音楽視聴系はどれもいいのでつけてない
 
 ### 2022末
-* Clipborad maneger [CopyQ](https://github.com/hluk/CopyQ) （追加翻訳※）
+* Clipborad maneger [CopyQ](https://github.com/hluk/CopyQ) （追加翻訳※）Win/Mac/Linux (私が使ってるのはこれじゃなくて[Ditto](https://github.com/maboroshin/Ditto_JP))
 * Screenshot ★[ShairX](https://github.com/ShareX/ShareX) （追加翻訳※、[全体見直し(2022年)](https://github.com/ShareX/ShareX/pull/6638/files)、[追加分の翻訳(2025年2月)](https://github.com/ShareX/ShareX/pull/7805/files)）*Microsoft Store Community Choice Awards 2022*
 * Screenshot [ksnip](https://github.com/ksnip/ksnip) （追加翻訳※）Win/Mac/Linux
 * yt-dlp & doujinshi ★[Hitomi Downloader](https://github.com/KurtBestor/Hitomi-Downloader) （翻訳修正）
 * Dark mode for web ★[DarkReader](https://darkreader.org/) 拡張機能 （[機械翻訳を随時修正](https://github.com/darkreader/darkreader/pull/1717/files) & [ヘルプ翻訳](https://darkreader.org/help/ja/)）
 
 ### 2023
-* Script repository : Greayfork https://greasyfork.org/ （翻訳修正）
+* JavaScript repository : Greayfork https://greasyfork.org/ （翻訳修正）
 * Linux App Store : Flathub https://flathub.org/ja （翻訳修正）この2個のオンラインサイトは、全体にわたって修正し用語を統一。
 * PC Fan Speed ★[FanCtrl](https://github.com/lich426/FanCtrl)
 * Password Generator [Password Tech](https://github.com/cthoeing/passwordtech)（全訳）日本語ファイルは別途ダウンロード
@@ -90,3 +90,9 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * [YouTube Vanced Alternatives](https://www.reddit.com/r/AfterVanced/comments/tigkow/youtube_vanced_alternatives/), reddit
 * [YouTube Music Vanced Alternatives](https://www.reddit.com/r/AfterVanced/comments/tiqzon/youtube_music_vanced_alternatives/), reddit
 * [Gui for youtube-dl](https://www.reddit.com/r/youtubedl/wiki/info-guis/#wiki_youtube-dl-gui_by_mrs0m30n3), reddit wiki
+
+## Windows 内蔵のクリップボード履歴ツール
+2018年のWindows 10から「クリップボード履歴」が使える。
+* 「設定 - システム - クリップボード - クリップボードの履歴 - オン」
+これがグレーアウトしている場合: ローカル グループ ポリシー エディター （Win + R キーを押し gpedit.msc を起動 ）で、
+「コンピューターの構成 - 管理用テンプレート - システム - OSポリシー - クリップボード履歴を許可する」を「無効」にしOK。「未構成」に戻しOK。[この情報源](https://support.microsoft.com/ja-jp/windows/%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%83%9C%E3%83%BC%E3%83%89%E3%81%AE%E4%BD%BF%E7%94%A8-30375039-ce71-9fe4-5b30-21b7aab6b13f)
