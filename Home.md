@@ -26,21 +26,27 @@ yt-dlp は膨大な動画サイトに対応したダウンロードツールで�
 * yt-dlp Windows [Vividl](https://github.com/Bluegrams/Vividl)（全訳）
 
 #### YouTube
-
 * Skip YouTube AD scene ★[SponsorBlock](https://github.com/ajayyy/SponsorBlock) + DeArrow（全体の翻訳修正）[#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) でまず機械翻訳ぎみにロックされていた翻訳を解除
 * YouTube Viewer/Downloader desktop △まだ開発段階 [PsTube](https://github.com/prateekmedia/pstube) （主に見直し）[Beta版](https://github.com/prateekmedia/pstube/releases/continuous)
 
 #### YouTube Frontend
-Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンライン版で、2023年6月にYouTubeが対策開始。それ以降つながりにくく、動くインスタンス（サーバー）を探せばいけるが連携アプリがかなり使いにくくなった。
+* YouTube Client for Linux [PlasmaTube](https://apps.kde.org/plasmatube/) （ほぼ全訳）まだ機能が少ないがKDEなので期待。Invidious経由。
+* * ログイン方法: PlasmaTubeの設定を開く。インスタンスにhttps://vid.puffyan.us など性能がいいサーバーを入れる。Enterキーを押し確定し再起動。何かをチャンネル登録しようとするとログインできる。
+##### Online
+Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンライン版で、2023年6月にYouTubeが対策開始。それ以降つながりにくく、動くインスタンス（サーバー）を探せばいけるが、かなり使いにくくなった。
 * Invidious （全体の翻訳修正）https://api.invidious.io/
 * Piped （全体の翻訳修正）https://piped.video/
 * * [Piped-Material](https://github.com/mmjee/Piped-Material) （全訳） https://piped-material.১.net/ Piped 経由で取得する
 * * Online YouTube Music frontend [HyperPipe](https://codeberg.org/Hyperpipe/Hyperpipe) （全訳）https://hyperpipe.surge.sh/ Piped 経由で音楽用
 * * Online music streaming for YouTube [holoplay-pwa](https://github.com/stephane-r/holoplay-pwa) （全訳）https://app.holoplay.io/ Invidious 経由で音楽用
 
-* YouTube client for Apple (広告飛ばし有) [yattee](https://github.com/yattee/yattee) （全訳、iOSで検証。Macはないので未検証、誤訳あれば修正求む）
-* * 「yatteeの使い方」としては、設定の「場所」にインスタンスのAPIを登録します。Pipedならここ[Piped Instances](https://github.com/TeamPiped/Piped/wiki/Instances)。または次のマニフェストを追加 https://r.yattee.stream/manifest-invidious-piped.json
-* * 使い方の詳細 [Watch YouTube Ad-Free and with SponsorBlock on iOS, iPadOS, tvOS and macOS with Privacy-Friendly App Yattee!](https://www.reddit.com/r/ios/comments/13b9hgs/watch_youtube_adfree_and_with_sponsorblock_on_ios/) (reddit)
+##### Mobile
+* YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) Piped経由・経由なしも可能
+* YouTube for Android [clipious](https://github.com/lamarios/clipious) Invidious経由（全体の翻訳修正）Invidious経由・上記理由でエラー多発傾向
+* YouTube client for Apple (広告飛ばし有) [yattee](https://github.com/yattee/yattee) （全訳、iOSで検証。Macはないので未検証、誤訳あれば修正求む）・上記理由でエラー多発傾向
+
+「yatteeの使い方」としては、設定の「場所」にインスタンスのAPIを登録。Pipedならここ[Piped Instances](https://github.com/TeamPiped/Piped/wiki/Instances)。または次のマニフェストを追加 https://r.yattee.stream/manifest-invidious-piped.json
+* 使い方の詳細 [Watch YouTube Ad-Free and with SponsorBlock on iOS, iPadOS, tvOS and macOS with Privacy-Friendly App Yattee!](https://www.reddit.com/r/ios/comments/13b9hgs/watch_youtube_adfree_and_with_sponsorblock_on_ios/) (reddit)
 
 #### Music streaming
 * Music Player for streaming service for Desktop/Android ★[SpoTube](https://github.com/KRTirtho/spotube) Sporifyのリストの曲をYouTubeで探している様子（全訳）dev brancheに多言語化があった。[ベータ版の場所は少し下にある](https://github.com/KRTirtho/spotube/releases/tag/nightly) <!--最大N個(空白消し)、N局を消去します（空白不要）、N曲を系（後ろに移動）、いいねの曲はSpotifyで「お気に入りの曲」-->
@@ -49,9 +55,8 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
 
 ##### Andoroid
-* YouTube Music client Android [Harmony-Music](https://github.com/anandnet/Harmony-Music) （全訳）
-* YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) Piped経由・経由なしも可能
-* [clipious](https://github.com/lamarios/clipious) Invidious経由（全体の翻訳修正）
+* YouTube Music client Android [Harmony-Music](https://github.com/anandnet/Harmony-Music) （全訳）Pipedで再生リストを同期可能
+* YouTube Music client Android [InnerTune](https://github.com/z-huang/InnerTune) （少し調整）
 * YouTube client for Android [SongTube-App](https://github.com/SongTube/SongTube-App) （翻訳残りのうち8割くらいをザっと翻訳）これは文字列だけを見たのでほかより翻訳精度が低いです。
 * YouTube Music client Android ~~[BlackHole](https://github.com/Sangwan5688/BlackHole)~~ 消滅
 
@@ -59,8 +64,6 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * YouTube Music client for Linux [Monophony](https://gitlab.com/zehkira/monophony)（全訳）
 * YouTube Music client for Linux [AudioTube](https://apps.kde.org/audiotube/) （ほぼ全訳）
 * YouTube Music client for Linux [muzika](https://github.com/vixalien/muzika)（全訳）起動できず翻訳精度不明
-* YouTube Client for Linux [PlasmaTube](https://apps.kde.org/plasmatube/) （ほぼ全訳）まだ機能が少ないがKDEなので期待。Invidious経由。
-* * ログイン方法: PlasmaTubeの設定を開く。インスタンスにhttps://vid.puffyan.us など性能がいいサーバーを入れる。Enterキーを押し確定し再起動。何かをチャンネル登録しようとするとログインできる。
 
 ### 2024
 * YouTube client for music Android [Musify](https://github.com/gokadzev/Musify) （全訳）
