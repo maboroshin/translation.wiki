@@ -41,15 +41,15 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * * Online music streaming for YouTube [holoplay-pwa](https://github.com/stephane-r/holoplay-pwa) （全訳）https://app.holoplay.io/ Invidious 経由で音楽用
 
 ##### Mobile
-* YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) Piped経由・経由なしも可能
-* YouTube for Android [clipious](https://github.com/lamarios/clipious) Invidious経由（全体の翻訳修正）Invidious経由・上記理由でエラー多発傾向
+* YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) （修正と残り翻訳）Piped経由・経由なしも可能
+* YouTube for Android [clipious](https://github.com/lamarios/clipious) （全体の翻訳修正）Invidious経由・上記理由でエラー多発傾向
 * YouTube client for Apple (広告飛ばし有) [yattee](https://github.com/yattee/yattee) （全訳、iOSで検証。Macはないので未検証、誤訳あれば修正求む）・上記理由でエラー多発傾向
 
 「yatteeの使い方」としては、設定の「場所」にインスタンスのAPIを登録。Pipedならここ[Piped Instances](https://github.com/TeamPiped/Piped/wiki/Instances)。または次のマニフェストを追加 https://r.yattee.stream/manifest-invidious-piped.json
 * 使い方の詳細 [Watch YouTube Ad-Free and with SponsorBlock on iOS, iPadOS, tvOS and macOS with Privacy-Friendly App Yattee!](https://www.reddit.com/r/ios/comments/13b9hgs/watch_youtube_adfree_and_with_sponsorblock_on_ios/) (reddit)
 
 #### Music streaming
-* Music Player for streaming service for Desktop/Android ★[SpoTube](https://github.com/KRTirtho/spotube) Sporifyのリストの曲をYouTubeで探している様子（全訳）dev brancheに多言語化があった。[ベータ版の場所は少し下にある](https://github.com/KRTirtho/spotube/releases/tag/nightly) <!--最大N個(空白消し)、N局を消去します（空白不要）、N曲を系（後ろに移動）、いいねの曲はSpotifyで「お気に入りの曲」-->
+* Music Player for streaming service for Desktop/Android ★[SpoTube](https://github.com/KRTirtho/spotube) （全訳）Sporifyのリストの曲をYouTubeで探している様子 [ベータ版の場所は少し下にある] dev brancheに多言語化があった。(https://github.com/KRTirtho/spotube/releases/tag/nightly) <!--最大N個(空白消し)、N局を消去します（空白不要）、N曲を系（後ろに移動）、いいねの曲はSpotifyで「お気に入りの曲」-->
 * Music Player for streaming service Desktop (広告飛ばし有) [nuclear](https://github.com/nukeop/nuclear) （見直し、少し翻訳追加）ラジオ機能あり（適当に色々流す） YouTube SoundCloud Bandcamp Last.fm / 読み込みが遅い場合 Invidious のインスタンスを変更しよう
 * Music Player for streaming service Desktop [Moosync](https://github.com/Moosync/Moosync) （見直し、翻訳追加）Youtube Spotify Last.fm
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
@@ -66,10 +66,10 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * YouTube Music client for Linux [muzika](https://github.com/vixalien/muzika)（全訳）起動できず翻訳精度不明
 
 ### 2024
-* YouTube client Android[FluxTube](https://github.com/mu-fazil-vk/FluxTube) △開発版 Invidious経由
-* YouTube and YouTube Music client for music Android [SimpMusic](https://github.com/maxrave-dev/SimpMusic) （調整だが機械翻訳？が多くて手間はかかった） 動画再生も可能
+* YouTube client Android [FluxTube](https://github.com/mu-fazil-vk/FluxTube)（全訳）△開発版 Invidious経由
+* YouTube and YouTube Music client for music Android [SimpMusic](https://github.com/maxrave-dev/SimpMusic) （調整だが機械翻訳？が多くて手間はかかった） 動画再生も可能 快適に使うにはログインが必要な様子
 * YouTube client for music Android [Musify](https://github.com/gokadzev/Musify) （全訳）まだ開発段階だがいい感じでは使える
-* YouTube music client Android [RiMusic](https://github.com/fast4x/RiMusic) （追加翻訳）2/3翻訳済みだった。有望なアプリだが、元の英語の意味がわかりにくかったり、ほかの問題を抱えている。
+* YouTube music client Android [RiMusic](https://github.com/fast4x/RiMusic) （追加翻訳）2/3翻訳済みだった。有望なアプリだが、元の英語の意味がわかりにくかったり、翻訳文字列を変更できないという問題を抱えダメ
 * YouTube Music client Win/Linux/Android [SpMp](https://github.com/toasterofbread/spmp/) （第一段階の修正済み・また後日第二弾）ふりがな付きで歌詞を表示。イギリス系日本人ということで不自然な日本語あった。
 * YouTube subscription list viewer Linux [Pipeline](https://flathub.org/ja/apps/de.schmidhuberj.tubefeeder) （翻訳追加）
 * Music player Android [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) （調整）開発者が機械翻訳を入れてあった感じ・起動していないソフト・簡単に調整しただけ
