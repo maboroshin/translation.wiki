@@ -48,6 +48,7 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * Music Player for streaming service Desktop [Moosync](https://github.com/Moosync/Moosync) （見直し、翻訳追加）Youtube Spotify Last.fm
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
 
+##### Andoroid
 * YouTube Music client Android [Harmony-Music](https://github.com/anandnet/Harmony-Music) （全訳）
 * YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) Piped経由・経由なしも可能
 * [clipious](https://github.com/lamarios/clipious) Invidious経由（全体の翻訳修正）
@@ -62,12 +63,12 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * * ログイン方法: PlasmaTubeの設定を開く。インスタンスにhttps://vid.puffyan.us など性能がいいサーバーを入れる。Enterキーを押し確定し再起動。何かをチャンネル登録しようとするとログインできる。
 
 ### 2024
-* YouTube Music client Win/Linux/Android [SpMp](https://github.com/toasterofbread/spmp/) （第一段階の修正済み・また後日第二弾）ふりがな付きで歌詞を表示。イギリス系日本人ということで不自然な日本語あった。
-* YouTube subscription list viewer Linux [Pipeline](https://flathub.org/ja/apps/de.schmidhuberj.tubefeeder) （翻訳追加）
 * YouTube client for music Android [Musify](https://github.com/gokadzev/Musify) （全訳）
-* Music player Android [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) （調整）開発者が機械翻訳を入れてあった感じ
 * YouTube and YouTube Music client for music Android [SimpMusic](https://github.com/maxrave-dev/SimpMusic) （調整だが機械翻訳？が多くて手間はかかった） 動画再生も可能
 * YouTube music client Android [RiMusic](https://github.com/fast4x/RiMusic) （追加翻訳）2/3翻訳済みだった。有望なアプリだが、元の英語の意味がわかりにくかったり、ほかの問題を抱えている。
+* YouTube Music client Win/Linux/Android [SpMp](https://github.com/toasterofbread/spmp/) （第一段階の修正済み・また後日第二弾）ふりがな付きで歌詞を表示。イギリス系日本人ということで不自然な日本語あった。
+* YouTube subscription list viewer Linux [Pipeline](https://flathub.org/ja/apps/de.schmidhuberj.tubefeeder) （翻訳追加）
+* Music player Android [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) （調整）開発者が機械翻訳を入れてあった感じ・起動していないソフト・簡単に調整しただけ
 
 ### 2025
 * Multi ISO boot loader ★[Ventoy](https://github.com/ventoy/Ventoy) - まだ採用待ち: [過剰に日本語を当てたブートメニューの改善](https://github.com/ventoy/Ventoy/pull/2927/files)、[それが改善されたが過剰に音訳されたアプリの改善と文の短縮化](https://github.com/ventoy/Ventoy/pull/2881/files)
