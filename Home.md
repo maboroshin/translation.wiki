@@ -69,7 +69,7 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * YouTube client Android [FluxTube](https://github.com/mu-fazil-vk/FluxTube)（全訳）△開発版 Invidious経由
 * YouTube and YouTube Music client for music Android [SimpMusic](https://github.com/maxrave-dev/SimpMusic) （調整だが機械翻訳？が多くて手間はかかった） 動画再生も可能 快適に使うにはログインが必要な様子
 * YouTube client for music Android [Musify](https://github.com/gokadzev/Musify) （全訳）まだ開発段階だがいい感じでは使える
-* YouTube music client Android [RiMusic](https://github.com/fast4x/RiMusic) （追加翻訳）2/3翻訳済みだった。有望なアプリだが、元の英語の意味がわかりにくかったり、翻訳文字列を変更できないという問題を抱えダメ
+* YouTube music client Android ~~[RiMusic](https://github.com/fast4x/RiMusic)~~（追加翻訳）中止された。ViMusic後継？有望なアプリだったが元の英語の意味がわかりにくかったり、開発者が意思疎通できず翻訳文字列を変更できないという問題を抱えダメ
 * YouTube Music client Win/Linux/Android [SpMp](https://github.com/toasterofbread/spmp/) （第一段階の修正済み・また後日第二弾）ふりがな付きで歌詞を表示。イギリス系日本人ということで不自然な日本語あった。
 * YouTube subscription list viewer Linux [Pipeline](https://flathub.org/ja/apps/de.schmidhuberj.tubefeeder) （翻訳追加）
 * Music player Android [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) （調整）開発者が機械翻訳を入れてあった感じ・起動していないソフト・簡単に調整しただけ
