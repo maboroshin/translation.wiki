@@ -30,8 +30,6 @@ yt-dlp は膨大な動画サイトに対応したダウンロードツールで�
 * YouTube Viewer/Downloader desktop △まだ開発段階 [PsTube](https://github.com/prateekmedia/pstube) （主に見直し）[Beta版](https://github.com/prateekmedia/pstube/releases/continuous)
 
 #### YouTube Frontend
-* YouTube Client for Linux [PlasmaTube](https://apps.kde.org/plasmatube/) （ほぼ全訳）まだ機能が少ないがKDEなので期待。Invidious経由。
-* * ログイン方法: PlasmaTubeの設定を開く。インスタンスにhttps://vid.puffyan.us など性能がいいサーバーを入れる。Enterキーを押し確定し再起動。何かをチャンネル登録しようとするとログインできる。
 ##### Online
 Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンライン版で、2023年6月にYouTubeが対策開始。それ以降つながりにくく、動くインスタンス（サーバー）を探せばいけるが、かなり使いにくくなった。
 * Invidious （全体の翻訳修正）https://api.invidious.io/
@@ -61,6 +59,8 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * YouTube Music client Android ~~[BlackHole](https://github.com/Sangwan5688/BlackHole)~~ 消滅
 
 ##### Linux
+* YouTube Client for Linux [PlasmaTube](https://apps.kde.org/plasmatube/) （ほぼ全訳）まだ機能が少ないがKDEなので期待。Invidious経由。
+* * ログイン方法: PlasmaTubeの設定を開く。インスタンスにhttps://vid.puffyan.us など性能がいいサーバーを入れる。Enterキーを押し確定し再起動。何かをチャンネル登録しようとするとログインできる。
 * YouTube Music client for Linux [Monophony](https://gitlab.com/zehkira/monophony)（全訳）
 * YouTube Music client for Linux [AudioTube](https://apps.kde.org/audiotube/) （ほぼ全訳）
 * YouTube Music client for Linux [muzika](https://github.com/vixalien/muzika)（全訳）起動できず翻訳精度不明
