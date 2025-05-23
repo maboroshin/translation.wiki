@@ -77,7 +77,8 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 ### 2025
 * Multi ISO boot loader ★[Ventoy](https://github.com/ventoy/Ventoy) - まだ採用待ち: [過剰に日本語を当てたブートメニューの改善](https://github.com/ventoy/Ventoy/pull/2927/files)、[それが改善されたが過剰に音訳されたアプリの改善と文の短縮化](https://github.com/ventoy/Ventoy/pull/2881/files)
 * Doujinshi online viewer [Violet](https://github.com/project-violet/violet) と Pupil を改善。Violet 1.32.2は動かなさそう。Pupilは開発段階の感じ
-* File sharing between desktop/mobile https://pairdrop.net/ 少しの文字列でモバイル用に文字数を減らす調整 [Windows同士だと内蔵の近距離共有あり](https://pc.watch.impress.co.jp/docs/topic/feature/2012680.html)
+* File sharing between desktop/mobile https://pairdrop.net/ 少しの文字列でモバイル用に文字数を減らす調整 [Windows同士だと内蔵の近距離共有あり](https://pc.watch.impress.co.jp/docs/topic/feature/2012680.html) / Apple端末なら内蔵のAirDrop / デスクトップ同士なら私が翻訳した[BeeBeep](https://konkatsu-ane.com/ibj-nenreisa/)も
+* [MultiTimer for Android](https://play.google.com/store/apps/details?id=com.persapps.multitimer) / [MultiTimer for Apple](https://apps.apple.com/app/multitimer-multiple-timers/id973421278) 広告もなく使いやすさ・デザインも秀逸
 
 ## 翻訳候補
 * YouTube and multi sources client **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、英語だが[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
