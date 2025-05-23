@@ -54,7 +54,7 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 
 ##### Andoroid
 * YouTube Music client Android ★[Harmony-Music](https://github.com/anandnet/Harmony-Music) （全訳）ラジオ機能あり Pipedで再生リストを同期可能
-* YouTube Music client Android [InnerTune](https://github.com/z-huang/InnerTune) （少し調整）
+* YouTube Music client Android [InnerTune](https://github.com/z-huang/InnerTune) （少し調整）2025年5月時点で動かない（開発は続いている）
 * YouTube client for Android [SongTube-App](https://github.com/SongTube/SongTube-App) （翻訳残りのうち8割くらいをザっと翻訳）これは文字列だけを見たのでほかより翻訳精度が低い・まったく使っていない
 * YouTube Music client Android ~~[BlackHole](https://github.com/Sangwan5688/BlackHole)~~ 消滅
 
