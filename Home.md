@@ -40,7 +40,7 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 
 ##### Mobile
 * YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) （修正と残り翻訳）Piped経由・経由なしも可能
-* YouTube for Android [clipious](https://github.com/lamarios/clipious) （全体の翻訳修正）Invidious経由・上記理由でエラー多発傾向
+* YouTube for Android [clipious](https://github.com/lamarios/clipious) （全体の翻訳修正）Invidious経由・上記理由でエラー多発傾向。[2025年4月には開発が停滞しているので後継者を探している](https://github.com/lamarios/clipious/issues/682)
 * YouTube client for Apple (広告飛ばし有) [yattee](https://github.com/yattee/yattee) （全訳、iOSで検証。Macはないので未検証、誤訳あれば修正求む）・上記理由でエラー多発傾向
 
 「yatteeの使い方」としては、設定の「場所」にインスタンスのAPIを登録。Pipedならここ[Piped Instances](https://github.com/TeamPiped/Piped/wiki/Instances)。または次のマニフェストを追加 https://r.yattee.stream/manifest-invidious-piped.json
