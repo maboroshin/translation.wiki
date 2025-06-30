@@ -26,7 +26,7 @@ yt-dlp は膨大な動画サイトに対応したダウンロードツールで�
 * yt-dlp Windows [Vividl](https://github.com/Bluegrams/Vividl)（全訳）
 
 #### YouTube
-* Skip YouTube AD scene ★[SponsorBlock](https://github.com/ajayyy/SponsorBlock) + DeArrow（全体の翻訳修正）[#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) でまず機械翻訳ぎみにロックされていた翻訳を解除
+* Skip YouTube AD scene ★[SponsorBlock](https://github.com/ajayyy/SponsorBlock) + [DeArrow](https://dearrow.ajay.app/)（全体の翻訳修正）[#1696](https://github.com/ajayyy/SponsorBlock/issues/1696) でまず機械翻訳ぎみにロックされていた翻訳を解除
 * YouTube Viewer/Downloader desktop △まだ開発段階 [PsTube](https://github.com/prateekmedia/pstube) （主に見直し）[Beta版](https://github.com/prateekmedia/pstube/releases/continuous)
 
 #### YouTube Frontend
