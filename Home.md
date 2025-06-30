@@ -47,7 +47,7 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * 使い方の詳細 [Watch YouTube Ad-Free and with SponsorBlock on iOS, iPadOS, tvOS and macOS with Privacy-Friendly App Yattee!](https://www.reddit.com/r/ios/comments/13b9hgs/watch_youtube_adfree_and_with_sponsorblock_on_ios/) (reddit)
 
 #### Music streaming
-* Music Player for streaming service for Desktop/Android ★[SpoTube](https://github.com/KRTirtho/spotube) （全訳）Sporifyのリストの曲をYouTubeで探している様子 [ベータ版の場所は少し下にある] dev brancheに多言語化があった。(https://github.com/KRTirtho/spotube/releases/tag/nightly) <!--最大N個(空白消し)、N局を消去します（空白不要）、N曲を系（後ろに移動）、いいねの曲はSpotifyで「お気に入りの曲」-->
+* Music Player for streaming service for Desktop/Android ★[SpoTube](https://github.com/KRTirtho/spotube) （全訳）Spotifyのリストの曲をYouTubeで探している様子 [ベータ版の場所は少し下にある] dev brancheに多言語化があった。(https://github.com/KRTirtho/spotube/releases/tag/nightly) <!--最大N個(空白消し)、N局を消去します（空白不要）、N曲を系（後ろに移動）、いいねの曲はSpotifyで「お気に入りの曲」-->
 * Music Player for streaming service Desktop (広告飛ばし有) [nuclear](https://github.com/nukeop/nuclear) （見直し、少し翻訳追加）ラジオ機能あり（適当に色々流す） YouTube SoundCloud Bandcamp Last.fm / 読み込みが遅い場合 Invidious のインスタンスを変更しよう
 * Music Player for streaming service Desktop [Moosync](https://github.com/Moosync/Moosync) （見直し、翻訳追加）Youtube Spotify Last.fm
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
