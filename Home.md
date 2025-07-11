@@ -47,14 +47,14 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * 使い方の詳細 [Watch YouTube Ad-Free and with SponsorBlock on iOS, iPadOS, tvOS and macOS with Privacy-Friendly App Yattee!](https://www.reddit.com/r/ios/comments/13b9hgs/watch_youtube_adfree_and_with_sponsorblock_on_ios/) (reddit)
 
 #### Music streaming
-* Music Player for streaming service for Desktop/Android ★[SpoTube](https://github.com/KRTirtho/spotube) （全訳）Spotifyのリストの曲をYouTubeで探している様子 [ベータ版の場所は少し下にある] dev brancheに多言語化があった。(https://github.com/KRTirtho/spotube/releases/tag/nightly) <!--最大N個(空白消し)、N局を消去します（空白不要）、N曲を系（後ろに移動）、いいねの曲はSpotifyで「お気に入りの曲」-->
+* Music Player for streaming service for Desktop/Android ★[SpoTube](https://github.com/KRTirtho/spotube) （全訳）Spotifyのリストの曲をYouTubeで探している様子 [ベータ版の場所は少し下にある] dev brancheに多言語化があった。2025年に再開発中。(https://github.com/KRTirtho/spotube/releases/tag/nightly) <!--最大N個(空白消し)、N局を消去します（空白不要）、N曲を系（後ろに移動）、いいねの曲はSpotifyで「お気に入りの曲」-->
 * Music Player for streaming service Desktop (広告飛ばし有) [nuclear](https://github.com/nukeop/nuclear) （見直し、少し翻訳追加）ラジオ機能あり（適当に色々流す） YouTube SoundCloud Bandcamp Last.fm / 読み込みが遅い場合 Invidious のインスタンスを変更しよう
 * Music Player for streaming service Desktop [Moosync](https://github.com/Moosync/Moosync) （見直し、翻訳追加）Youtube Spotify Last.fm
 * Spotify patcher [SpotX](https://github.com/amd64fox/SpotX)（全訳）
 
 ##### Andoroid
 * YouTube Music client Android ★[Harmony-Music](https://github.com/anandnet/Harmony-Music) （全訳）ラジオ機能あり Pipedで再生リストを同期可能
-* YouTube Music client Android [InnerTune](https://github.com/z-huang/InnerTune) （少し調整）2025年5月時点で動かない（開発は続いている）
+* YouTube Music client Android [InnerTune](https://github.com/z-huang/InnerTune) （少し調整）開発はされているが2025年5月時点で動かず、下記OuterTuneも後継アプリ
 * YouTube client for Android [SongTube-App](https://github.com/SongTube/SongTube-App) （翻訳残りのうち8割くらいをザっと翻訳）これは文字列だけを見たのでほかより翻訳精度が低い・まったく使っていない
 * YouTube Music client Android ~~[BlackHole](https://github.com/Sangwan5688/BlackHole)~~ 消滅
 
@@ -78,14 +78,15 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * Multi ISO boot loader ★[Ventoy](https://github.com/ventoy/Ventoy) - まだ採用待ち: [過剰に日本語を当てたブートメニューの改善](https://github.com/ventoy/Ventoy/pull/2927/files)、[それが改善されたが過剰に音訳されたアプリの改善と文の短縮化](https://github.com/ventoy/Ventoy/pull/2881/files)
 * Doujinshi online viewer [Violet](https://github.com/project-violet/violet) と Pupil を改善。Violet 1.32.2は動かなさそう。Pupilは開発段階の感じ
 * File sharing between desktop/mobile https://pairdrop.net/ 少しの文字列でモバイル用に文字数を減らす調整 [Windows同士だと内蔵の近距離共有あり](https://pc.watch.impress.co.jp/docs/topic/feature/2012680.html) / Apple端末なら内蔵のAirDrop / デスクトップ同士なら私が翻訳した[BeeBeep](https://konkatsu-ane.com/ibj-nenreisa/)も
-* YouTube client for Win/Mac/Linux/Android [Materialious](https://toolate.othing.xyz/projects/materialious/) grayjay とでWindows用のYouTubeを見るアプリが出てきたのはいい感じ。オンラインではなくアプリ版を使うと、エラー時も直接接続してくれてエラー回避して見れる
-* [MultiTimer for Android](https://play.google.com/store/apps/details?id=com.persapps.multitimer) / [MultiTimer for Apple](https://apps.apple.com/app/multitimer-multiple-timers/id973421278) 広告もなく使いやすさ・デザインも秀逸
+* YouTube client for Win/Mac/Linux/Android ★[Materialious](https://toolate.othing.xyz/projects/materialious/) grayjay とでWindows用のYouTubeを見るアプリが出てきたのはいい感じ。オンラインではなくアプリ版を使うと、エラー時も直接接続してくれてエラー回避して見れる
+* YouTube Music client Android [OuterTune](https://github.com/OuterTune/OuterTune)（だいぶ調整）InnerTune後継
+* ★[MultiTimer for Android](https://play.google.com/store/apps/details?id=com.persapps.multitimer) / ★[MultiTimer for Apple](https://apps.apple.com/app/multitimer-multiple-timers/id973421278) 広告もなく使いやすさ・デザインも秀逸
 
 ## 翻訳候補
-* YouTube and multi sources client **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、英語だが[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
+* YouTube and multi sources client ★**[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、英語だが[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
 
 ### 多言語化待ち
-* YouTube client [NewFlow](https://github.com/malisipi/NewFlow) - 開発初期状態だが、いい感じ。
+* YouTube client [NewFlow](https://github.com/malisipi/NewFlow) - いい感じだが、開発初期状態のまま開発中止か。
 * 最近動作しない Online YouTube & Music [Beatbump](https://github.com/snuffyDev/Beatbump) - https://beatbump.io/ インストール不要で、スマホでもいけるし音楽聞くのに一番使ってる推し（だったが2023年半ばから動作しない）。<!--改造中でiOSでは数分の曲間になる。-->issue  [#128](https://github.com/snuffyDev/Beatbump/issues/128) に多言語化の質問あり、返答なし。
 * * [giwty/Beatbump](https://github.com/giwty/Beatbump) : [2024年末に別の人がバグ修正した](https://github.com/snuffyDev/Beatbump/issues/233#issuecomment-2425556110)が自分でサーバーを作ってという感じ
 * Online reddit [troddit](https://github.com/burhan-syed/troddit) - https://www.troddit.com/
