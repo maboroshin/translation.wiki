@@ -11,11 +11,13 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 ## OS の ISO を入手し準備
 インストールせずライブ環境で起動するための準備です。流行りのLinuxの種類（ディストリビューション）を選びましょう。
 
-* [Ubuntu Japanese](https://www.ubuntulinux.jp/) 毎4月/10月以降に更新。これをベースの下記Kubuntuもそうです。少し遅れて出る日本語版リミックスを選ぶと良いです。24.04 (24年4月版の24.04日本語リミックスを出さないとあるので、2024年は23.10使ってます)
+* [Ubuntu Japanese](https://www.ubuntulinux.jp/) 毎4月/10月以降に更新（LTSは2年ごと）。これをベースの下記Kubuntuもそうです。少し遅れて出る日本語版リミックスを選ぶと良いです。24.04 ([24年4月版の24.04日本語リミックスを出さないとあり](https://www.ubuntulinux.jp/News/ubuntu2404-ja-remix)、ただし、コマンドを実行することで日本語パッケージを適用できる様子)
 * [Kubuntu](https://kubuntu.org/) よりWindows感があります。KDE Plasmaのデスクトップ。ライブでの起動直後では日本語入力ができない。
-* [Linux Mint](https://linuxmint.com/) は、ISOイメージマウントデバイスから起動できなかったので、とりあえず私は上記を使います。種類は、メモリ使用が少ないMATEとXfce、メモリ使用量が倍のCinnamonがあります。
+* [Linux Mint](https://linuxmint.com/) は、ISOイメージマウントデバイスから起動できなかったので、とりあえず私は上記を使います。UbuntuのLTSベースに半年ごとに更新なので、Ubuntuのほうが内容が新しいことになる。種類は、メモリ使用が少ないMATEとXfce、メモリ使用量が倍のCinnamon（Windows似）があります。
 
 上記サイトからISOをダウンロードします。より速いサーバーがあるので色んなところからダウンロードし、遅いのをキャンセルします。
+
+* [Ubuntu派生版、Linux Mintの共通点と差異](https://pc.watch.impress.co.jp/docs/column/ubuntu/1659134.html) (PC Watch、2025年2月1日)
 
 ### これらOSの関係性
 
@@ -34,6 +36,8 @@ OSの種類
 ウェブサーバーの使用率としてはLinuxが多く、2012年は Debian 29% /CentOS 29% /Ubuntu 18% /Red Hat 12.7%/ Fedora 5.2% で四強だったのが、2023年には Ubuntu 32%/ Debian 17% /CentOS 8% 、ほかは1%未満になっている(出典7)。CentOS は今後さらに減るのだろう。Ubuntu もシェア1位なものの減ってきている。
 
 Linux Mintも含めた別の2016年までのグラフでは、UbuntuよりもLinux Mintのほうがシェアがある。(出典7) その推定の出典元を辿ると、検索数のランキングなので信頼性は低く注意ということだ。2024年で、1位:MX Linux 2461、2位:Mint 2212、6位:Ubuntu 1135となっている。(出典8)
+
+stackoverflow の [2024 Developer Survey](https://survey.stackoverflow.co/2024/technology#1-operating-system) では、個人的な使用は、Windows 59%、Mac 32%、Ubuntu 28%となっている（使用中のもの・複数回答か）。Ubuntu の中にMintが含まれていると思うが、やはり定番は Ubuntu か Mint か、だろうか。
 
 出典:
 1. [第8回】デスクトップ環境ってなんだろう？](https://pc.watch.impress.co.jp/docs/column/ubuntu/1430476.html) (PC Watch [Ubuntu日和](https://pc.watch.impress.co.jp/docs/column/ubuntu/index2022.html)、2022年8月6日)
