@@ -22,7 +22,7 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 ### これらOSの関係性
 
 デスクトップ環境の種類
-* KDE: Linuxのデスクトップ環境としてのオープンソースの計画。1998年リリース。開発に使うツールキットはQt。デスクトップのKDE PlasmaやKDE Geirとしてアプリがある。Kubuntuのデスクトップ環境。
+* KDE: Linuxのデスクトップ環境としてのオープンソースの計画。1998年リリース。開発に使うツールキットはQt。デスクトップのKDE PlasmaやKDE Gearとしてアプリがある。Kubuntuのデスクトップ環境。
 * GNOME: KDEとは別のデスクトップの開発で、1999年にリリース。ツールキットにもオープンソースを選び、GTK (GIMP ToolKit) を採用した。GTK+ へと書き直され発展したが、さらに後に正式名称を GTK に決定した。Ubuntuやその派生のLinux Mintのデスクトップ環境。
 
 シェア
@@ -207,7 +207,7 @@ KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/comm
 
 * **KDEアプリ一覧**と翻訳された比率: [Apps » stable-kf5 » Japanese](https://l10n.kde.org/stats/gui/stable-kf5/team/ja/) (KDE Localization) 300個以上のアプリ、15万の文字列（優先順位が必要）
 
-* **署名**は```.po```ファイルの先頭に```# name <mail@address>, 2023```などと記載。これはライセンス上の方針として定まっているので必須だと思うが。```NAME OF TRANSLATORS```などの翻訳文字列があれば自分の名前を記入。[Licensing Policy](https://community.kde.org/Policies/Licensing_Policy)(KDE Community Wiki)
+* **署名**は```.po```ファイルの先頭に```# name <mail@address>, 2025```などと記載。これはライセンス上の方針として定まっているので必須だと思うが。ほかにも翻訳文字列に ```NAME OF TRANSLATORS``` などがあれば自分の名前を記入。[Licensing Policy](https://community.kde.org/Policies/Licensing_Policy)(KDE Community Wiki)
 * **翻訳の解説**があり、多くの場合に適用しているが、サイトからは解説を消した様子。[KDEの翻訳についてメモ 2](https://qiita.com/Lemon73/items/ad93e1ab5bad0cd1b44a) に古い情報だと書いてあるが、実際にアプリを見てみると割とそうなってます。[Re: 対訳表 2023年 5月 17日 (水) 06:17](https://mail.kde.org/pipermail/kde-jp/2023-May/001485.html) 文字列整形に適用しているとのこと。
 * * [ja/README 基本解説](https://websvn.kde.org/trunk/l10n-support/ja/README?revision=1485927&view=markup)
 * * [ja/bad-patterns.txt ガイドライン型](https://websvn.kde.org/trunk/l10n-support/ja/bad-patterns.txt?revision=900731&view=markup)。
@@ -319,6 +319,17 @@ sudo chmod u+s $(which bwrap)
 
 
 
+* [Pipeline](https://flathub.org/ja/apps/de.schmidhuberj.tubefeeder) YouTube チャンネル購読アプリ: 必要なら[MPV](https://flathub.org/ja/apps/io.mpv.Mpv)などプレイヤーも。
+
+```
+flatpak install flathub de.schmidhuberj.tubefeeder
+```
+
+```
+flatpak run de.schmidhuberj.tubefeeder
+```
+
+
 * [PlasmaTube](https://apps.kde.org/plasmatube/) YouTube 閲覧アプリ
 
 ```
@@ -329,10 +340,8 @@ flatpak install flathub org.kde.plasmatube
 flatpak run org.kde.plasmatube
 ```
 
-* [Pipeline](https://flathub.org/ja/apps/de.schmidhuberj.tubefeeder) YouTube チャンネル購読アプリ: 要[MPV](https://flathub.org/ja/apps/io.mpv.Mpv)など。
 
-* [Pipe viewer](https://github.com/trizen/pipe-viewer) YouTube 閲覧アプリ: 翻訳未対応: FlathubでなくMakedeb使用。要Git。
-
+* [Pipe viewer](https://github.com/trizen/pipe-viewer) YouTube 閲覧アプリ: 翻訳未対応<!--: FlathubでなくMakedeb使用。要Git。
 
 1. Ubuntu:
 ```
@@ -362,8 +371,7 @@ makedeb -si
 ```
 
 終わったらスタートメニューに GTK+ Pipe Viewer として追加されている。
-
-* [SpMp](https://flathub.org/ja/apps/dev.toastbits.spmp) YouTube Music
+-->
 
 * [AudioTube](https://apps.kde.org/audiotube/) : YouTube Music: Kubuntuで起動 / Ubuntuは起動失敗
 
@@ -375,15 +383,17 @@ flatpak install flathub org.kde.audiotube
 flatpak run org.kde.audiotube
 ```
 
-* [Monophony](https://flathub.org/ja/apps/io.gitlab.zehkira.Monophony) : YouTube Music: 自分のLiveISOでは、ほかのアプリをインストール後だと容量不足になる場合は再起動直後にインストールする。
+* [Monophony](https://gitlab.com/zehkira/monophony) : YouTube Music: 自分のLiveISOでは、ほかのアプリをインストール後だと容量不足になる場合は再起動直後にインストールする。
 
 ```
 flatpak install flathub io.gitlab.zehkira.Monophony
 ```
 
 ```
-flatpak run io.gitlab.zehkira.Monophony
+flatpak run io.gitlab.zehkira.Monophony : [Poedit](https://flathub.org/apps/net.poedit.Poedit)
 ```
+
+* [SpMp](https://flathub.org/ja/apps/dev.toastbits.spmp) YouTube Music : 開発停滞
 
 * [Muzika](https://github.com/vixalien/muzika) : YouTube Music: 両方起動失敗。Flathubではない。
 
