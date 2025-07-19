@@ -59,10 +59,9 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * YouTube Music client Android ~~[BlackHole](https://github.com/Sangwan5688/BlackHole)~~ 消滅
 
 ##### Linux
-* YouTube Client for Linux [PlasmaTube](https://apps.kde.org/plasmatube/) （ほぼ全訳）まだ機能が少ないがKDEなので期待。Invidious経由。
-* * ログイン方法: PlasmaTubeの設定を開く。インスタンスにhttps://vid.puffyan.us など性能がいいサーバーを入れる。Enterキーを押し確定し再起動。何かをチャンネル登録しようとするとログインできる。
+* YouTube Client for Linux [PlasmaTube](https://apps.kde.org/plasmatube/) （ほぼ全訳）まだ機能が少ないがKDEなので期待。Invidiousなどを経由するため2025年には全然使えなくなった。
+* YouTube Music client for Linux ★[AudioTube](https://apps.kde.org/audiotube/) （ほぼ全訳）
 * YouTube Music client for Linux [Monophony](https://gitlab.com/zehkira/monophony)（全訳）
-* YouTube Music client for Linux [AudioTube](https://apps.kde.org/audiotube/) （ほぼ全訳）
 * YouTube Music client for Linux [muzika](https://github.com/vixalien/muzika)（全訳）起動できず翻訳精度不明
 
 ### 2024
