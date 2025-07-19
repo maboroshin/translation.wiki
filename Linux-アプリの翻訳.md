@@ -13,7 +13,7 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 
 * [Ubuntu Japanese](https://www.ubuntulinux.jp/) 毎4月/10月以降に更新（LTSは2年ごと）。これをベースの下記Kubuntuもそうです。少し遅れて出る日本語版リミックスを選ぶと良いです。24.04 ([24年4月版の24.04日本語リミックスを出さないとあり](https://www.ubuntulinux.jp/News/ubuntu2404-ja-remix)、ただし、コマンドを実行することで日本語パッケージを適用できる様子)
 * [Kubuntu](https://kubuntu.org/) よりWindows感があります。KDE Plasmaのデスクトップ。ライブでの起動直後では日本語入力ができない。
-* [Linux Mint](https://linuxmint.com/) は、ISOイメージマウントデバイスから起動できなかったので、とりあえず私は上記を使います。UbuntuのLTSベースに半年ごとに更新なので、Ubuntuのほうが内容が新しいことになる。種類は、メモリ使用が少ないMATEとXfce、メモリ使用量が倍のCinnamon（Windows似）があります。
+* [Linux Mint](https://linuxmint.com/) は、UbuntuのLTSベースに半年ごとに更新なので、Ubuntuのほうが内容が新しいことになる。2025年のVentoyで起動できるようになった。種類は、メモリ使用が少ないMATEとXfce、メモリ使用量が倍のCinnamon（Windows似）があります。
 
 上記サイトからISOをダウンロードします。より速いサーバーがあるので色んなところからダウンロードし、遅いのをキャンセルします。
 
@@ -142,11 +142,12 @@ sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi
 #### 日本語入力
 
 **Ubuntu** では
-‐ 日本語Ubuntu : タスクバーの ja の表示をクリックし、日本語 (Mozc)を選んでから、入力モードのひらがなを選ぶ。日本語切り替えのキーを押すとアルファベット入力と、日本語入力が切り替わります。
+Super + Space（HHKBなら ◇ + Space） で入力切り替え。ショートカットが Super + Space で Switch to next input source。
+
+‐ 日本語Ubuntu : タスクバーの ja の表示をクリックし、日本語 (Mozc)を選んでから、入力モードのひらがなを選ぶ。
 ‐ 英語版Ubuntu : 
 1. タスクバー右上の電源をクリック ‐> 設定（歯車）
 2. Settings -> Keyboard から Add Input Source で Japanese -> Japanese (Mozc) ‐> Add。
-3．Super + Space（HHKBなら ◇ + Space） で入力切り替え。ショートカットが Super + Space で Switch to next input source。
 
 日本語表示に帰るには、System -> Region & Language -> Manage Installed Languages で設定し、再起動が必要になる
 
@@ -247,7 +248,7 @@ Linux Mint MATEとXfceの翻訳はtransifex上にある。
 
 途中で、```Press Enter```で続行などと出るので```Enter```キーを押したり、```続行しますか？[Y/n]```と出るので```y```を入力し```Enter```キーを押す。（たまにこんな感じの入力が必要になる）
 
-1. Ubuntu 用 (25.04)
+1. Ubuntu 用 (25.04では飛ばしていい。３へ進む)
 ```
 sudo add-apt-repository ppa:flatpak/stable
 ```
