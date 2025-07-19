@@ -1,7 +1,13 @@
 ## Flatpak test on Linux USB live boot
 
 
-* [[Bug]: Unable to launch apps from live-booted Ubuntu/Kubuntu](https://github.com/flatpak/flatpak/issues/6103) (GitHub) , it's bug for Ubuntu 24.04 & 24.10
+* [[Bug]: Unable to launch apps from live-booted Ubuntu/Kubuntu](https://github.com/flatpak/flatpak/issues/6103) (GitHub) , it's bug for Ubuntu 24.04 & 24.10 & 25.04
+
+[The following command found in Flathub](https://discourse.flathub.org/t/bwrap-creating-new-namespace-failed/8934/2) fixes this bug:
+
+```
+sudo chmod u+s $(which bwrap)
+```
 
 ----
 
