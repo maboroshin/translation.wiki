@@ -140,7 +140,15 @@ sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi
 -->
 
 #### 日本語入力
-Ubuntuでは、タスクバーの ja の表示をクリックし、日本語 (Mozc)を選んでから、入力モードのひらがなを選ぶ。日本語切り替えのキーを押すとアルファベット入力と、日本語入力が切り替わります。英語版では Settings -> Keyboard から Add Input Source で Japanese を選択。
+
+**Ubuntu** では
+‐ 日本語Ubuntu : タスクバーの ja の表示をクリックし、日本語 (Mozc)を選んでから、入力モードのひらがなを選ぶ。日本語切り替えのキーを押すとアルファベット入力と、日本語入力が切り替わります。
+‐ 英語版Ubuntu : 
+1. タスクバー右上の電源をクリック ‐> 設定（歯車）
+2. Settings -> Keyboard から Add Input Source で Japanese -> Japanese (Mozc) ‐> Add。
+3．Super + Space（HHKBなら ◇ + Space） で入力切り替え。ショートカットが Super + Space で Switch to next input source。
+
+日本語表示に帰るには、System -> Region & Language -> Manage Installed Languages で設定し、再起動が必要になる
 
 <!--入力モード切替キーがなくなる Ubuntu で英字配列HHKBを対応させる :
 ```
@@ -153,7 +161,7 @@ sudo dpkg-reconfigure keyboard-configuration
 * 再び、入力モード切替（あ）をクリックし「英語(US)」「日本語(Mosc)」と選び直す
 -->
 
-Kubutuではインストールが必要なので、このような手軽さはない。
+**Kubutu** ではインストールが必要なので、このような手軽さはない。
 
 Kubuntu での日本語入力の設定 :
 1. 先に下記だいぶ下から Flatpak を手順3まで行いインストール。Konsole で続けて mozc をインストール。
@@ -231,8 +239,6 @@ Linux Mint MATEとXfceの翻訳はtransifex上にある。
 
 ## アプリの入手や更新用の Flatpak
 
-（注・2024年からライブ起動でインストールしたアプリはバグのため以下のようには起動できず、以前のバージョンもダメになったかも→ [Flatpak-Test](Flatpak-Test)）
-
 アプリの最新バージョンを入手したい。ほかのアプリもインストールしたい。とりあえず Flathub を使えば私が目的とするアプリのインストールができます。これは何か？各Linuxごとにアプリを利用できるようにしなければならないが、それをやってくれているでいいのかな？よく分からないけど。
 
 * [Flathub](https://flathub.org/ja)
@@ -241,7 +247,7 @@ Linux Mint MATEとXfceの翻訳はtransifex上にある。
 
 途中で、```Press Enter```で続行などと出るので```Enter```キーを押したり、```続行しますか？[Y/n]```と出るので```y```を入力し```Enter```キーを押す。（たまにこんな感じの入力が必要になる）
 
-1. Ubuntu 用
+1. Ubuntu 用 (25.04)
 ```
 sudo add-apt-repository ppa:flatpak/stable
 ```
@@ -292,6 +298,16 @@ flatpak install flathub org.kde.
 ```
 flatpak run org.kde.
 ```
+
+
+（注・2024年以降、ライブ起動のままインストールしたアプリはバグのため以下のようには起動 run できず、下記のコマンドを実行しておくと起動できる→ [Flatpak-Test](Flatpak-Test)）
+
+
+```
+sudo chmod u+s $(which bwrap)
+```
+
+
 
 * [PlasmaTube](https://apps.kde.org/plasmatube/) YouTube 閲覧アプリ
 
