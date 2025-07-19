@@ -330,7 +330,7 @@ flatpak run de.schmidhuberj.tubefeeder
 ```
 
 
-* [PlasmaTube](https://apps.kde.org/plasmatube/) YouTube 閲覧アプリ
+* [PlasmaTube](https://apps.kde.org/plasmatube/) YouTube 閲覧アプリ : 2025年時点でほとんど動作しない。
 
 ```
 flatpak install flathub org.kde.plasmatube
@@ -341,7 +341,7 @@ flatpak run org.kde.plasmatube
 ```
 
 
-* [Pipe viewer](https://github.com/trizen/pipe-viewer) YouTube 閲覧アプリ: 翻訳未対応<!--: FlathubでなくMakedeb使用。要Git。
+* [Pipe viewer](https://github.com/trizen/pipe-viewer) YouTube 閲覧アプリ: 翻訳未対応 : 2025年インストール法不明<!--: FlathubでなくMakedeb使用。要Git。
 
 1. Ubuntu:
 ```
@@ -373,7 +373,7 @@ makedeb -si
 終わったらスタートメニューに GTK+ Pipe Viewer として追加されている。
 -->
 
-* [AudioTube](https://apps.kde.org/audiotube/) : YouTube Music: Kubuntuで起動 / Ubuntuは起動失敗
+* [AudioTube](https://apps.kde.org/audiotube/) : YouTube Music: Kubuntuで起動 / Ubuntuは起動失敗 / Mintで反応遅い時あるが聴ける
 
 ```
 flatpak install flathub org.kde.audiotube
@@ -383,19 +383,19 @@ flatpak install flathub org.kde.audiotube
 flatpak run org.kde.audiotube
 ```
 
-* [Monophony](https://gitlab.com/zehkira/monophony) : YouTube Music: 自分のLiveISOでは、ほかのアプリをインストール後だと容量不足になる場合は再起動直後にインストールする。
+* [Monophony](https://gitlab.com/zehkira/monophony) : YouTube Music: : [Poedit](https://flathub.org/apps/net.poedit.Poedit) : ほかのアプリをインストール後だと容量不足になる場合は再起動直後にインストールする。: 2025年、音楽データを読み込まない？
 
 ```
 flatpak install flathub io.gitlab.zehkira.Monophony
 ```
 
 ```
-flatpak run io.gitlab.zehkira.Monophony : [Poedit](https://flathub.org/apps/net.poedit.Poedit)
+flatpak run io.gitlab.zehkira.Monophony
 ```
 
 * [SpMp](https://flathub.org/ja/apps/dev.toastbits.spmp) YouTube Music : 開発停滞
 
-* [Muzika](https://github.com/vixalien/muzika) : YouTube Music: 両方起動失敗。Flathubではない。
+* [Muzika](https://github.com/vixalien/muzika) : YouTube Music: Flathubではない。一度も起動に成功したことはない。
 
 ログインしたGitHubのCI buildからダウンロードし（x86_64）、ホームに解凍する。ファイル名に nightly. が付与されていれば、この部分を除去する。（または下記2番目のコマンドでインストール）しかし起動失敗（2023年11月、Ubuntu/Kubuntu） 
 
