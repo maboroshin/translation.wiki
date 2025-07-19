@@ -70,7 +70,7 @@ ISOを入れた方のドライブに ```/ventoy/ventoy.json``` を作ると Vent
     "control": [
         { "VTOY_MENU_LANGUAGE": "ja_JP" },
         { "VTOY_DEFAULT_SEARCH_ROOT": "/ISO" },
-        { "VTOY_DEFAULT_IMAGE": "/ISO/linuxmint-22.1-cinnamon-64bit.iso)" },
+        { "VTOY_DEFAULT_IMAGE": "/ISO/linuxmint-22.1-cinnamon-64bit.iso" },
         { "VTOY_DEFAULT_KBD_LAYOUT": "QWERTY_USA" },
         { "VTOY_LINUX_REMOUNT": "1" }
     ]
