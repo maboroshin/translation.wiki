@@ -11,9 +11,9 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 ## OS の ISO を入手し準備
 インストールせずライブ環境で起動するための準備です。流行りのLinuxの種類（ディストリビューション）を選びましょう。
 
-* [Ubuntu Japanese](https://www.ubuntulinux.jp/) 毎4月/10月以降に更新（LTSは2年ごと）。これをベースの下記Kubuntuもそうです。少し遅れて出る日本語版リミックスを選ぶと良いです。24.04 ([24年4月版の24.04日本語リミックスを出さないとあり](https://www.ubuntulinux.jp/News/ubuntu2404-ja-remix)、ただし、コマンドを実行することで日本語パッケージを適用できる様子)
-* [Kubuntu](https://kubuntu.org/) よりWindows感があります。KDE Plasmaのデスクトップ。ライブでの起動直後では日本語入力ができない。
-* [Linux Mint](https://linuxmint.com/) は、UbuntuのLTSベースに半年ごとに更新なので、Ubuntuのほうが内容が新しいことになる。2025年のVentoyで起動できるようになった。種類は、メモリ使用が少ないMATEとXfce、メモリ使用量が倍のCinnamon（Windows似）があります。
+* [Linux Mint](https://linuxmint.com/) は、UbuntuのLTSベースに半年ごとに更新なので、Ubuntuのほうが内容が新しいことになる。2025年のVentoyから起動できるようになってた。種類は、メモリ使用が少ないMATEとXfce、メモリ使用量が倍のCinnamon（Windows似）があります。
+* [Ubuntu Japanese](https://www.ubuntulinux.jp/) 毎4月/10月以降に更新（LTSは2年ごと）。これをベースの下記Kubuntuもそうです。少し遅れて出る日本語版リミックスがよかったが、[24年4月版の24.04日本語リミックスを出なくなった](https://www.ubuntulinux.jp/News/ubuntu2404-ja-remix)。ただし、コマンドを実行することで日本語パッケージを適用できる様子。23.10日本語版はサポート期間が切れてるからか、下記Flatpakのインストールでダウンロードできなくなってるのでダメ。
+* [Kubuntu](https://kubuntu.org/) よりWindows感があります。KDE Plasmaのデスクトップ。上記のUbuntuの同じ問題がある。ライブでの起動直後では日本語入力ができない。
 
 上記サイトからISOをダウンロードします。より速いサーバーがあるので色んなところからダウンロードし、遅いのをキャンセルします。
 
@@ -70,7 +70,7 @@ ISOを入れた方のドライブに ```/ventoy/ventoy.json``` を作ると Vent
     "control": [
         { "VTOY_MENU_LANGUAGE": "ja_JP" },
         { "VTOY_DEFAULT_SEARCH_ROOT": "/ISO" },
-        { "VTOY_DEFAULT_IMAGE": "/ISO/ubuntu-ja-23.10-desktop-legacy-amd64.iso" },
+        { "VTOY_DEFAULT_IMAGE": "/ISO/linuxmint-22.1-cinnamon-64bit.iso)" },
         { "VTOY_DEFAULT_KBD_LAYOUT": "QWERTY_USA" },
         { "VTOY_LINUX_REMOUNT": "1" }
     ]
@@ -120,26 +120,37 @@ USB3.0・SATA3時代: SATA3の最大の理論値600Mb/秒(6.0Gbps)。USB3.0は�
 ## OSをライブで起動
 
 1. パソコンの起動直後にキーを押しっぱし（または連打）、起動メニューを表示。```F12```キーなど、そのパソコン特有の呼び出しキーがあります。メニューから選択できる種類のバイオスもあるかと。バイオスを呼ぶには典型的には```F2```キー。
-2. 起動メニューを呼びだす。ISOイメージのデバイスを選び起動する。起動メニュー内に、Ubuntuまたはデバイスの型番など表示されているので選択する。デバイスが認識されていれば既に表示されています。なければ逆に接続がおかしいとか、イメージの作成に失敗しているとか。（私のパソコンでは、この画面で```ESC```キーを押すとそのままWindows起動、```Alt```+```Ctrl```+```Dell``` で再起動します。私の場合は初回起動時は、ISOを選択してマウントして認識させるために再起動したい） 起動しない場合、セキュリティエラー的な表示では、BIOS/UEFIの設定でセキュアブート (Secure boot) をオフにして再起動。No bootfile found for UEFI!（UEFI用のブートファイルが見つかりません）では、BIOS/UEFI の設定から Legacy モードでの起動可能にします。するとここの起動メニューにレガシーモード用の選択肢が増えます。
+2. 起動メニューを呼びだす。ISOイメージのデバイスを選び起動する。起動メニュー内に、Ubuntuまたはデバイスの型番など表示されているので選択する。デバイスが認識されていれば既に表示されています。なければ逆に接続がおかしいとか、イメージの作成に失敗しているとか。（私のパソコンでは、この画面で```ESC```キーを押すとそのままWindows起動、```Alt```+```Ctrl```+```Dell``` で再起動します。私の場合は初回起動時は、ISOを選択してマウントして認識させるために再起動したい） 
+<br>**起動しない場合**、セキュリティエラー的な表示では、BIOS/UEFIの設定でセキュアブート (Secure boot) をオフにして再起動。No bootfile found for UEFI!（UEFI用のブートファイルが見つかりません）では、BIOS/UEFI の設定から Legacy モードでの起動可能にします。するとここの起動メニューにレガシーモード用の選択肢が増えます。
 3. 次に ```Try Ubuntu``` / ```Install Ubuntu``` などを選択する画面になるので Try... を選択。Kubuntu では、```Try or Install Kubuntu``` です。```Try or Install``` を選ぶと、起動画面にて Try でライブ起動するか、インストールするかを選ぶことになります。ライブ起動と決まっていて、Ubuntuなら ```Try Ubuntu``` を選ぶと早いです。選択すると読み込みが始まり、途中で```Enter```キーの入力など求められるかもしれません。
+<br>**Linux Mint** では、Start Linux Mint ... で E を押し、編集。Linux が先頭の行の末尾の splash --をsplash -- maybe-ubiquity にし、Ctrl＋XキーもしくはF10キーを押して起動。すると日本語が選択できる。
 4. ようこそ (Welcome) が開きます。OS感のあるグラフィックの画面です。まだ英語表記で、選択ボックスが「English」となっていれば、一番下の「日本語」を選択します（```End```キーで一番下に移動すると早い）。「Ubuntuを試す / Kubuntuを試す」を選ぶと起動します。
 
 ### OSを設定
-一般に、画面が明るいので調整します。ノートパソコンではFnキーとの組み合わせで調整できます。Kubumtuではタスクバー右下の下マークから「バッテリと輝度」です。
+画面が明るいなら調整します。ノートパソコンではFnキーとの組み合わせで調整できます。Kubuntuではタスクバー右下の下マークから「バッテリと輝度」です。Ubuntuではタスクバーの電源ボタンを押してダークモードにします。Linux Mintでは、スタート > 設定 > テーマ > ダーク。
 
 * 有線でネットに接続されていなければ、WiFiをつなぎましょう。タスクバーの音量マークのあたりをクリック。目的のWiFiが見つかったら、パスワードを入力して接続を押すとつながるかと。一般的ではないとか古いパソコンでは、WiFiデバイスを認識させる難しい手順が必要かもしれません。対応ドライバーが増えていないか、とりあえず最新のOSを使ってみるといいかも。
 * FireFoxでネットを見てみます。ネットにつながっていれば準備完了です。ページ翻訳用の拡張機能 [TWP addon](https://addons.mozilla.org/ja/firefox/addon/traduzir-paginas-web/) は入れておきたい。広告を消すのは [uBlock Origin](https://ublockorigin.com/jp)、夜にダークモードのサイトにするには[Dark Reader](https://darkreader.org/) （Dark Reader は私が翻訳）
 
 Kubuntuでは、ロック画面に10-15分で移行するので変更します。左下の「スタートメニュー」→「KDEシステム設定」→左サイドの「電源管理」→「セッションをサスペンド」をオフにする。ACアダプタ、バッテリーなどそれぞれの条件もあります。夜なら、「グローバルテーマ」「Breeze Dark」「適用」でFireFoxもダークモードになる。
 
-自分の環境ですが、WiFiカードのAX210を認識するには、Ubuntu 23.10ではVentoyで起動する際に電源を入れた初回時のみ可能です。再起動するとWiFiカードを認識しない。Kubuntuでは認識すらしない。
-<!--端末で以下を実行は再起動が必要なのでできないかも
+自分の環境ですが、WiFiカードのAX210を認識するには、Ubuntu 23.10ではVentoyで起動する際に電源を入れた初回時のみ可能です。再起動するとWiFiカードを認識しないので、いったん電源を切る必要がある。
+<!--端末で以下を実行：再起動が必要なのでできないかも
 ```
 sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.bak
 ```
 -->
 
 #### 日本語入力
+
+**Linux Mint** では、
+1. スタート -> 設定 (オンオフスイッチのアイコン) -> 入力方式 -> 日本語 -> インストール -> 入力方式フレームワーク -> Fcitx
+2. スタート -> ログオフ (シャットダウンの上) -> ログアウト -> ログイン
+<!--
+レイアウトは
+設定 -> キーボード -> レイアウト -> Japanese (Dvorak) など不要なのを消す
++ で English (US) を追加 Add
+入力メソッド -> + で キーボード - English (US) をOK-->
 
 **Ubuntu** では
 Super + Space（HHKBなら ◇ + Space） で入力切り替え。ショートカットが Super + Space で Switch to next input source。
@@ -248,7 +259,7 @@ Linux Mint MATEとXfceの翻訳はtransifex上にある。
 
 途中で、```Press Enter```で続行などと出るので```Enter```キーを押したり、```続行しますか？[Y/n]```と出るので```y```を入力し```Enter```キーを押す。（たまにこんな感じの入力が必要になる）
 
-1. Ubuntu 用 (25.04では飛ばしていい。３へ進む)
+1. Ubuntu 用 (25.04では飛ばしていい、３へ進む)
 ```
 sudo add-apt-repository ppa:flatpak/stable
 ```
