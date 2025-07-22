@@ -1,6 +1,6 @@
 使われやすい ```Linux``` デスクトップの根幹機能や、基本的なアプリを中心に、```Linux 用のアプリの翻訳```がこなれているといいですね。自分が翻訳したアプリがLinuxにも対応しているようだが、どうなっているかな？しかし、がっつりとはLinuxを使っていない。そんな時はインストールせずライブ環境で起動しましょう。（作成日: 2023年7月、ここへの短縮URL: ```https://x.gd/linuxx```）
 
-Linux 用のアプリをインストールしたり、最新状態にアップデートする方法も解説します。ここではKDEの翻訳について記載します。[maboroshin/translation](../) のほうに、GitHubなど、より一般的に使われるサービスでの翻訳について解説してあります。
+Linux 用のアプリをインストールしたり、最新状態にアップデートする方法も解説します。ここではLinux内蔵アプリの翻訳についても記載します。[maboroshin/translation](../) のほうに、GitHubなど、より一般的に使われるサービスでの翻訳について解説してあります。
 
 以下は、Linuxに標準でインストール済みのアプリ一覧に関する記事です。一度の翻訳で大勢の役に立つには、やはりLinux専用ではないマルチプラットフォームのアプリを選ぶといいです。次には、UbuntuやLinux Mintに最初から入ってるアプリでしょう。
 * [A Complete Guide To Default **Ubuntu** Apps And Their Purposes](https://www.ubuntubuzz.com/2021/05/a-complete-guide-to-default-ubuntu-apps-and-their-purposes.html), 2021
