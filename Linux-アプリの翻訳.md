@@ -2,17 +2,16 @@
 
 Linux 用のアプリをインストールしたり、最新状態にアップデートする方法も解説します。ここではKDEの翻訳について記載します。[maboroshin/translation](../) のほうに、GitHubなど、より一般的に使われるサービスでの翻訳について解説してあります。
 
-以下は、Linuxに標準でインストール済みのアプリ一覧に関する記事です。一度の翻訳で大勢の役に立つには、マルチプラットフォームのアプリを選ぶといいです。
+以下は、Linuxに標準でインストール済みのアプリ一覧に関する記事です。一度の翻訳で大勢の役に立つには、やはりLinux専用ではないマルチプラットフォームのアプリを選ぶといいです。次には、UbuntuやLinux Mintに最初から入ってるアプリでしょう。
 * [A Complete Guide To Default **Ubuntu** Apps And Their Purposes](https://www.ubuntubuzz.com/2021/05/a-complete-guide-to-default-ubuntu-apps-and-their-purposes.html), 2021
 * [A Complete Guide To **Kubuntu** Default Apps And Their Purposes](https://www.ubuntubuzz.com/2023/01/a-complete-guide-to-kubuntu-default-apps-and-their-purposes.html), 2023
-
-* [Flathub](https://flathub.org/ja) アプリストア。ここに登録されているとインストールしやすい。（このサイトも私がけっこう翻訳しています）
+* [Flathub](https://flathub.org/ja) アプリストア。ここに登録されているとインストールしやすいので、ここで探そう。（このサイトも私がけっこう翻訳しています）
 
 ## OS の ISO を入手し準備
 インストールせずライブ環境で起動するための準備です。流行りのLinuxの種類（ディストリビューション）を選びましょう。
 
-* [Linux Mint](https://linuxmint.com/) は、UbuntuのLTSベースに半年ごとに更新なので、Ubuntuのほうが内容が新しいことになる。2025年のVentoyから起動できるようになってた。種類は、メモリ使用が少ないMATEとXfce、メモリ使用量が倍のCinnamon（Windows似）があります。
-* [Ubuntu Japanese](https://www.ubuntulinux.jp/) 毎4月/10月以降に更新（LTSは2年ごと）。これをベースの下記Kubuntuもそうです。少し遅れて出る日本語版リミックスがよかったが、[24年4月版の24.04日本語リミックスを出なくなった](https://www.ubuntulinux.jp/News/ubuntu2404-ja-remix)。ただし、コマンドを実行することで日本語パッケージを適用できる様子。23.10日本語版はサポート期間が切れてるからか、下記Flatpakのインストールでダウンロードできなくなってるのでダメ。
+* [Linux Mint](https://linuxmint.com/) は、UbuntuのLTSを元にして半年ごとに更新なので、Ubuntuのほうが内容が新しいことになる。2025年にはVentoyから起動できるようになってたのでオススメ。種類は Cinnamon（Windows似）や、メモリ使用が少ないMATEとXfceがあります。
+* [Ubuntu Japanese](https://www.ubuntulinux.jp/) 毎4月と10月以降に更新（LTSは2年ごと）。これをベースの下記Kubuntuもそうです。少し遅れて出る日本語版リミックスがよかったが、[24年4月版から24.04日本語リミックスが出なくなった](https://www.ubuntulinux.jp/News/ubuntu2404-ja-remix)。ただし、コマンドを実行することで日本語パッケージを適用できる様子。23.10日本語版はサポート期間が切れてるからか、下記Flatpakのインストールでダウンロードできなくなってるのでダメ。ライブ起動するにはMintになってくる。
 * [Kubuntu](https://kubuntu.org/) よりWindows感があります。KDE Plasmaのデスクトップ。上記のUbuntuの同じ問題がある。ライブでの起動直後では日本語入力ができない。
 
 上記サイトからISOをダウンロードします。より速いサーバーがあるので色んなところからダウンロードし、遅いのをキャンセルします。
@@ -51,15 +50,15 @@ stackoverflow の [2024 Developer Survey](https://survey.stackoverflow.co/2024/t
 
 ## ISOの書き込みや仮想マウント
 次に、ISOを起動できるように書き込みます。
-* [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。オプションの設定方法は下記参照。Ventoyのドライブをマウントし、外付けディスクとして使うには以下を設定、または下記の定義ファイル。F5 -> Temporary Control Settings (制御用の設定) -> Mount Ventoy partition after boot Linux (Linux起動後にVentoyパーティションをマウント)
+* [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。オプションの設定方法は下記参照。Ventoyのドライブをマウントし、外付けディスクとして使うには以下を設定、または下記の定義ファイル。F5 -> Temporary Control Settings (制御用の設定) -> Mount Ventoy partition after boot Linux (Linux起動後にVentoyパーティションをマウント) ネットワーク越しにISOを読み込む iVentoy もある（使ったことない）。
 * IODD: ISOを選択するだけでマウントできるUSBの外付けディスクドライブ。Ventoyより前から存在しているのでこれも使っています。USBメモリより高額です。パスワードのボタンを押さないと読み込めないようにできるので、セキュリティは安全になり、同時に読み込みにはひと手間がかかります。最初はISOをマウントしてからPCを再起動しないといけない。何もしなくてもISOマウントと外付けディスクが同時利用可能。Ventoyと違いCD/DVDドライブをエミュレートしているためか、VENTOYから起動できないMacrium Reflectが起動可能。
 * [Rufus](https://rufus.ie/ja/) は、USBドライブからISOを起動できるようにする。ひとつのUSBメモリに1個のISOしか入らないため、今ではVentoyのほうが楽です。
-* DVDにISOを焼いてから読み込む。最近のUbuntuでは読み込み時間がかかりすぎて、ライブ起動自体ができないかも。DVD8倍速で11MB/秒しか出ない。一方で、上記の3種の仮想ドライブからは起動できないCD/DVDからしか起動できない、ファームウェア更新用の古いISOもありました。
+* DVDにISOを焼いてから読み込む。最近のUbuntuでは読み込み時間がかかりすぎて、ライブ起動自体ができないかも。DVD8倍速で11MB/秒しか出ないので。一方で、上記の3種の仮想ドライブからは起動できない、CD/DVDからしか起動できない、ファームウェア更新用の古いISOもありました。
 
 ディスクのファイルシステム: 初期ではFAT32になっていることも多いけど、8GB以上のディスクならそれ以外にしておくといいです。上記Linuxは大丈夫だけど、Windowsのインストール用ISOを使う場合、1ファイルで5GB以上になるので。
+* FAT32: 1ファイル4GBまでという上限がある。
 * NTFS: Windowsで幅広く使える。macOSで書き込み不可。Windowsでは独自の圧縮フォルダや暗号化機能も使える。ジャーナリングシステムのログにより破損ファイルを修復。上記Linuxでは大丈夫だと思うが、Linuxによっては読み込めないかも。
 * exFAT:家電やmacOSでも使える。かなり古いWindows XP では更新プログラムが必要。[断片化しやすい？](https://www.amazon.com/product-reviews/B07Y4FR9H7/)
-* FAT32: 1ファイル4GBまでという上限がある。
 
 ### Ventoy 設定と定義ファイルの作成
 
@@ -87,7 +86,7 @@ ISOを入れた方のドライブに ```/ventoy/ventoy.json``` を作ると Vent
 * [control](https://www.ventoy.net/en/plugin_control.html) の設定詳細
 
 ### ISOマウント機器の一覧と小史
-この節は不要なら読み飛ばしてください。ISOを選択するだけでマウントできる外付けUSBドライブ。仮想光学ディスクドライブ (Virtual ODD)。基本的に2.5インチHDD/SSDに対応。おそらくほとんどが韓国の[IODD社](http://iodd.kr/wordpress/)の製品。
+この節は読み飛ばしてください。ISOを選択するだけでマウントできる外付けUSBドライブの一覧です。仮想光学ディスクドライブ (Virtual ODD)。基本的に2.5インチHDD/SSDに対応。おそらくほとんどが韓国の[IODD社](http://iodd.kr/wordpress/)の製品。
 
 USB2.0時代:
 USB2.0は遅く、最大で理論値60MB/秒、実測50MB/秒くらいじゃないかな。eSATAの最大の理論値300Mb/秒(3.0Gbps)のほうが早いが、今では珍しい端子なので使い勝手は悪く、古い機器なので理論値近くは出ないかも。
@@ -121,13 +120,13 @@ USB3.0・SATA3時代: SATA3の最大の理論値600Mb/秒(6.0Gbps)。USB3.0は�
 
 1. パソコンの起動直後にキーを押しっぱし（または連打）、起動メニューを表示。```F12```キーなど、そのパソコン特有の呼び出しキーがあります。メニューから選択できる種類のバイオスもあるかと。バイオスを呼ぶには典型的には```F2```キー。
 2. 起動メニューを呼びだす。ISOイメージのデバイスを選び起動する。起動メニュー内に、Ubuntuまたはデバイスの型番など表示されているので選択する。デバイスが認識されていれば既に表示されています。なければ逆に接続がおかしいとか、イメージの作成に失敗しているとか。（私のパソコンでは、この画面で```ESC```キーを押すとそのままWindows起動、```Alt```+```Ctrl```+```Dell``` で再起動します。私の場合は初回起動時は、ISOを選択してマウントして認識させるために再起動したい） 
-<br>**起動しない場合**、セキュリティエラー的な表示では、BIOS/UEFIの設定でセキュアブート (Secure boot) をオフにして再起動。No bootfile found for UEFI!（UEFI用のブートファイルが見つかりません）では、BIOS/UEFI の設定から Legacy モードでの起動可能にします。するとここの起動メニューにレガシーモード用の選択肢が増えます。
+<br>**起動しない場合**、セキュリティエラー的な表示では、BIOS/UEFIの設定でセキュアブート (Secure boot) をオフにして再起動。No bootfile found for UEFI!（UEFI用のブートファイルが見つかりません）では、BIOS/UEFI の設定から Legacy モードで起動可能にします。するとここの起動メニューにレガシーモード用の選択肢が増えます。
 3. 次に ```Try Ubuntu``` / ```Install Ubuntu``` などを選択する画面になるので Try... を選択。Kubuntu では、```Try or Install Kubuntu``` です。```Try or Install``` を選ぶと、起動画面にて Try でライブ起動するか、インストールするかを選ぶことになります。ライブ起動と決まっていて、Ubuntuなら ```Try Ubuntu``` を選ぶと早いです。選択すると読み込みが始まり、途中で```Enter```キーの入力など求められるかもしれません。
 <br>**Linux Mint** では、Start Linux Mint ... で E を押し、編集。Linux が先頭の行の末尾の splash --をsplash -- maybe-ubiquity にし、Ctrl＋XキーもしくはF10キーを押して起動。すると日本語が選択できる。
 4. ようこそ (Welcome) が開きます。OS感のあるグラフィックの画面です。まだ英語表記で、選択ボックスが「English」となっていれば、一番下の「日本語」を選択します（```End```キーで一番下に移動すると早い）。「Ubuntuを試す / Kubuntuを試す」を選ぶと起動します。
 
 ### OSを設定
-画面が明るいなら調整します。ノートパソコンではFnキーとの組み合わせで調整できます。Kubuntuではタスクバー右下の下マークから「バッテリと輝度」です。Ubuntuではタスクバーの電源ボタンを押してダークモードにします。Linux Mintでは、スタート > 設定 > テーマ > ダーク。
+画面が明るいなら調整します。ノートパソコンではFnキーとの組み合わせで調整できます。Kubuntuではタスクバー右下の下マークから「バッテリと輝度」です。夜なら、Ubuntuではタスクバーの電源ボタンを押してダークモードにします。Linux Mintでは、スタート > 設定 > テーマ > ダーク。
 
 * 有線でネットに接続されていなければ、WiFiをつなぎましょう。タスクバーの音量マークのあたりをクリック。目的のWiFiが見つかったら、パスワードを入力して接続を押すとつながるかと。一般的ではないとか古いパソコンでは、WiFiデバイスを認識させる難しい手順が必要かもしれません。対応ドライバーが増えていないか、とりあえず最新のOSを使ってみるといいかも。
 * FireFoxでネットを見てみます。ネットにつながっていれば準備完了です。ページ翻訳用の拡張機能 [TWP addon](https://addons.mozilla.org/ja/firefox/addon/traduzir-paginas-web/) は入れておきたい。広告を消すのは [uBlock Origin](https://ublockorigin.com/jp)、夜にダークモードのサイトにするには[Dark Reader](https://darkreader.org/) （Dark Reader は私が翻訳）
@@ -143,7 +142,7 @@ sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi
 
 #### 日本語入力
 
-**Linux Mint** では、
+**Linux Mint** では
 1. スタート -> 設定 (オンオフスイッチのアイコン) -> 入力方式 -> 日本語 -> インストール -> 入力方式フレームワーク -> Fcitx
 2. スタート -> ログオフ (シャットダウンの上) -> ログアウト -> ログイン
 <!--
@@ -203,7 +202,7 @@ Kubuntuの初期設定では、しばらく目を離しているとサスペン�
 
 ## KDE の日本語翻訳
 
-KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/community/getinvolved/translation/)、ここにリンクのある [Summit](https://websvn.kde.org/trunk/l10n-support/ja/summit/messages/) からファイルを入手する。PoEditorなどを使って翻訳し、メールで送信。
+KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/community/getinvolved/translation/)に書かれているけど、[Summit](https://websvn.kde.org/trunk/l10n-support/ja/summit/messages/) から翻訳用ファイルを入手する。PoEditorなどを使って翻訳し、メールで送信。
 
 * **KDEアプリ一覧**と翻訳された比率: [Apps » stable-kf5 » Japanese](https://l10n.kde.org/stats/gui/stable-kf5/team/ja/) (KDE Localization) 300個以上のアプリ、15万の文字列（優先順位が必要）
 
@@ -215,12 +214,25 @@ KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/comm
 
 ## GNOME の日本語翻訳
 
-**GNOME**はUbuntuのベース。
+**GNOME**はUbuntuのベース。アプリ名が g に単語をくっつけたのはこれが多いかと。やったことないので不明。調べても意味がよくわからないの底なし沼（リンク切れ、解説が古いなどのたらい回し）。翻訳したかった GParted は、[Kusano さんが2025年に12年ぶりにがっつり翻訳してくださっている](https://github.com/GNOME/gparted/commits/master/po/ja.po)。
 
-* [gnome.org 日本語 翻訳チーム](https://l10n.gnome.org/teams/ja/) (l10n.gnome.org)
-* * [GNOME 日本語翻訳チーム参加者ガイド](http://www.gnome.gr.jp/l10n/gnomeja-guide/gnomeja-guide.html) : まだやっていないので不明。手順が多そうで、参入障壁が高そう。
+<!-- 公式 gparted.org は2010年にはあるので古すぎて無意味 -->
+* 翻訳サイトは Damned Lies という名前: ここの[日本語 翻訳チーム](https://l10n.gnome.org/teams/ja/) 
+* * ここから目的のアプリを探すと翻訳率が簡単にわかる。
+* * [GitHUb経由でのログインがバグでできない](https://gitlab.gnome.org/groups/Infrastructure/-/issues?show=eyJpaWQiOiI2NTciLCJmdWxsX3BhdGgiOiJJbmZyYXN0cnVjdHVyZS9kYW1uZWQtbGllcyIsImlkIjoyMjM5Njh9) 。これはGNOME 49に割り当てなので2025年9月15日以降にリリース予定のバグに割り当てられてはいる。
+* [GNOME Github Mirror](https://github.com/GNOME)
+* * ミラーなので基本的にダメと思うのだが、「この組織への貢献は、自動で gitlab.gnome に転送されます」と書いてある。しかし貢献は全部クローズされてて gitlab.gnome が案内されてるのでやはりダメっぽい。gitlab.gnome にアカウントを作らないといけないのか？
 
-参考文献:
+解説文書
+* ["Translation" で GNOME Handbook を検索](https://handbook.gnome.org/search.html?q=Translation&check_keywords=yes&area=default)
+* * コミットの説明には、命令型現在形を使用 Add Japanese translation （ダメ：Added Japanese translation） 
+* [GNOME 日本語翻訳チーム参加者ガイド](http://www.gnome.gr.jp/l10n/gnomeja-guide/gnomeja-guide.html) (消滅)
+* [GNOME 日本語翻訳チーム参加者ガイド PDF](https://www.ospn.jp/osc2012-oita/PDF/gnomeja-guide.pdf)
+* * [対訳表](https://web.archive.org/web/20241010195704/http://www.gnome.gr.jp/l10n/trans-terms.html)
+* [日本のGNOMEコミュニティーのカテゴリー][https://discourse.gnome.org/c/international/japanese/444]
+* * [翻訳作業を始めるにあたり質問です 2025年](https://discourse.gnome.org/t/topic/28752) 
+
+参考文献
 1. [デスクトップ環境の2018-2019年](https://gihyo.jp/admin/serial/01/ubuntu-recipe/0552?page=1) (gihyo.jp、2019)
 
 ## Ubuntu / Linux Mint の日本語翻訳
@@ -248,6 +260,11 @@ Linux Mint MATEとXfceの翻訳はtransifex上にある。
 * * [Translation](https://docs.xfce.org/contribute/translate/start) (docs.xfce.org)
 * [MATE Desktop](https://explore.transifex.com/mate/) (transifex)
 * [Ubuntu MATE](https://explore.transifex.com/ubuntu-mate/) (transifex) サイト上の文書？
+
+## Qt開発環境の翻訳
+* [Qt Localization](https://wiki.qt.io/Qt_Localization)
+* * [Qt Contribution Guidelines](https://wiki.qt.io/Qt_Contribution_Guidelines) 提出法はコードと同じとあるが、これが面倒そうだ
+* Qt Creator 日本語化プロジェクトは消滅し、[ここにファイルだけアーカイブ](https://ftp.jaist.ac.jp/pub/sourceforge.jp/qt-creator-jp/)されている。
 
 ## アプリの入手や更新用の Flatpak
 
