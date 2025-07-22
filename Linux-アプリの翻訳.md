@@ -229,7 +229,7 @@ KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/comm
 * [GNOME 日本語翻訳チーム参加者ガイド](http://www.gnome.gr.jp/l10n/gnomeja-guide/gnomeja-guide.html) (消滅)
 * [GNOME 日本語翻訳チーム参加者ガイド PDF](https://www.ospn.jp/osc2012-oita/PDF/gnomeja-guide.pdf)
 * * [対訳表](https://web.archive.org/web/20241010195704/http://www.gnome.gr.jp/l10n/trans-terms.html)
-* [日本のGNOMEコミュニティーのカテゴリー][https://discourse.gnome.org/c/international/japanese/444]
+* [日本のGNOMEコミュニティーのカテゴリー](https://discourse.gnome.org/c/international/japanese/444)
 * * [翻訳作業を始めるにあたり質問です 2025年](https://discourse.gnome.org/t/topic/28752) 
 
 参考文献
