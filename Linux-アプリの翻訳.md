@@ -202,7 +202,7 @@ Kubuntuの初期設定では、しばらく目を離しているとサスペン�
 
 ## KDE の日本語翻訳
 
-KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/community/getinvolved/translation/)に書かれているけど、[Summit](https://websvn.kde.org/trunk/l10n-support/ja/summit/messages/) から翻訳用ファイルを入手する。PoEditorなどを使って翻訳し、メールで送信。
+KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/community/getinvolved/translation/)に書かれているけど、[Summit](https://websvn.kde.org/trunk/l10n-support/ja/summit/messages/) から翻訳用ファイルを入手する。PoEditなどを使って翻訳し、メールで送信。
 
 * **KDEアプリ一覧**と翻訳された比率: [Apps » stable-kf5 » Japanese](https://l10n.kde.org/stats/gui/stable-kf5/team/ja/) (KDE Localization) 300個以上のアプリ、15万の文字列（優先順位が必要）
 
@@ -219,9 +219,9 @@ KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/comm
 <!-- 公式 gparted.org は2010年にはあるので古すぎて無意味 -->
 * 翻訳サイトは Damned Lies という名前: ここの[日本語 翻訳チーム](https://l10n.gnome.org/teams/ja/) 
 * * ここから目的のアプリを探すと翻訳率が簡単にわかる。
-* * [GitHUb経由でのログインがバグでできない](https://gitlab.gnome.org/groups/Infrastructure/-/issues?show=eyJpaWQiOiI2NTciLCJmdWxsX3BhdGgiOiJJbmZyYXN0cnVjdHVyZS9kYW1uZWQtbGllcyIsImlkIjoyMjM5Njh9) 。これはGNOME 49に割り当てなので2025年9月15日以降にリリース予定のバグに割り当てられてはいる。
+* * [GitHUb経由でのログインがバグでできない](https://gitlab.gnome.org/groups/Infrastructure/-/issues?show=eyJpaWQiOiI2NTciLCJmdWxsX3BhdGgiOiJJbmZyYXN0cnVjdHVyZS9kYW1uZWQtbGllcyIsImlkIjoyMjM5Njh9) 。これはGNOME 49に割り当てなので2025年9月15日以降にリリース予定のバグに割り当てられてはいる？
 * [GNOME Github Mirror](https://github.com/GNOME)
-* * ミラーなので基本的にダメと思うのだが、「この組織への貢献は、自動で gitlab.gnome に転送されます」と書いてある。しかし貢献は全部クローズされてて gitlab.gnome が案内されてるのでやはりダメっぽい。gitlab.gnome にアカウントを作らないといけないのか？
+* * ミラーなので基本的にダメと思うのだが、「この組織への貢献は、自動で gitlab.gnome に転送されます」と書いてある。GitHubでの貢献は全部クローズされてて gitlab.gnome が案内されてるだけなのでやはりGitHubではダメっぽい。gitlab.gnome にアカウントを作らないといけないのか？
 
 解説文書
 * ["Translation" で GNOME Handbook を検索](https://handbook.gnome.org/search.html?q=Translation&check_keywords=yes&area=default)
