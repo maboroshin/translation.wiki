@@ -78,6 +78,7 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * Doujinshi online viewer [Violet](https://github.com/project-violet/violet) と Pupil を改善。Violet 1.32.2は動かなさそう。Pupilは開発段階の感じ
 * File sharing between desktop/mobile https://pairdrop.net/ 少しの文字列でモバイル用に文字数を減らす調整 [Windows同士だと内蔵の近距離共有あり](https://pc.watch.impress.co.jp/docs/topic/feature/2012680.html) / Apple端末なら内蔵のAirDrop / デスクトップ同士なら私が翻訳した[BeeBeep](https://konkatsu-ane.com/ibj-nenreisa/)も
 * YouTube client for Win/Mac/Linux/Android ★[Materialious](https://github.com/Materialious/Materialious) grayjay とでWindows用のYouTubeを見るアプリが出てきたのはいい感じ。オンラインではなくアプリ版を使うと、エラー時も直接接続してくれてエラー回避して見れる
+* YouTube client Android [SkyTube](https://github.com/SkyTubeTeam/SkyTube) 古いアプリの翻訳を見直し（2025年8月以降の更新で適用かと）
 * YouTube Music client Android ★[OuterTune](https://github.com/OuterTune/OuterTune)（だいぶ調整）InnerTune後継
 * ★[MultiTimer for Android](https://play.google.com/store/apps/details?id=com.persapps.multitimer) / ★[MultiTimer for Apple](https://apps.apple.com/app/multitimer-multiple-timers/id973421278) 広告もなく使いやすさ・デザインも秀逸
 
