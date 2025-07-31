@@ -86,9 +86,10 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * YouTube and multi sources client ★**[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、英語だが[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
 
 ### 多言語化待ち
-* YouTube client [NewFlow](https://github.com/malisipi/NewFlow) - いい感じだが、開発初期状態のまま開発中止か。
+* YouTube Music client [Syncara](https://github.com/khaled-0/Syncara)
 * 最近動作しない Online YouTube & Music [Beatbump](https://github.com/snuffyDev/Beatbump) - https://beatbump.io/ インストール不要で、スマホでもいけるし音楽聞くのに一番使ってる推し（だったが2023年半ばから動作しない）。<!--改造中でiOSでは数分の曲間になる。-->issue  [#128](https://github.com/snuffyDev/Beatbump/issues/128) に多言語化の質問あり、返答なし。
 * * [giwty/Beatbump](https://github.com/giwty/Beatbump) : [2024年末に別の人がバグ修正した](https://github.com/snuffyDev/Beatbump/issues/233#issuecomment-2425556110)が自分でサーバーを作ってという感じ
+* YouTube client [NewFlow](https://github.com/malisipi/NewFlow) - いい感じだが、開発初期状態のまま開発中止か。
 * Online reddit [troddit](https://github.com/burhan-syed/troddit) - https://www.troddit.com/
 <!--* 消滅 ~~Online YouTube https://tunezeal.com/ 日本語で検索すると結果が変なことも~~-->
 
