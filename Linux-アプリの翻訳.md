@@ -56,7 +56,7 @@ stackoverflow の [2024 Developer Survey](https://survey.stackoverflow.co/2024/t
 * DVDにISOを焼いてから読み込む。最近のUbuntuでは読み込み時間がかかりすぎて、ライブ起動自体ができないかも。DVD8倍速で11MB/秒しか出ないので。一方で、上記の3種の仮想ドライブからは起動できない、CD/DVDからしか起動できない、ファームウェア更新用の古いISOもありました。
 
 ディスクのファイルシステム: 初期ではFAT32になっていることも多いけど、8GB以上のディスクならそれ以外にしておくといいです。上記Linuxは大丈夫だけど、Windowsのインストール用ISOを使う場合、1ファイルで5GB以上になるので。
-* FAT32: 1ファイル4GBまでという上限がある。
+* FAT32: 1ファイル4GBまでという上限がある。2024年のUBUNTU/KUBUNTUではこれを超えてしまうのでダメ。
 * NTFS: Windowsで幅広く使える。macOSで書き込み不可。Windowsでは独自の圧縮フォルダや暗号化機能も使える。ジャーナリングシステムのログにより破損ファイルを修復。上記Linuxでは大丈夫だと思うが、Linuxによっては読み込めないかも。
 * exFAT:家電やmacOSでも使える。かなり古いWindows XP では更新プログラムが必要。[断片化しやすい？](https://www.amazon.com/product-reviews/B07Y4FR9H7/)
 
