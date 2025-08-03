@@ -124,6 +124,7 @@ USB3.0・SATA3時代: SATA3の最大の理論値600Mb/秒(6.0Gbps)。USB3.0は�
 2. 起動メニューを呼びだす。ISOイメージのデバイスを選び起動する。起動メニュー内に、Ubuntuまたはデバイスの型番など表示されているので選択する。デバイスが認識されていれば既に表示されています。なければ逆に接続がおかしいとか、イメージの作成に失敗しているとか。（私のパソコンでは、この画面で```ESC```キーを押すとそのままWindows起動、```Alt```+```Ctrl```+```Dell``` で再起動します。私の場合は初回起動時は、ISOを選択してマウントして認識させるために再起動したい） 
 <br>**起動しない場合**
 - セキュリティエラー的な表示: BIOS/UEFIの設定でセキュアブート (Secure boot) をオフにして再起動。
+- Secure Boot Disabled と表示され固まる: BIOS/UEFIの設定で Operation System Select で Linux にすると起動する、Windows 10の設定では起動しない（これはLIVA Z2でBIOSを2021年のものに更新すると発生）
 - No bootfile found for UEFI!（UEFI用のブートファイルが見つかりません）: BIOS/UEFI の設定から Legacy モードで起動可能にします。するとここの起動メニューにレガシーモード用の選択肢が増えます。
 3. 次に ```Try Ubuntu``` / ```Install Ubuntu``` などを選択する画面になるので Try... を選択。Kubuntu では、```Try or Install Kubuntu``` です。```Try or Install``` を選ぶと、起動画面にて Try でライブ起動するか、インストールするかを選ぶことになります。ライブ起動と決まっていて、Ubuntuなら ```Try Ubuntu``` を選ぶと早いです。選択すると読み込みが始まり、途中で```Enter```キーの入力など求められるかもしれません。
 <br>**Linux Mint** では、Start Linux Mint ... で E を押し、編集。Linux が先頭の行の末尾の splash --をsplash -- maybe-ubiquity にし、Ctrl＋XキーもしくはF10キーを押して起動。すると日本語が選択できる。
