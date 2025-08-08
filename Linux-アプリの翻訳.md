@@ -213,9 +213,9 @@ KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/comm
 
 * **署名**は```.po```ファイルの先頭に```# name <mail@address>, 2025```などと記載。これはライセンス上の方針として定まっているので必須だと思うが。ほかにも翻訳文字列に ```NAME OF TRANSLATORS``` などがあれば自分の名前を記入。[Licensing Policy](https://community.kde.org/Policies/Licensing_Policy)(KDE Community Wiki)
 * **翻訳の解説**があり、多くの場合に適用しているが、サイトからは解説を消した様子。[KDEの翻訳についてメモ 2](https://qiita.com/Lemon73/items/ad93e1ab5bad0cd1b44a) に古い情報だと書いてあるが、実際にアプリを見てみると割とそうなってます。[Re: 対訳表 2023年 5月 17日 (水) 06:17](https://mail.kde.org/pipermail/kde-jp/2023-May/001485.html) 文字列整形に適用しているとのこと。
-* * [ja/README 基本解説](https://websvn.kde.org/trunk/l10n-support/ja/README?revision=1485927&view=markup)
-* * [ja/bad-patterns.txt ガイドライン型](https://websvn.kde.org/trunk/l10n-support/ja/bad-patterns.txt?revision=900731&view=markup)。
-* * [glossary/gloss.html 対訳表・用語集](https://websvn.kde.org/trunk/l10n-support/ja/glossary/gloss.html?view=markup) : downloadのクリックで表示
+  * [ja/README 基本解説](https://websvn.kde.org/trunk/l10n-support/ja/README?revision=1485927&view=markup)
+  * [ja/bad-patterns.txt ガイドライン型](https://websvn.kde.org/trunk/l10n-support/ja/bad-patterns.txt?revision=900731&view=markup)。
+  * [glossary/gloss.html 対訳表・用語集](https://websvn.kde.org/trunk/l10n-support/ja/glossary/gloss.html?view=markup) : downloadのクリックで表示
 
 ## GNOME の日本語翻訳
 
@@ -223,19 +223,19 @@ KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/comm
 
 <!-- 公式 gparted.org は2010年にはあるので古すぎて無意味 -->
 * 翻訳サイトは Damned Lies という名前: ここの[日本語 翻訳チーム](https://l10n.gnome.org/teams/ja/) 
-* * ここから目的のアプリを探すと翻訳率が簡単にわかる。
-* * [GitHUb経由でのログインがバグでできない](https://gitlab.gnome.org/groups/Infrastructure/-/issues?show=eyJpaWQiOiI2NTciLCJmdWxsX3BhdGgiOiJJbmZyYXN0cnVjdHVyZS9kYW1uZWQtbGllcyIsImlkIjoyMjM5Njh9) 。これはGNOME 49に割り当てなので2025年9月15日以降にリリース予定のバグに割り当てられてはいる？
+  * ここから目的のアプリを探すと翻訳率が簡単にわかる。
+  * [GitHUb経由でのログインがバグでできない](https://gitlab.gnome.org/groups/Infrastructure/-/issues?show=eyJpaWQiOiI2NTciLCJmdWxsX3BhdGgiOiJJbmZyYXN0cnVjdHVyZS9kYW1uZWQtbGllcyIsImlkIjoyMjM5Njh9) 。これはGNOME 49に割り当てなので2025年9月15日以降にリリース予定のバグに割り当てられてはいる？
 * [GNOME Github Mirror](https://github.com/GNOME)
-* * ミラーなので基本的にダメと思うのだが、「この組織への貢献は、自動で gitlab.gnome に転送されます」と書いてある。GitHubでの貢献は全部クローズされてて gitlab.gnome が案内されてるだけなのでやはりGitHubではダメっぽい。gitlab.gnome にアカウントを作らないといけないのか？
+  * ミラーなので基本的にダメと思うのだが、「この組織への貢献は、自動で gitlab.gnome に転送されます」と書いてある。GitHubでの貢献は全部クローズされてて gitlab.gnome が案内されてるだけなのでやはりGitHubではダメっぽい。gitlab.gnome にアカウントを作らないといけないのか？
 
 解説文書
 * ["Translation" で GNOME Handbook を検索](https://handbook.gnome.org/search.html?q=Translation&check_keywords=yes&area=default)
-* * コミットの説明には、命令型現在形を使用 Add Japanese translation （ダメ：Added Japanese translation） 
+  * コミットの説明には、命令型現在形を使用 Add Japanese translation （ダメ：Added Japanese translation） 
 * [GNOME 日本語翻訳チーム参加者ガイド](http://www.gnome.gr.jp/l10n/gnomeja-guide/gnomeja-guide.html) (消滅)
 * [GNOME 日本語翻訳チーム参加者ガイド PDF](https://www.ospn.jp/osc2012-oita/PDF/gnomeja-guide.pdf)
-* * [対訳表](https://web.archive.org/web/20241010195704/http://www.gnome.gr.jp/l10n/trans-terms.html)
+  * [対訳表](https://web.archive.org/web/20241010195704/http://www.gnome.gr.jp/l10n/trans-terms.html)
 * [日本のGNOMEコミュニティーのカテゴリー](https://discourse.gnome.org/c/international/japanese/444)
-* * [翻訳作業を始めるにあたり質問です 2025年](https://discourse.gnome.org/t/topic/28752) 
+  * [翻訳作業を始めるにあたり質問です 2025年](https://discourse.gnome.org/t/topic/28752) 
 
 参考文献
 1. [デスクトップ環境の2018-2019年](https://gihyo.jp/admin/serial/01/ubuntu-recipe/0552?page=1) (gihyo.jp、2019)
@@ -247,28 +247,28 @@ Launchpad にアカウントが必要。このサイトの翻訳ツールの使�
 **Ubuntu**
 
 * [Ubuntu Japanese (ja)](https://translations.launchpad.net/ubuntu) (launchpad) 558個のアプリ、35万の文字列
-* * [Ubuntu Japanese Translator](https://wiki.ubuntulinux.jp/Translation) (Ubuntu Japanese Team Wiki) 審査を受けて参加？
-* * [TranslationGuide](https://wiki.ubuntulinux.jp/Develop/TranslationGuide) (Ubuntu Japanese Team Wiki)
-* * [TranslationGuide/Styles](https://wiki.ubuntulinux.jp/Develop/TranslationGuide/Styles) (Ubuntu Japanese Team Wiki)
-* * [Translations](https://wiki.ubuntu.com/Translations) (ubuntu wiki)
-* * [師範……アプリの日本語訳に挑戦してみたいです！（前編）](https://ascii.jp/elem/000/000/545/545101/) / [後編](https://ascii.jp/elem/000/000/549/549962/) (Ascii.jp)
+  * [Ubuntu Japanese Translator](https://wiki.ubuntulinux.jp/Translation) (Ubuntu Japanese Team Wiki) 審査を受けて参加？
+  * [TranslationGuide](https://wiki.ubuntulinux.jp/Develop/TranslationGuide) (Ubuntu Japanese Team Wiki)
+  * [TranslationGuide/Styles](https://wiki.ubuntulinux.jp/Develop/TranslationGuide/Styles) (Ubuntu Japanese Team Wiki)
+  * [Translations](https://wiki.ubuntu.com/Translations) (ubuntu wiki)
+  * [師範……アプリの日本語訳に挑戦してみたいです！（前編）](https://ascii.jp/elem/000/000/545/545101/) / [後編](https://ascii.jp/elem/000/000/549/549962/) (Ascii.jp)
 
 **Linux Mint** Cinnamon の翻訳はほとんど終わっているし、訳がこなれている。
 
 * Cinnamon用 [Linux Mint : Japanese (ja)](https://translations.launchpad.net/linuxmint) (launchpad) 45個のアプリ、1万以上の文字90%以上完了。
-* * [Linux Mint Translation Guide](https://linuxmint-translation-guide.readthedocs.io/en/latest/translate.html)
-* * [Linux Mint の翻訳](https://vegam57.livedoor.blog/archives/5761802.html) (ご年配Linux)
-* * [Linux Mint Japan 日本語フォーラム](http://forums.linuxmint-jp.net/search.php?keywords=%E7%BF%BB%E8%A8%B3&fid%5B0%5D=13)
+  * [Linux Mint Translation Guide](https://linuxmint-translation-guide.readthedocs.io/en/latest/translate.html)
+  * [Linux Mint の翻訳](https://vegam57.livedoor.blog/archives/5761802.html) (ご年配Linux)
+  * [Linux Mint Japan 日本語フォーラム](http://forums.linuxmint-jp.net/search.php?keywords=%E7%BF%BB%E8%A8%B3&fid%5B0%5D=13)
 
 Linux Mint MATEとXfceの翻訳はtransifex上にある。
 * [Xfce](https://explore.transifex.com/xfce/) (transifex)
-* * [Translation](https://docs.xfce.org/contribute/translate/start) (docs.xfce.org)
+  * [Translation](https://docs.xfce.org/contribute/translate/start) (docs.xfce.org)
 * [MATE Desktop](https://explore.transifex.com/mate/) (transifex)
 * [Ubuntu MATE](https://explore.transifex.com/ubuntu-mate/) (transifex) サイト上の文書？
 
 ## Qt開発環境の翻訳
 * [Qt Localization](https://wiki.qt.io/Qt_Localization)
-* * [Qt Contribution Guidelines](https://wiki.qt.io/Qt_Contribution_Guidelines) 提出法はコードと同じとあるが、これが面倒そうだ
+  * [Qt Contribution Guidelines](https://wiki.qt.io/Qt_Contribution_Guidelines) 提出法はコードと同じとあるが、これが面倒そうだ
 * Qt Creator 日本語化プロジェクトは消滅し、[ここにファイルだけアーカイブ](https://ftp.jaist.ac.jp/pub/sourceforge.jp/qt-creator-jp/)されている。
 
 ## アプリの入手や更新用の Flatpak
