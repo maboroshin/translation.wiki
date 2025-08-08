@@ -3,15 +3,15 @@
 ※マークは、ほかの人の更新から間が空いているものを翻訳。★おすすめソフト
 
 ### 2022
-* Clipborad maneger [CopyQ](https://github.com/hluk/CopyQ) （追加翻訳※）Win/Mac/Linux (私が使ってるのはこれじゃなくて[Ditto](https://github.com/maboroshin/Ditto_JP))
 * Screenshot ★[ShairX](https://github.com/ShareX/ShareX) （追加翻訳※、[全体見直し(2022年)](https://github.com/ShareX/ShareX/pull/6638/files)、[追加分の翻訳(2025年2月)](https://github.com/ShareX/ShareX/pull/7805/files)）*Microsoft Store Community Choice Awards 2022*
 * Screenshot [ksnip](https://github.com/ksnip/ksnip) （追加翻訳※）Win/Mac/Linux
+* Clipborad maneger [CopyQ](https://github.com/hluk/CopyQ) （追加翻訳※）Win/Mac/Linux (私が使ってるのはこれじゃなくて[Ditto](https://github.com/maboroshin/Ditto_JP))
 * yt-dlp & doujinshi ★[Hitomi Downloader](https://github.com/KurtBestor/Hitomi-Downloader) （翻訳修正）
 * Dark mode for web ★[DarkReader](https://darkreader.org/) 拡張機能 （[機械翻訳を随時修正](https://github.com/darkreader/darkreader/pull/1717/files) & [ヘルプ翻訳](https://darkreader.org/help/ja/)）
 
 ### 2023
 * JavaScript repository : Greayfork https://greasyfork.org/ （翻訳修正）
-* * UserScript Manager [violentmonkey](https://github.com/violentmonkey/violentmonkey) （残り翻訳、既存訳の修正）/ [Tampemonkeyは元々既存訳があり一部修正](https://github.com/Tampermonkey/tampermonkey-i18n/pull/236)
+  * UserScript Manager [violentmonkey](https://github.com/violentmonkey/violentmonkey) （残り翻訳、既存訳の修正）/ [Tampemonkeyは元々既存訳があり一部修正](https://github.com/Tampermonkey/tampermonkey-i18n/pull/236)
 * Linux App Store : Flathub https://flathub.org/ja （翻訳修正）この2個のオンラインサイトは、全体にわたって修正し用語を統一。
 * PC Fan Speed ★[FanCtrl](https://github.com/lich426/FanCtrl)
 * Password Generator [Password Tech](https://github.com/cthoeing/passwordtech)（全訳）日本語ファイルは別途ダウンロード
@@ -34,14 +34,14 @@ yt-dlp は膨大な動画サイトに対応したダウンロードツールで�
 Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンライン版で、2023年6月にYouTubeが対策開始。それ以降つながりにくく、動くインスタンス（サーバー）を探せばいけるが、かなり使いにくくなった。
 * Invidious （全体の翻訳修正）https://api.invidious.io/
 * Piped （全体の翻訳修正）https://piped.video/ / [インスタンス](https://github.com/TeamPiped/documentation/blob/main/content/docs/public-instances/index.md)
-* * [Piped-Material](https://github.com/mmjee/Piped-Material) （全訳） https://piped-material.১.net/ Piped 経由で取得する
-* * Online YouTube Music frontend [HyperPipe](https://codeberg.org/Hyperpipe/Hyperpipe) （全訳）https://hyperpipe.surge.sh/ Piped 経由で音楽用
-* * Online music streaming for YouTube [holoplay-pwa](https://github.com/stephane-r/holoplay-pwa) （全訳）https://app.holoplay.io/ Invidious 経由で音楽用
+  * [Piped-Material](https://github.com/mmjee/Piped-Material) （全訳） https://piped-material.১.net/ Piped 経由で取得する
+  * Online YouTube Music frontend [HyperPipe](https://codeberg.org/Hyperpipe/Hyperpipe) （全訳）https://hyperpipe.surge.sh/ Piped 経由で音楽用
+  * Online music streaming for YouTube [holoplay-pwa](https://github.com/stephane-r/holoplay-pwa) （全訳）https://app.holoplay.io/ Invidious 経由で音楽用
 
 ##### Mobile
 * YouTube / YT Music client for Android [LibreTube](https://github.com/libre-tube/LibreTube) （修正と残り翻訳）Piped経由・経由なしも可能
 * YouTube for Android [clipious](https://github.com/lamarios/clipious) （全体の翻訳修正）Invidious経由・上記理由でエラー多発傾向。[2025年4月には開発が停滞しているので後継者を探している](https://github.com/lamarios/clipious/issues/682)
-* YouTube client for Apple (広告飛ばし有) [yattee](https://github.com/yattee/yattee) （全訳、iOSで検証。Macはないので未検証、誤訳あれば修正求む）・上記理由でエラー多発傾向
+* YouTube client for Apple (広告飛ばし有) [yattee](https://github.com/yattee/yattee) （全訳、iOSで検証。Macはないので未検証、誤訳あれば修正求む）・Invidious/Pipedなのでエラー多発傾向
 
 「yatteeの使い方」としては、設定の「場所」にインスタンスのAPIを登録。Pipedならここ[Piped Instances](https://github.com/TeamPiped/Piped/wiki/Instances)。または次のマニフェストを追加 https://r.yattee.stream/manifest-invidious-piped.json
 * 使い方の詳細 [Watch YouTube Ad-Free and with SponsorBlock on iOS, iPadOS, tvOS and macOS with Privacy-Friendly App Yattee!](https://www.reddit.com/r/ios/comments/13b9hgs/watch_youtube_adfree_and_with_sponsorblock_on_ios/) (reddit)
@@ -82,15 +82,15 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * YouTube Music client Android ★[OuterTune](https://github.com/OuterTune/OuterTune)（だいぶ調整）InnerTune後継
 * ★[MultiTimer for Android](https://play.google.com/store/apps/details?id=com.persapps.multitimer) / ★[MultiTimer for Apple](https://apps.apple.com/app/multitimer-multiple-timers/id973421278) (全訳) 広告もなく使いやすさ・デザインも秀逸
 * Ram Disk for Windows [AIM Toolkit](https://sourceforge.net/projects/aim-toolkit/) (全訳) [AIMの方は速度が低すぎる](https://github.com/maboroshin/Windows-Install/wiki/Ram%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%81%AE%E4%B8%80%E8%A6%A7)。[
-ImDisk Toolkit](https://sourceforge.net/projects/imdisk-toolkit/) も翻訳したけどこちらは停止しているので反映されるかは不明。[ImDisk Toolkit公式Wiki](https://sourceforge.net/p/imdisk-toolkit/doc/Home/)
+ImDisk Toolkit](https://sourceforge.net/projects/imdisk-toolkit/) も翻訳したけどこちらは停止しているので反映されるかは不明。
 
 ## 翻訳候補
-* YouTube and multi sources client ★**[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、英語だが[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
+* YouTube and multi sources client ★ **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、英語だが[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
 
 ### 多言語化待ち
 * YouTube Music client [Syncara](https://github.com/khaled-0/Syncara)
 * 最近動作しない Online YouTube & Music [Beatbump](https://github.com/snuffyDev/Beatbump) - https://beatbump.io/ インストール不要で、スマホでもいけるし音楽聞くのに一番使ってる推し（だったが2023年半ばから動作しない）。<!--改造中でiOSでは数分の曲間になる。-->issue  [#128](https://github.com/snuffyDev/Beatbump/issues/128) に多言語化の質問あり、返答なし。
-* * [giwty/Beatbump](https://github.com/giwty/Beatbump) : [2024年末に別の人がバグ修正した](https://github.com/snuffyDev/Beatbump/issues/233#issuecomment-2425556110)が自分でサーバーを作ってという感じ
+  * [giwty/Beatbump](https://github.com/giwty/Beatbump) : [2024年末に別の人がバグ修正した](https://github.com/snuffyDev/Beatbump/issues/233#issuecomment-2425556110)が自分でサーバーを作ってという感じ
 * YouTube client [NewFlow](https://github.com/malisipi/NewFlow) - いい感じだが、開発初期状態のまま開発中止か。
 * Online reddit [troddit](https://github.com/burhan-syed/troddit) - https://www.troddit.com/
 <!--* 消滅 ~~Online YouTube https://tunezeal.com/ 日本語で検索すると結果が変なことも~~-->
