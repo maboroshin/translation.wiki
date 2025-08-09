@@ -1,4 +1,6 @@
-## 最近の翻訳履歴
+## 2022年以降の日本語化の履歴
+
+様々なアプリを**日本語翻訳**しています。
 
 ※マークは、ほかの人の更新から間が空いているものを翻訳。★おすすめソフト
 
@@ -81,8 +83,8 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * YouTube client Android [SkyTube](https://github.com/SkyTubeTeam/SkyTube)（だいぶ調整）古いアプリの翻訳を見直し（2025年8月以降の更新で適用かと）
 * YouTube Music client Android ★[OuterTune](https://github.com/OuterTune/OuterTune)（だいぶ調整）InnerTune後継
 * ★[MultiTimer for Android](https://play.google.com/store/apps/details?id=com.persapps.multitimer) / ★[MultiTimer for Apple](https://apps.apple.com/app/multitimer-multiple-timers/id973421278) (全訳) 広告もなく使いやすさ・デザインも秀逸
-* Ram Disk for Windows [AIM Toolkit](https://sourceforge.net/projects/aim-toolkit/) (全訳) [AIMの方は速度が低すぎる](https://github.com/maboroshin/Windows-Install/wiki/Ram%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%81%AE%E4%B8%80%E8%A6%A7)。[
-ImDisk Toolkit](https://sourceforge.net/projects/imdisk-toolkit/) も翻訳したけどこちらは停止しているので反映されるかは不明。
+* Ram Disk for Windows [AIM Toolkit](https://sourceforge.net/projects/aim-toolkit/) (全訳) / [
+ImDisk Toolkit](https://sourceforge.net/projects/imdisk-toolkit/) も翻訳したけど開発停止しているので反映されるかは不明。[AIMの方は速度が低すぎる](https://github.com/maboroshin/Windows-Install/wiki/Ram%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%81%AE%E4%B8%80%E8%A6%A7)。（ここにImDisk Toolkitの手動の日本語化方法も記載）
 
 ## 翻訳候補
 * YouTube and multi sources client ★ **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、英語だが[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
