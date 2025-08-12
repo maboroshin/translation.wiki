@@ -406,7 +406,7 @@ flatpak install flathub org.kde.audiotube
 flatpak run org.kde.audiotube
 ```
 
-* [Monophony](https://gitlab.com/zehkira/monophony) : YouTube Music: : [Poedit](https://flathub.org/apps/net.poedit.Poedit) : ほかのアプリをインストール後だと容量不足になる場合は再起動直後にインストールする。: 2025年、音楽データを読み込まない？
+* [Monophony](https://gitlab.com/zehkira/monophony) : YouTube Music: [Poedit](https://flathub.org/apps/net.poedit.Poedit) : ほかのアプリをインストール後だと容量不足になる場合は再起動直後にインストールする。: 2025年、音楽データを読み込まない？
 
 ```
 flatpak install flathub io.gitlab.zehkira.Monophony
@@ -418,7 +418,7 @@ flatpak run io.gitlab.zehkira.Monophony
 
 * [SpMp](https://flathub.org/ja/apps/dev.toastbits.spmp) YouTube Music : 開発停滞
 
-* [Muzika](https://github.com/vixalien/muzika) : YouTube Music: Flathubではない。一度も起動に成功したことはない。
+* [Muzika](https://github.com/vixalien/muzika) : YouTube Music: 開発中止：ライブ起動では、一度も起動に成功したことはない。
 
 ログインしたGitHubのCI buildからダウンロードし（x86_64）、ホームに解凍する。ファイル名に nightly. が付与されていれば、この部分を除去する。（または下記2番目のコマンドでインストール）しかし起動失敗（2023年11月、Ubuntu/Kubuntu） 
 
