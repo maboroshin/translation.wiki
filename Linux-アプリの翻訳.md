@@ -11,7 +11,7 @@ Linux 用のアプリをインストールしたり、最新状態にアップ�
 インストールせずライブ環境で起動するための準備です。流行りのLinuxの種類（ディストリビューション）を選びましょう。
 
 * [Linux Mint](https://linuxmint.com/) は、UbuntuのLTSを元にして半年ごとに更新なので、Ubuntuのほうが内容が新しいことになる。2025年にはVentoyから起動できるようになってたのでオススメ。種類は Cinnamon（Windows似）や、メモリ使用が少ないMATEとXfceがあります。
-* [Ubuntu Japanese](https://www.ubuntulinux.jp/) 毎4月と10月以降に更新（LTSは2年ごと）。これをベースの下記Kubuntuもそうです。少し遅れて出る日本語版リミックスがよかったが、[24年4月版から24.04日本語リミックスが出なくなった](https://www.ubuntulinux.jp/News/ubuntu2404-ja-remix)。ただし、コマンドを実行することで日本語パッケージを適用できる様子。23.10日本語版はサポート期間が切れてるからか、下記Flatpakのインストールでダウンロードできなくなってるのでダメ。ライブ起動に適したのは上記のMintになってくる。
+* [Ubuntu Japanese](https://www.ubuntulinux.jp/) 毎4月と10月以降に更新（LTSは2年ごと）。これをベースの下記Kubuntuもそう。少し遅れて出る日本語版リミックスがよかったが、[24年4月版から日本語リミックス24.04が出なくなった](https://www.ubuntulinux.jp/News/ubuntu2404-ja-remix)。なのでライブ起動でも簡単なのは上記のMintになった。ただし、コマンドを実行することで日本語パッケージを適用できる様子。23.10日本語版はサポート期間が切れてるからか、下記Flatpakのインストールでダウンロードできなくなってるのでダメ。
 * [Kubuntu](https://kubuntu.org/) よりWindows感があります。KDE Plasmaのデスクトップ。上記のUbuntuの同じ問題がある。ライブでの起動直後では日本語入力ができない。
 
 上記サイトからISOをダウンロードします。より速いサーバーがあるので色んなところからダウンロードし、遅いのをキャンセルします。
@@ -51,10 +51,10 @@ stackoverflow の [2024 Developer Survey](https://survey.stackoverflow.co/2024/t
 ## ISOの書き込みや仮想マウント
 次に、ISOを起動できるように書き込みます。
 * [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。オプションの設定方法は下記参照。Ventoyのドライブをマウントし、外付けディスクとして使うには以下を設定、または下記の定義ファイル。F5 -> Temporary Control Settings (制御用の設定) -> Mount Ventoy partition after boot Linux (Linux起動後にVentoyパーティションをマウント) ネットワーク越しにISOを読み込む iVentoy もある（使ったことない）。
-<br>（2024年にVentoyを改訳したけど停滞してるので、いつか「説明」が「ヘルプ」、「道具」が「ツール」に変わったら）
+<br>（2024年にVentoyを改訳したけど取り入れが停滞してるので、いつか「説明」が「ヘルプ」、「道具」が「ツール」に変わったら私の翻訳）
 * IODD: ISOを選択するだけでマウントできるUSBの外付けディスクドライブ。Ventoyより前から存在しているのでこれも使っています。USBメモリより高額です。パスワードのボタンを押さないと読み込めないようにできるので、セキュリティは安全になり、同時に読み込みにはひと手間がかかります。最初はISOをマウントしてからPCを再起動しないといけない。何もしなくてもISOマウントと外付けディスクが同時利用可能。Ventoyと違いCD/DVDドライブをエミュレートしているためか、VENTOYから起動できないMacrium Reflectが起動可能。
 * [Rufus](https://rufus.ie/ja/) は、USBドライブからISOを起動できるようにする。ひとつのUSBメモリに1個のISOしか入らないため、今ではVentoyのほうが楽です。
-* DVDにISOを焼いてから読み込む。最近のUbuntuでは読み込み時間がかかりすぎて、ライブ起動自体ができないかも。DVD8倍速で11MB/秒しか出ないので。一方で、上記の3種の仮想ドライブからは起動できない、CD/DVDからしか起動できない、ファームウェア更新用の古いISOもありました。
+* DVDにISOを焼いてから読み込む。最近のUbuntuでは読み込み時間がかかりすぎて、ライブ起動を諦めた。DVD8倍速で11MB/秒しか速度が出ないので笑。一方で、上記の3種の仮想ドライブからは起動できない、CD/DVDからしか起動できない、ファームウェア更新用の古いISOもありました。
 
 ディスクのファイルシステム: 初期ではFAT32になっていることも多いけど、8GB以上のディスクならそれ以外にしておくといいです。上記Linuxは大丈夫だけど、Windowsのインストール用ISOを使う場合、1ファイルで5GB以上になるので。
 * FAT32: 1ファイル4GBまでという上限がある。2024年のUBUNTU/KUBUNTUではこれを超えてしまうのでダメ。
@@ -127,19 +127,28 @@ USB3.0・SATA3時代: SATA3の最大の理論値600Mb/秒(6.0Gbps)。USB3.0は�
 - セキュリティエラー的な表示: BIOS/UEFIの設定でセキュアブート (Secure boot) をオフにして再起動。
 - Secure Boot Disabled と表示され固まる: BIOS/UEFIの設定で Operation System Select で Linux にすると起動する、Windows 10の設定では起動しない（これはLIVA Z2でBIOSを2021年のものに更新すると発生）
 - No bootfile found for UEFI!（UEFI用のブートファイルが見つかりません）: BIOS/UEFI の設定から Legacy モードで起動可能にします。するとここの起動メニューにレガシーモード用の選択肢が増えます。
-3. 次に ```Try Ubuntu``` / ```Install Ubuntu``` などを選択する画面になるので Try... を選択。Kubuntu では、```Try or Install Kubuntu``` です。```Try or Install``` を選ぶと、起動画面にて Try でライブ起動するか、インストールするかを選ぶことになります。ライブ起動と決まっていて、Ubuntuなら ```Try Ubuntu``` を選ぶと早いです。選択すると読み込みが始まり、途中で```Enter```キーの入力など求められるかもしれません。
+3. ```Try or Install Ubuntu``` の表記ならこれを選択。```Try Ubuntu``` と ```Install Ubuntu``` という従来の選択画面なら Try の方を選択でライブ起動です。放置すると自動選択されます。選択後に読み込みが始まり、古いバージョンでは、途中で```Enter```キーの入力など求められるかもしれません。
 <br>**Linux Mint** では、Start Linux Mint ... で E を押し、編集。Linux が先頭の行の末尾の splash --をsplash -- maybe-ubiquity にし、Ctrl＋XキーもしくはF10キーを押して起動。すると日本語が選択できる。
-4. ようこそ (Welcome) が開きます。OS感のあるグラフィックの画面です。まだ英語表記で、選択ボックスが「English」となっていれば、一番下の「日本語」を選択します（```End```キーで一番下に移動すると早い）。「Ubuntuを試す / Kubuntuを試す」を選ぶと起動します。
+4. ようこそ (Welcome) 画面が開きます。OS感のあるグラフィックの画面です。まだ英語表記で、選択ボックスが「English」となっていれば、一番下の「日本語」を選択します（```End```キーで一番下に移動すると早い）。英語キーボードなら配列は 英語 (US)。「Ubuntuを試す / Kubuntuを試す」を選ぶと起動します。
 
 ### OSを設定
-画面が明るいなら調整します。ノートパソコンではFnキーとの組み合わせで調整できます。Kubuntuではタスクバー右下の下マークから「バッテリと輝度」です。夜なら、Ubuntuではタスクバーの電源ボタンを押してダークモードにします。Linux Mintでは、スタート > 設定 > テーマ > ダーク。
+* 画面が明るいなら調整します。ノートパソコンではFnキーとの組み合わせで調整できます。Kubuntuではタスクバー右下の下マークから「バッテリと輝度」です。
+  * 夜なら、Linux Mintでは、スタート > 設定 > テーマ > ダーク。
+  * Ubuntuではタスクバーの電源ボタンを押してダークモードにします。
+* Kubuntuではサスペンドオフに。ロック画面に10-15分で移行するので変更します。左下の「スタートメニュー」→「KDEシステム設定」→左サイドの「電源管理」→「セッションをサスペンド」をオフにする。ACアダプタ、バッテリーなどそれぞれの条件もあります。夜なら、「グローバルテーマ」「Breeze Dark」「適用」でFireFoxもダークモードになる。
 
-* 有線でネットに接続されていなければ、WiFiをつなぎましょう。タスクバーの音量マークのあたりをクリック。目的のWiFiが見つかったら、パスワードを入力して接続を押すとつながるかと。一般的ではないとか古いパソコンでは、WiFiデバイスを認識させる難しい手順が必要かもしれません。対応ドライバーが増えていないか、とりあえず最新のOSを使ってみるといいかも。
-* FireFoxでネットを見てみます。ネットにつながっていれば準備完了です。ページ翻訳用の拡張機能 [TWP addon](https://addons.mozilla.org/ja/firefox/addon/traduzir-paginas-web/) は入れておきたい。広告を消すのは [uBlock Origin](https://ublockorigin.com/jp)、夜にダークモードのサイトにするには[Dark Reader](https://darkreader.org/) （Dark Reader は私が翻訳）
+* 有線でのネット接続がなければ、WiFiをつなぎましょう。タスクバーの音量マークのあたりにある。パスワードを入力して接続 (Connect) を押すとつながるかと。一般的ではないとか古いパソコンでは、WiFiデバイスを認識させる難しい手順が必要かもしれません。対応ドライバーが増えていないか、とりあえず最新のOSを使ってみるといいかも。
+   * FireFoxでネットを見てみます。アドレスに x.gd/linuxx でこのページを表示。つながれば準備完了です。
+   * 拡張機能: ページ翻訳用 [TWP addon](https://addons.mozilla.org/ja/firefox/addon/traduzir-paginas-web/) 。広告を消す [uBlock Origin](https://ublockorigin.com/jp)、夜にダークモードのサイトにする [Dark Reader](https://darkreader.org/) （Dark Reader は私が翻訳）
+   * お気に入り登録 [DeepL](https://www.deepl.com/ja/translator) / [Perplexity](https://perplexity.ai)
 
-Kubuntuでは、ロック画面に10-15分で移行するので変更します。左下の「スタートメニュー」→「KDEシステム設定」→左サイドの「電源管理」→「セッションをサスペンド」をオフにする。ACアダプタ、バッテリーなどそれぞれの条件もあります。夜なら、「グローバルテーマ」「Breeze Dark」「適用」でFireFoxもダークモードになる。
+Ubuntu 左下メニューから、Seetings（設定）、Text Editer（テキストエディター）、Terminal （端末）を右クリックし、Pin to Doc (ドックにピン留め)。端末を開き日本時間に
 
-自分の環境ですが、WiFiカードのAX210を認識するには、Ubuntu 23.10やMint (2025年) のでも、電源を入れた初回時のみ可能です。Linuxの再起動を選ぶとWiFiカードを認識しないので、いったん電源を落とす必要がある。
+```
+sudo timedatectl set-timezone Asia/Tokyo
+```
+
+自分の環境ですが、ミニPCのLIVA Z2上で、交換したWiFiカードのAX200NGW/AX210NGWを認識するには、電源を入れた初回時のみ可能です。再起動を選ぶと、WiFiカードを認識しないので、いったん電源を落とす必要がある。
 <!--端末で以下を実行：再起動が必要なのでできないかも
 ```
 sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.bak
@@ -148,24 +157,38 @@ sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi
 
 #### 日本語入力
 
-**Linux Mint** では
-1. スタート -> 設定 (オンオフスイッチのアイコン) -> 入力方式 -> 日本語 -> インストール -> 入力方式フレームワーク -> Fcitx
-2. スタート -> ログオフ (シャットダウンの上) -> ログアウト -> ログイン
-<!--
-レイアウトは
-設定 -> キーボード -> レイアウト -> Japanese (Dvorak) など不要なのを消す
-+ で English (US) を追加 Add
-入力メソッド -> + で キーボード - English (US) をOK-->
+**Linux Mint** では （前述のように日本語でログインし）
+1. スタート -> システムの設定 (オンオフスイッチのアイコン) -> 入力方式 -> 日本語 -> インストール -> 入力方式フレームワーク -> Fcitx
+2. スタート -> ログアウト (シャットダウンの上) -> ログアウト -> ログイン
+3. 英語配列キーボードのみ: システムの設定 -> キーボード -> レイアウト -> + で English (US) を追加 (Add)
+* タスクバーキーボード右クリック -> 設定 -> 入力メソッド -> + で キーボード - English (US) を OKし、一番上に移動
+* ついでに、「日付と時刻」もAsia/TokyoかSeoulに
+
+入力メソッドの切り替え: Ctrl + Space
 
 **Ubuntu** では
-Super + Space（HHKBなら ◇ + Space） で入力切り替え。ショートカットが Super + Space で Switch to next input source。
 
-‐ 日本語Ubuntu : タスクバーの ja の表示をクリックし、日本語 (Mozc)を選んでから、入力モードのひらがなを選ぶ。
-‐ 英語版Ubuntu : 
-1. タスクバー右上の電源をクリック ‐> 設定（歯車）
-2. Settings -> Keyboard から Add Input Source で Japanese -> Japanese (Mozc) ‐> Add。
+日本語設定済み、または Ubuntu 日本語 Remix:
 
-日本語表示に変えるには、System -> Region & Language -> Manage Installed Languages で設定し、再起動が必要になる
+* タスクバーの ja の表示をクリックし、日本語 (Mozc)を選んでから、入力モードのひらがなを選ぶ。この入力ソースをショートカットキーで切り替えて、Mozcのひらがな入力と、ほかの入力ソースの直接入力とで切り替える。そうでなければ、都度マウスを使って切り替える。
+  * ショートカットキー Super + Space（HHKBなら ◇ + Space）で入力切り替え（Switch to next input source）
+  * しかし、英語配列では下記の手順で Ctrl + 0 に変えた。（Mozcの状態では Super + Space が効かないので）
+
+通常の英語表示の Ubuntu (以下 25.04 での項目名)
+
+0. 先に、次項から日本語表示にしよう
+1. タスクバー右上の電源をクリック ‐> 設定:Settings（歯車）/ または左下メニューから設定
+2. 設定 -> キーボード から Add Input Source で 日本語 -> 日本語 (Mozc) ‐> 追加
+* 英語表示なら Settings -> Keyboard から Add Input Source で「・・・」（の縦型）-> Japanese -> Japanese (Mozc あ) ‐> Add
+  * 使用説明は前項。注: 「Mozc あ」は設定ができないので、設定したいなら先に日本語表示にしよう
+3. 英語配列キーボードなら: ショートカットの表示と設定 -> タイピング -> 次の入力ソース -> Ctrl + 0 に変更
+
+日本語表示に変更
+1. Settings -> System -> Region & Language -> Manage Installed Languages を選択
+2. 表示される The language support is not installed completely -> Remind Me Later
+3. Install / Remove Languages -> Japanese (どれか選択状態で J 入力) -> Apply -> Authenticate  (1分ほどインストール)
+4. Region & Language ウィンドウに戻り、Language -> 日本語 -> Select -> Log Out（上部に出る） -> Live session userで、再ログイン -> 英語配列なら、ようこそ画面で再び、英語配列を選択。
+* 注: ログアウトするごとにキーボード Mozc の再設定が必要
 
 <!--入力モード切替キーがなくなる Ubuntu で英字配列HHKBを対応させる :
 ```
@@ -185,11 +208,14 @@ Kubuntu での日本語入力の設定 :
 ```
 sudo apt install fcitx5-mozc
 ```
-2. タスクバー「KDEシステム設定」「地域の設定」「入力メソッド」/ 24.10では右下タスクバーの入力方式の右クリックで「インプットメソッドを設定」
-3. 「fcitx の更新が見つかりました。」「更新」
-4. 「入力メソッドの追加」Mozc「追加」「適用」
-5. Mozc を選択し「グローバルオプションを設定」
-6. 「入力メソッドの切り替え」「`キー」を押す（これは私用の設定）「適用」（これで日本語入力を呼び出すキーを設定した）
+2. 25.04では、スタートメニュー「KDEシステム設定」キーボード -> 仮想キーボード -> Fcitx5 -> 適用（英語配列も認識済み）
+* ついでに「日付と時刻」タイムゾーン で Asia 東京も選択する
+* 25.04と24.10では、右下タスクバーの入力方式の右クリックで「インプットメソッドを設定」
+* それ以前では、スタートメニュー「KDEシステム設定」 -> 地域の設定 -> 入力メソッド
+  * 「fcitx の更新が見つかりました。」「更新」
+  * 「入力メソッドの追加」Mozc -> 追加 -> 適用
+3. Mozc を選択し「グローバルオプションを設定」
+4. 「入力メソッドの切り替え」「`キー」を押す（これは私用の設定）「適用」（これで日本語入力を切替キーを設定した）
 
 ### Kubuntu のロック画面解除
 
@@ -225,7 +251,7 @@ KDEアプリの[翻訳について（KDEユーザ会）](https://jp.kde.org/comm
 <!-- 公式 gparted.org は2010年にはあるので古すぎて無意味 -->
 * 翻訳サイトは Damned Lies という名前: ここの[日本語 翻訳チーム](https://l10n.gnome.org/teams/ja/) 
   * ここから目的のアプリを探すと翻訳率が簡単にわかる。
-  * [GitHUb経由でのログインがバグでできない](https://gitlab.gnome.org/groups/Infrastructure/-/issues?show=eyJpaWQiOiI2NTciLCJmdWxsX3BhdGgiOiJJbmZyYXN0cnVjdHVyZS9kYW1uZWQtbGllcyIsImlkIjoyMjM5Njh9) 。これはGNOME 49に割り当てなので2025年9月15日以降にリリース予定のバグに割り当てられてはいる？
+  * [GitHub経由でのログインがバグでできない](https://gitlab.gnome.org/groups/Infrastructure/-/issues?show=eyJpaWQiOiI2NTciLCJmdWxsX3BhdGgiOiJJbmZyYXN0cnVjdHVyZS9kYW1uZWQtbGllcyIsImlkIjoyMjM5Njh9) 。これはGNOME 49に割り当てなので2025年9月15日以降にリリース予定のバグに割り当てられてはいる？
 * [GNOME Github Mirror](https://github.com/GNOME)
   * ミラーなので基本的にダメと思うのだが、「この組織への貢献は、自動で gitlab.gnome に転送されます」と書いてある。GitHubでの貢献は全部クローズされてて gitlab.gnome が案内されてるだけなのでやはりGitHubではダメっぽい。gitlab.gnome にアカウントを作らないといけないのか？
 
@@ -310,7 +336,7 @@ sudo apt install gnome-software-plugin-flatpak
 sudo apt install plasma-discover-backend-flatpak
 ```
 
-5.
+5. Kubuntu 25.04ではパスワードが求められたが空欄でOK
 ```
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 ```
@@ -364,35 +390,8 @@ flatpak run org.kde.plasmatube
 ```
 
 
-* [Pipe viewer](https://github.com/trizen/pipe-viewer) YouTube 閲覧アプリ: 翻訳未対応 : 2025年インストール法不明<!--: FlathubでなくMakedeb使用。要Git。
-
-1. Ubuntu:
-```
-bash -ci "$(wget -qO - 'https://shlink.makedeb.org/ja/install')"
-```
-
-```
-sudo apt-get install git
-```
-
-1. Kubuntu: [APTリポジトリ使用](https://docs.makedeb.org/installing/apt-repository/)
-```
-wget -qO - 'https://proget.makedeb.org/debian-feeds/makedeb.pub' | gpg --dearmor | sudo tee /usr/share/keyrings/makedeb-archive-keyring.gpg 1> /dev/null
-echo 'deb [signed-by=/usr/share/keyrings/makedeb-archive-keyring.gpg arch=all] https://proget.makedeb.org/ makedeb main' | sudo tee /etc/apt/sources.list.d/makedeb.list
-sudo apt update
-```
-
-```
-sudo apt install makedeb
-```
-
-2.
-```
-git clone 'https://mpr.makedeb.org/pipe-viewer-git'
-cd pipe-viewer-git/
-makedeb -si
-```
-
+* [Pipe viewer](https://github.com/trizen/pipe-viewer) YouTube 閲覧アプリ: 翻訳未対応 : 2025年インストール方法不明
+<!--
 終わったらスタートメニューに GTK+ Pipe Viewer として追加されている。
 -->
 
@@ -406,8 +405,15 @@ flatpak install flathub org.kde.audiotube
 flatpak run org.kde.audiotube
 ```
 
-* [Monophony](https://gitlab.com/zehkira/monophony) : YouTube Music: [Poedit](https://flathub.org/apps/net.poedit.Poedit) : ほかのアプリをインストール後だと容量不足になる場合は再起動直後にインストールする。: 2025年、音楽データを読み込まない？
+* [Monophony](https://gitlab.com/zehkira/monophony) : YouTube Music: [Poedit](https://flathub.org/apps/net.poedit.Poedit) : ほかのアプリをインストール後だと容量不足になる場合は再起動直後にインストールする。再生まで少し時間がかかる。
 
+上記 Install から flatpakref ファイルをダウンロードし、下記実行後に、スタートメニューから実行。下記は、Linux Mintでのパス
+
+```
+flatpak install /home/mint/Downloads/monophony.flatpakref
+```
+
+下記の方法は古いバージョン2.14.0がインストールされる。（これも時間かかるが聴ける）
 ```
 flatpak install flathub io.gitlab.zehkira.Monophony
 ```
