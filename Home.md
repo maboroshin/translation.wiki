@@ -6,7 +6,7 @@
 
 ### 2022
 * Screenshot ★[ShairX](https://github.com/ShareX/ShareX) （追加翻訳※、[全体見直し(2022年)](https://github.com/ShareX/ShareX/pull/6638/files)、[追加分の翻訳(2025年2月)](https://github.com/ShareX/ShareX/pull/7805/files)）*Microsoft Store Community Choice Awards 2022*
-* Screenshot [ksnip](https://github.com/ksnip/ksnip) （追加翻訳※）Win/Mac/Linux
+* Screenshot [ksnip](https://github.com/ksnip/ksnip) （[追加翻訳](https://github.com/ksnip/ksnip/commit/2d2764cd9f3ded4bd11c524a8844949a17f8cabe)※）Win/Mac/Linux
 * Clipborad maneger [CopyQ](https://github.com/hluk/CopyQ) （追加翻訳※）Win/Mac/Linux (私が使ってるのはこれじゃなくて[Ditto](https://github.com/maboroshin/Ditto_JP))
 * yt-dlp & doujinshi ★[Hitomi Downloader](https://github.com/KurtBestor/Hitomi-Downloader) （翻訳修正）
 * Dark mode for web ★[DarkReader](https://darkreader.org/) 拡張機能 （[機械翻訳を随時修正](https://github.com/darkreader/darkreader/pull/1717/files) & [ヘルプ翻訳](https://darkreader.org/help/ja/)）
@@ -85,6 +85,7 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * ★[MultiTimer for Android](https://play.google.com/store/apps/details?id=com.persapps.multitimer) / ★[MultiTimer for Apple](https://apps.apple.com/app/multitimer-multiple-timers/id973421278) (全訳) 広告もなく使いやすさ・デザインも秀逸
 * Ram Disk for Windows [AIM Toolkit](https://sourceforge.net/projects/aim-toolkit/) (全訳) / [
 ImDisk Toolkit](https://sourceforge.net/projects/imdisk-toolkit/) も翻訳したけど開発停止しているので反映されるかは不明。[AIMの方は速度が低すぎる](https://github.com/maboroshin/Windows-Install/wiki/Ram%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%81%AE%E4%B8%80%E8%A6%A7)。（ここにImDisk Toolkitの手動の日本語化方法も記載）
+* Ram Disk for Mac [imothee/tmpdisk](https://github.com/imothee/tmpdisk) 見つけたのでMacのもやっといたけど、アプリなしでも簡単に作れるみたい。
 
 ## 翻訳候補
 * YouTube and multi sources client ★ **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、英語だが[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
