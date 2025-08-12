@@ -165,7 +165,7 @@ Super + Space（HHKBなら ◇ + Space） で入力切り替え。ショート�
 1. タスクバー右上の電源をクリック ‐> 設定（歯車）
 2. Settings -> Keyboard から Add Input Source で Japanese -> Japanese (Mozc) ‐> Add。
 
-日本語表示に帰るには、System -> Region & Language -> Manage Installed Languages で設定し、再起動が必要になる
+日本語表示に変えるには、System -> Region & Language -> Manage Installed Languages で設定し、再起動が必要になる
 
 <!--入力モード切替キーがなくなる Ubuntu で英字配列HHKBを対応させる :
 ```
