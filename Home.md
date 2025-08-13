@@ -85,7 +85,8 @@ Online YouTube Frontend: 広告を飛ばす YouTube ビューアーのオンラ�
 * ★[MultiTimer for Android](https://play.google.com/store/apps/details?id=com.persapps.multitimer) / ★[MultiTimer for Apple](https://apps.apple.com/app/multitimer-multiple-timers/id973421278) (全訳) 広告もなく使いやすさ・デザインも秀逸
 * Ram Disk for Windows [AIM Toolkit](https://sourceforge.net/projects/aim-toolkit/) (全訳) / [
 ImDisk Toolkit](https://sourceforge.net/projects/imdisk-toolkit/) も翻訳したけど開発停止しているので反映されるかは不明。[AIMの方は速度が低すぎる](https://github.com/maboroshin/Windows-Install/wiki/Ram%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%81%AE%E4%B8%80%E8%A6%A7)。（ここにImDisk Toolkitの手動の日本語化方法も記載）
-* Ram Disk for Mac [imothee/tmpdisk](https://github.com/imothee/tmpdisk) 見つけたのでMacのもやっといたけど、アプリなしでも簡単に作れるみたい。
+* Ram Disk for Mac [imothee/tmpdisk](https://github.com/imothee/tmpdisk) （全訳）見つけたのでMacのもやっといたけど、アプリなしでも簡単に作れるみたい。
+* Windows [Shell](https://github.com/moudey/Shell)（全訳）右クリックメニュー強化
 
 ## 翻訳候補
 * YouTube and multi sources client ★ **[grayjay-android](https://github.com/futo-org/grayjay-android)** - 開発者によりほぼ翻訳済み。YouTubeを見るアプリとしてAndroid版で登場し、英語だが[Windows/Linux/MacOS](https://grayjay.app/desktop/)版も登場し期待大。特にWindows用アプリは少ないので
