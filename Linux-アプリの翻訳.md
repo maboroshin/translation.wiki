@@ -50,7 +50,7 @@ stackoverflow の [2024 Developer Survey](https://survey.stackoverflow.co/2024/t
 
 ## ISOの書き込みや仮想マウント
 次に、ISOを起動できるように書き込みます。
-* [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。オプションの設定方法は下記参照。Ventoyのドライブをマウントし、外付けディスクとして使うには以下を設定、または下記の定義ファイル。F5 -> Temporary Control Settings (制御用の設定) -> Mount Ventoy partition after boot Linux (Linux起動後にVentoyパーティションをマウント) ネットワーク越しにISOを読み込む iVentoy もある（使ったことない）。
+* [Ventoy](https://github.com/ventoy/Ventoy) は、USBメモリに入れた複数のISOから選んでマウントできます。今では Ventoy が楽です。ISOファイルをコピーするだけです。2020年に登場。オプションの設定方法は下記参照。Ventoyのドライブをマウントし、外付けディスクとして使うには以下を設定、または下記の定義ファイル。F5 -> Temporary Control Settings (制御用の設定) -> Mount Ventoy partition after boot Linux (Linux起動後にVentoyパーティションをマウント) ネットワーク越しにISOを読み込む iVentoy もある（使ったことないけど、WindowsかLinuxでiVentoyを起動し、受け側PCではBIOS/UEFIでPXEを有効にする）。
 <br>（2024年にVentoyを改訳したけど取り入れが停滞してるので、いつか「説明」が「ヘルプ」、「道具」が「ツール」に変わったら私の翻訳）
 * IODD: ISOを選択するだけでマウントできるUSBの外付けディスクドライブ。Ventoyより前から存在しているのでこれも使っています。USBメモリより高額です。パスワードのボタンを押さないと読み込めないようにできるので、セキュリティは安全になり、同時に読み込みにはひと手間がかかります。最初はISOをマウントしてからPCを再起動しないといけない。何もしなくてもISOマウントと外付けディスクが同時利用可能。Ventoyと違いCD/DVDドライブをエミュレートしているためか、VENTOYから起動できないMacrium Reflectが起動可能。
 * [Rufus](https://rufus.ie/ja/) は、USBドライブからISOを起動できるようにする。ひとつのUSBメモリに1個のISOしか入らないため、今ではVentoyのほうが楽です。
