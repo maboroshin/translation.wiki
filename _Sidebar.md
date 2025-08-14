@@ -1,1 +1,0 @@
-* [Windows-Install](../Windows-Install/wiki)
