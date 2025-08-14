@@ -1,1 +1,1 @@
-[Windows-Install](../Windows-Install/wiki)
+**日本語化** / [Windows-Install](../../../Windows-Install/wiki)
