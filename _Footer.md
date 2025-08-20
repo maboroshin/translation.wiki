@@ -1,1 +1,1 @@
-**日本語化** / [Windows-Install](../../../Windows-Install/wiki) / [玄覚.in tool](https://genkaku.in/tool/)
+**日本語化** / [Windows-Install](../../Windows-Install/wiki) / [玄覚.in tool](https://genkaku.in/tool/)
