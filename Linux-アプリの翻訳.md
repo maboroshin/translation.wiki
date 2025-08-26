@@ -157,14 +157,24 @@ sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi
 
 #### 日本語入力
 
-**Linux Mint** では （前述のように日本語でログインし）
-1. スタート -> システムの設定 (オンオフスイッチのアイコン) -> 入力方式 -> 日本語 -> インストール -> 入力方式フレームワーク -> Fcitx
+**Linux Mint** では （前述のように日本語でログインし） (以下 22.01 での項目名)
+0. または、先に、次項から日本語表示にしよう
+1. スタート -> システムの設定 (オンオフスイッチのアイコン) -> 入力方式 -> 日本語 -> インストール (エラーは閉じる) -> 入力方式フレームワーク (タイトルバー) -> Fcitx
 2. スタート -> ログアウト (シャットダウンの上) -> ログアウト -> ログイン
-3. 英語配列キーボードのみ: システムの設定 -> キーボード -> レイアウト -> + で English (US) を追加 (Add)
-* タスクバーキーボード右クリック -> 設定 -> 入力メソッド -> + で キーボード - English (US) を OKし、一番上に移動
+3. 英語配列キーボードのみ: システムの設定 -> キーボード -> レイアウト -> + で English (US) を追加 (Add) (既に英語なら不要)
+<br>タスクバー キーボード右クリック -> 設定 -> 入力メソッド -> + で キーボード - English (US) を OKし、一番上に移動
 * ついでに、「日付と時刻」もAsia/TokyoかSeoulに
 
 入力メソッドの切り替え: Ctrl + Space
+
+日本語表示に変更
+1. スタートボタン -> System Settings -> Languages (青いアイコン) -> C.UTF-8 -> Japanese
+2. Install / Remove Languages -> Add -> Japanese (J 入力で簡単に出る) -> Install
+3. 前のウィンドウに戻るので Japanese (どれか選択状態で J 入力) -> Install Language Packs
+4. エラーが出るので、Close -> Continue  (要ネット接続: 1分ほどインストール : 未接続なら1に戻る)
+<br>Japanese が Fully Installed なら成功してる -> Close
+5. Language Settings ウィンドウに戻り、Language ->  C.UTF-8 -> Japanese 
+6. スタートボタン -> Logout -> Log Out -> Log In
 
 **Ubuntu** では
 
