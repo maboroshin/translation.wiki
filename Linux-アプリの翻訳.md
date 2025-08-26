@@ -159,15 +159,16 @@ sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi
 
 **Linux Mint** では （前述のように日本語でログインし） (以下 22.01 での項目名)
 0. または、先に、次項から日本語表示にしよう
-1. スタート -> システムの設定 (オンオフスイッチのアイコン) -> 入力方式 -> 日本語 -> インストール (エラーは閉じる) -> 入力方式フレームワーク (タイトルバー) -> Fcitx
+1. スタート -> システムの設定 (オンオフスイッチのアイコン) -> 入力方式 -> 日本語 -> インストール (エラーは閉じる: 要ネット接続: 1分ほどインストール)
+<br>入力方式フレームワーク (タイトルバー) -> Fcitx
 2. スタート -> ログアウト (シャットダウンの上) -> ログアウト -> ログイン
 3. 英語配列キーボードのみ: システムの設定 -> キーボード -> レイアウト -> + で English (US) を追加 (Add) (既に英語なら不要)
-<br>タスクバー キーボード右クリック -> 設定 -> 入力メソッド -> + で キーボード - English (US) を OKし、一番上に移動
-* ついでに、「日付と時刻」もAsia/TokyoかSeoulに
+<br>タスクバー キーボード右クリック -> 設定 -> 入力メソッド -> + で キーボード - English (US) を OKし、一番上に移動 (Japanese を先に消す必要があるかも)
+* ついでに、「日付と時刻」もAsia/TokyoかSeoulに: 右下 タスクバーの時刻を右クリックすると設定がある
 
 入力メソッドの切り替え: Ctrl + Space
 
-日本語表示に変更
+日本語表示に変更 (Linux Mint 22.01)
 1. スタートボタン -> System Settings -> Languages (青いアイコン) -> C.UTF-8 -> Japanese
 2. Install / Remove Languages -> Add -> Japanese (J 入力で簡単に出る) -> Install
 3. 前のウィンドウに戻るので Japanese (どれか選択状態で J 入力) -> Install Language Packs
@@ -193,7 +194,7 @@ sudo mv /usr/lib/firmware/iwlwifi-ty-a0-gf-a0.pnvm.zst /usr/lib/firmware/iwlwifi
   * 使用説明は前項。注: 「Mozc あ」は設定ができないので、設定したいなら先に日本語表示にしよう
 3. 英語配列キーボードなら: ショートカットの表示と設定 -> タイピング -> 次の入力ソース -> Ctrl + 0 に変更
 
-日本語表示に変更
+日本語表示に変更 (Ubuntu 25.04)
 1. Settings -> System -> Region & Language -> Manage Installed Languages を選択
 2. 表示される The language support is not installed completely -> Remind Me Later
 3. Install / Remove Languages -> Japanese (どれか選択状態で J 入力) -> Apply -> Authenticate  (1分ほどインストール)
